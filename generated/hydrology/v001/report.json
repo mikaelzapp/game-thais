@@ -1,0 +1,538 @@
+{
+  "version": "hydro_v1",
+  "snapshot": "snapshots/v001",
+  "islands": [
+    {
+      "id": "nomade",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 25.8973,
+          "level": 25.2453,
+          "spill": 25.3253,
+          "max_depth": 1.1479,
+          "wet_vertices": 43,
+          "status": "ok"
+        }
+      ],
+      "vertices": 795,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 265
+      },
+      "wet_chunks_per_lod": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 1.1479
+    },
+    {
+      "id": "reino",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 356.9428,
+          "level": 337.8046,
+          "spill": 337.8846,
+          "max_depth": 0.8619,
+          "wet_vertices": 101,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 163,
+          "wet_center_samples": 124,
+          "dry_center_samples": 39,
+          "monotonic_centerline": true,
+          "start_level": 337.8046,
+          "end_level": -1.42
+        }
+      ],
+      "vertices": 10557,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 3519
+      },
+      "wet_chunks_per_lod": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 6.48
+    },
+    {
+      "id": "planicies",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 222.4841,
+          "level": 211.0324,
+          "spill": 211.1072,
+          "max_depth": 0.5483,
+          "wet_vertices": 177,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 240,
+          "wet_center_samples": 230,
+          "dry_center_samples": 10,
+          "monotonic_centerline": true,
+          "start_level": 211.0324,
+          "end_level": 0.1
+        }
+      ],
+      "vertices": 22749,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 7583
+      },
+      "wet_chunks_per_lod": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 4.8
+    },
+    {
+      "id": "ancestral",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 124.0735,
+          "level": 108.5523,
+          "spill": 108.6323,
+          "max_depth": 4.4788,
+          "wet_vertices": 467,
+          "status": "ok"
+        },
+        {
+          "kind": "river",
+          "samples": 196,
+          "wet_center_samples": 195,
+          "dry_center_samples": 1,
+          "monotonic_centerline": true,
+          "start_level": 108.5523,
+          "end_level": -1.42
+        }
+      ],
+      "vertices": 16950,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 5650
+      },
+      "wet_chunks_per_lod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 6.48
+    },
+    {
+      "id": "congelada",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 646.3483,
+          "level": 626.6467,
+          "spill": 626.6874,
+          "max_depth": 0.2984,
+          "wet_vertices": 55,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 235,
+          "wet_center_samples": 223,
+          "dry_center_samples": 12,
+          "monotonic_centerline": true,
+          "start_level": 626.6467,
+          "end_level": 0.1
+        }
+      ],
+      "vertices": 20088,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 6696
+      },
+      "wet_chunks_per_lod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 8.0
+    },
+    {
+      "id": "vulcanica",
+      "features": [
+        {
+          "kind": "lava",
+          "original_level": 396.0,
+          "level": 395.92,
+          "spill": 657.054,
+          "max_depth": 19.92,
+          "wet_vertices": 2405,
+          "status": "ok"
+        }
+      ],
+      "vertices": 23244,
+      "triangles_all_lods_and_proxy": {
+        "lava": 7748
+      },
+      "wet_chunks_per_lod": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 19.92
+    },
+    {
+      "id": "pantanos",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 12.0,
+          "level": 9.0681,
+          "spill": 9.1481,
+          "max_depth": 1.8681,
+          "wet_vertices": 577,
+          "status": "ok"
+        },
+        {
+          "kind": "river",
+          "samples": 167,
+          "wet_center_samples": 164,
+          "dry_center_samples": 3,
+          "monotonic_centerline": true,
+          "start_level": 9.0681,
+          "end_level": 0.1
+        }
+      ],
+      "vertices": 17472,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 5824
+      },
+      "wet_chunks_per_lod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 2.304
+    },
+    {
+      "id": "tropical",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 57.0896,
+          "level": 46.4649,
+          "spill": 46.5449,
+          "max_depth": 5.3753,
+          "wet_vertices": 511,
+          "status": "ok"
+        },
+        {
+          "kind": "river",
+          "samples": 166,
+          "wet_center_samples": 165,
+          "dry_center_samples": 1,
+          "monotonic_centerline": true,
+          "start_level": 46.4649,
+          "end_level": -0.9
+        }
+      ],
+      "vertices": 15633,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 5211
+      },
+      "wet_chunks_per_lod": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 5.4
+    },
+    {
+      "id": "penhascos",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 417.6312,
+          "level": 397.9296,
+          "spill": 397.9703,
+          "max_depth": 0.2984,
+          "wet_vertices": 15,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 98,
+          "wet_center_samples": 92,
+          "dry_center_samples": 6,
+          "monotonic_centerline": true,
+          "start_level": 397.9296,
+          "end_level": -3.58
+        }
+      ],
+      "vertices": 4338,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 1446
+      },
+      "wet_chunks_per_lod": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 4.32
+    },
+    {
+      "id": "ruinas",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 151.3076,
+          "level": 141.9058,
+          "spill": 141.9858,
+          "max_depth": 0.5982,
+          "wet_vertices": 33,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 99,
+          "wet_center_samples": 95,
+          "dry_center_samples": 4,
+          "monotonic_centerline": true,
+          "start_level": 141.9058,
+          "end_level": -0.66
+        }
+      ],
+      "vertices": 4770,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 1590
+      },
+      "wet_chunks_per_lod": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 3.24
+    },
+    {
+      "id": "jardim",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 712.2796,
+          "level": 704.3371,
+          "spill": 704.4171,
+          "max_depth": 0.8576,
+          "wet_vertices": 102,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 156,
+          "wet_center_samples": 155,
+          "dry_center_samples": 1,
+          "monotonic_centerline": true,
+          "start_level": 704.3371,
+          "end_level": 600.08
+        }
+      ],
+      "vertices": 11445,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 3763,
+        "waterfall": 52
+      },
+      "wet_chunks_per_lod": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "waterfall_segments_lod0": 6,
+      "min_depth": 0.02,
+      "max_depth": 4.32
+    },
+    {
+      "id": "ventos",
+      "features": [],
+      "vertices": 0,
+      "triangles_all_lods_and_proxy": {},
+      "wet_chunks_per_lod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": null,
+      "max_depth": 0.0
+    },
+    {
+      "id": "cristal",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 1445.0419,
+          "level": 1436.0405,
+          "spill": 1436.1205,
+          "max_depth": 4.9986,
+          "wet_vertices": 337,
+          "status": "ok"
+        },
+        {
+          "kind": "river",
+          "samples": 156,
+          "wet_center_samples": 152,
+          "dry_center_samples": 4,
+          "monotonic_centerline": true,
+          "start_level": 1435.3619,
+          "end_level": 1400.08
+        }
+      ],
+      "vertices": 12258,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 4042,
+        "waterfall": 44
+      },
+      "wet_chunks_per_lod": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "waterfall_segments_lod0": 5,
+      "min_depth": 0.02,
+      "max_depth": 4.9986
+    },
+    {
+      "id": "bruxa",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 1907.9494,
+          "level": 1894.679,
+          "spill": 1894.759,
+          "max_depth": 4.7297,
+          "wet_vertices": 634,
+          "status": "ok"
+        },
+        {
+          "kind": "river",
+          "samples": 234,
+          "wet_center_samples": 232,
+          "dry_center_samples": 2,
+          "monotonic_centerline": true,
+          "start_level": 1894.679,
+          "end_level": 1800.08
+        }
+      ],
+      "vertices": 26232,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 8660,
+        "waterfall": 84
+      },
+      "wet_chunks_per_lod": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "waterfall_segments_lod0": 10,
+      "min_depth": 0.02,
+      "max_depth": 6.48
+    },
+    {
+      "id": "dragoes",
+      "features": [
+        {
+          "kind": "lake",
+          "original_level": 2653.2792,
+          "level": 2642.2453,
+          "spill": 2642.3225,
+          "max_depth": 0.5661,
+          "wet_vertices": 22,
+          "status": "shallow"
+        },
+        {
+          "kind": "river",
+          "samples": 98,
+          "wet_center_samples": 92,
+          "dry_center_samples": 6,
+          "monotonic_centerline": true,
+          "start_level": 2642.2453,
+          "end_level": 2500.08
+        }
+      ],
+      "vertices": 4992,
+      "triangles_all_lods_and_proxy": {
+        "fresh": 1628,
+        "waterfall": 36
+      },
+      "wet_chunks_per_lod": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "waterfall_segments_lod0": 4,
+      "min_depth": 0.02,
+      "max_depth": 2.7648
+    },
+    {
+      "id": "demonio",
+      "features": [
+        {
+          "kind": "lava",
+          "original_level": 3110.0,
+          "level": 3109.92,
+          "spill": 3173.9688,
+          "max_depth": 19.92,
+          "wet_vertices": 2070,
+          "status": "ok"
+        }
+      ],
+      "vertices": 20607,
+      "triangles_all_lods_and_proxy": {
+        "lava": 6869
+      },
+      "wet_chunks_per_lod": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "waterfall_segments_lod0": 0,
+      "min_depth": 0.02,
+      "max_depth": 19.92
+    }
+  ]
+}

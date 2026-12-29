@@ -1,0 +1,77 @@
+{
+  "id": "moss_01",
+  "source_sha256": {
+    "moss_01_1k.blend": "10e82ee6c0862db72353820528f1739af49084651ed890a24d156d112cb6f38b",
+    "textures/moss_01_alpha_1k.png": "00da5c2d0164338c2330587737ff65cefb5575de0c7019ae20bd6f60976608c0",
+    "textures/moss_01_diff_1k.jpg": "7c8d0794dd9db0a82f668a276896818d195c644cfed35f0fbf984a3260e70e50",
+    "textures/moss_01_nor_gl_1k.exr": "b4751e322177c2a646b558d65a848331c3f9ece46b2ced938092484f024b6164",
+    "textures/moss_01_rough_1k.exr": "be8776fca7d43d10ccb5ea0413b48cf1f41a6a2b4a96459c289a017cb585360e"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 240,
+      "materials": 1,
+      "height_m": 0.07,
+      "file": "lod0.glb",
+      "source_objects": [
+        "moss_01_a_LOD0",
+        "moss_01_b_LOD0",
+        "moss_01_c_LOD0",
+        "moss_01_d_LOD0",
+        "moss_01_e_LOD0"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 140,
+      "materials": 1,
+      "height_m": 0.07,
+      "file": "lod1.glb",
+      "source_objects": [
+        "moss_01_a_LOD0",
+        "moss_01_b_LOD0",
+        "moss_01_c_LOD0",
+        "moss_01_d_LOD0",
+        "moss_01_e_LOD0"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 60,
+      "materials": 1,
+      "height_m": 0.07,
+      "file": "lod2.glb",
+      "source_objects": [
+        "moss_01_a_LOD0",
+        "moss_01_b_LOD0",
+        "moss_01_c_LOD0",
+        "moss_01_d_LOD0",
+        "moss_01_e_LOD0"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 30,
+      "materials": 1,
+      "height_m": 0.07,
+      "file": "lod3.glb",
+      "source_objects": [
+        "moss_01_a_LOD0",
+        "moss_01_b_LOD0",
+        "moss_01_c_LOD0",
+        "moss_01_d_LOD0",
+        "moss_01_e_LOD0"
+      ]
+    }
+  ],
+  "files": {
+    "lod0.glb": "82e98dc053b21af7cae6e55ec76402081e1143a329b29fa7fb3b389eba7c3a61",
+    "lod1.glb": "b88771921a30b7e67741c5310929b89ff9a4c6c2428f1c4db2420d9cc5d9d131",
+    "lod2.glb": "0ba164d0936fc0727d0b9db2a95b8856d163b90b275fa44897fd4bd79fe64cfe",
+    "lod3.glb": "ae53b38bee5ae9c769002e62cd72e29218e0ebb4e7be1a7d4d2a4116e14c4207",
+    "moss_01_color.png": "0b1bfb6d79598b0057856a38cc4e61d0d91d10c742620f7b361f94c1481ead1d",
+    "moss_01_normal.png": "a82aa64ec88f9645712ec75f15060aa6891436ed4392bff5da39641db93f5c2e",
+    "moss_01_orm.png": "25b29ccc8ca7c3b60fdde98e537dfb99a09f04fdeed44716e85af23a244e8049"
+  }
+}

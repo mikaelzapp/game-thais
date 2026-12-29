@@ -1,0 +1,19 @@
+{
+  "id": "moss_01",
+  "main": "moss_01_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/moss_01",
+  "downloaded_at": "2026-12-29T03:01:04.609250+00:00",
+  "files": {
+    "moss_01_1k.blend": "10e82ee6c0862db72353820528f1739af49084651ed890a24d156d112cb6f38b",
+    "textures/moss_01_alpha_1k.png": "00da5c2d0164338c2330587737ff65cefb5575de0c7019ae20bd6f60976608c0",
+    "textures/moss_01_diff_1k.jpg": "7c8d0794dd9db0a82f668a276896818d195c644cfed35f0fbf984a3260e70e50",
+    "textures/moss_01_nor_gl_1k.exr": "b4751e322177c2a646b558d65a848331c3f9ece46b2ced938092484f024b6164",
+    "textures/moss_01_rough_1k.exr": "be8776fca7d43d10ccb5ea0413b48cf1f41a6a2b4a96459c289a017cb585360e"
+  },
+  "source_sha256": "7c435de450fcde72aa3de7925e8e9efce4dd95aafe6ad9ed1886864ab610d1b0",
+  "ingest": "local-zip",
+  "original_archive_name": "moss_01_1k.blend.zip",
+  "source_archive_in_package": false
+}

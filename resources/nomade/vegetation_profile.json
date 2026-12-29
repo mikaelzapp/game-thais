@@ -1,0 +1,43 @@
+{
+  "island": "nomade",
+  "carpet": "preservar 01.5.1; material exclusivo, aberturas em floresta",
+  "low_variants": [
+    0,
+    1,
+    2
+  ],
+  "medium_variants": [
+    3,
+    4,
+    5
+  ],
+  "high_variants": [
+    6,
+    7
+  ],
+  "layer_height_m": [
+    [
+      0.018,
+      0.045
+    ],
+    [
+      0.05,
+      0.15
+    ],
+    [
+      0.15,
+      0.3
+    ],
+    [
+      0.3,
+      0.55
+    ]
+  ],
+  "rock_mask_max": 0.44,
+  "forest_density_reduction": 0.28,
+  "medium_probability_threshold": 0.48,
+  "high_probability_threshold": 0.9,
+  "high_min_moisture": 0.28,
+  "detail_probability": 0.045,
+  "notes": "Posições e máscaras hídricas originais; B/C/D substituem flora e micrograma anteriores, não somam três sistemas novos."
+}

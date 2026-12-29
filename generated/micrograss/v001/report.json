@@ -1,0 +1,98 @@
+[
+  {
+    "id": "nomade",
+    "patches": 726,
+    "triangles": 5340,
+    "eligible_area_m2": 130371.1
+  },
+  {
+    "id": "reino",
+    "patches": 16142,
+    "triangles": 121410,
+    "eligible_area_m2": 3705139.2
+  },
+  {
+    "id": "planicies",
+    "patches": 39414,
+    "triangles": 311046,
+    "eligible_area_m2": 9492370.6
+  },
+  {
+    "id": "ancestral",
+    "patches": 13653,
+    "triangles": 101589,
+    "eligible_area_m2": 3100250.2
+  },
+  {
+    "id": "congelada",
+    "patches": 0,
+    "triangles": 0,
+    "eligible_area_m2": 0.0
+  },
+  {
+    "id": "vulcanica",
+    "patches": 0,
+    "triangles": 0,
+    "eligible_area_m2": 0.0
+  },
+  {
+    "id": "pantanos",
+    "patches": 14751,
+    "triangles": 115474,
+    "eligible_area_m2": 3523986.8
+  },
+  {
+    "id": "tropical",
+    "patches": 13455,
+    "triangles": 103012,
+    "eligible_area_m2": 3143676.8
+  },
+  {
+    "id": "penhascos",
+    "patches": 2760,
+    "triangles": 19413,
+    "eligible_area_m2": 592437.7
+  },
+  {
+    "id": "ruinas",
+    "patches": 4238,
+    "triangles": 30342,
+    "eligible_area_m2": 925964.4
+  },
+  {
+    "id": "jardim",
+    "patches": 17240,
+    "triangles": 134759,
+    "eligible_area_m2": 3185555.9
+  },
+  {
+    "id": "ventos",
+    "patches": 25747,
+    "triangles": 202651,
+    "eligible_area_m2": 4722409.8
+  },
+  {
+    "id": "cristal",
+    "patches": 0,
+    "triangles": 0,
+    "eligible_area_m2": 0.0
+  },
+  {
+    "id": "bruxa",
+    "patches": 28387,
+    "triangles": 218196,
+    "eligible_area_m2": 5185053.7
+  },
+  {
+    "id": "dragoes",
+    "patches": 4494,
+    "triangles": 33277,
+    "eligible_area_m2": 747495.1
+  },
+  {
+    "id": "demonio",
+    "patches": 0,
+    "triangles": 0,
+    "eligible_area_m2": 0.0
+  }
+]

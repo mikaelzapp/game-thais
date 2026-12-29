@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dlgh1ttn686v7"
+
+[deps]
+
+files=["res://docs/NOMADE_ASSETS_LICENSES.autor/origem.translation", "res://docs/NOMADE_ASSETS_LICENSES.URL.translation", "res://docs/NOMADE_ASSETS_LICENSES.licença/origem.translation", "res://docs/NOMADE_ASSETS_LICENSES.modificações.translation", "res://docs/NOMADE_ASSETS_LICENSES.caminho.translation", "res://docs/NOMADE_ASSETS_LICENSES.aplicação.translation"]
+
+source_file="res://docs/NOMADE_ASSETS_LICENSES.csv"
+dest_files=["res://docs/NOMADE_ASSETS_LICENSES.autor/origem.translation", "res://docs/NOMADE_ASSETS_LICENSES.URL.translation", "res://docs/NOMADE_ASSETS_LICENSES.licença/origem.translation", "res://docs/NOMADE_ASSETS_LICENSES.modificações.translation", "res://docs/NOMADE_ASSETS_LICENSES.caminho.translation", "res://docs/NOMADE_ASSETS_LICENSES.aplicação.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

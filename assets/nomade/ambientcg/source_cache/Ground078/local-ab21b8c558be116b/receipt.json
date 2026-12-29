@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "ab21b8c558be116bfc462124bc0e93919901882dae48ea57e5bffac0aedd8e4f",
+  "asset_id": "Ground078",
+  "files": {
+    ".gdignore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source.zip": "ab21b8c558be116bfc462124bc0e93919901882dae48ea57e5bffac0aedd8e4f"
+  },
+  "imported_at": "2026-12-29T01:53:26.714280+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Ground078",
+  "supplier_sha256": null
+}

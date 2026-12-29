@@ -1,0 +1,48 @@
+# Próxima operação 01.5.1
+1. Fechar editor, backup, aplicar patch na raiz de 01.5. F5 e conferir solo. O alterna refino, L tapete, G tufos; F3 para filas e U (10s) após estabilizar. 2. Fechar editor e executar VALIDAR_TAPETE e VALIDAR_MUNDO; enviar logs. 3. Capturar mesma posição em 01.5 e 01.5.1. Se houver fallback, coletar primeiro erro completo do motor. Não regenerar v001.
+
+# Próxima operação — 01.5
+1. Abrir INICIAR/F5, ir às Planícies ou Nômade (T), sair das reservas e pousar F2. Esperar filas de terreno e tapete chegarem a zero (F3). L compara grama; G oculta tufos; J/K reforçam e limpam tapete no alvo; Shift+J/K editam a camada antiga. O alterna triangulação visual.
+2. Benchmark: câmera parada, mesma resolução/preset/qualidade, U (10 s) em cada combinação desejada de L/O. Esperar a fila zero entre alternâncias; salvar a saída `THAIS BENCH 01.5` ou `user://benchmark_015.jsonl`. Não tratar medição durante streaming como estado estável.
+3. Fechar Godot e executar VALIDAR_TAPETE, VALIDAR_MUNDO, VALIDAR_REFINAMENTO, VALIDAR_MICROGRAMA, VALIDAR_VEGETACAO e VALIDAR_AMBIENTACAO. Enviar logs e capturas reais se houver erro.
+4. Se a grama precisar de mais densidade, ajustar resources/carpet_grass.json; se a silhueta precisar de mais detalhe geológico real, criar snapshot separado com grade fina e recalcular sidecars. Não regenerar v001 para mudar apenas grama.
+
+# Próxima operação — 01.4
+1. Abrir pacote em pasta nova com INICIAR; F5; T Planícies ou Nômade, fora da reserva; F2, F3. Comparar G ON/OFF e V, observar de perto as lâminas e flores. Testar J/K mirando chão seco; reiniciar e verificar persistência.
+2. Fechar Godot; VALIDAR_MICROGRAMA.bat, VALIDAR_MUNDO.bat, VALIDAR_REFINAMENTO.bat, VALIDAR_VEGETACAO.bat, VALIDAR_AMBIENTACAO.bat. Guardar logs e capturas. Se houver erro de importação, enviar importacao_validacao.log.
+3. Medir FPS em posição/resolução iguais, ajustar micrograss.json sem bake para densidades positivas/distâncias; preservar snapshots. Refinamento futuro: pincel gráfico no editor, perfil de flora ainda mais fino, cavernas e hidrografia localizada.
+
+# Próximas etapas — 01.3
+1. F5; esperar o streaming; T para Nômade, Planícies, Ancestral, Jardim e Cristal; F2 perto do solo. P alterna os quatro perfis, B testa névoa, H limpa a interface. F3 mede FPS; V compara custo da flora.
+2. Fotografar costa ao nível do solo, floresta, água rasa, céu, ilha celeste por baixo, rocha roxa e vulcão. Em caso de shader com erro, guardar mensagem completa. Não regenerar geografia.
+3. Fechar Godot, executar VALIDAR_AMBIENTACAO, VALIDAR_MUNDO, VALIDAR_REFINAMENTO, VALIDAR_VEGETACAO. Arquivar resultados reais. Ajustar resources/atmosphere.json conforme imagens. Investigar eventual regressão de transparência e desempenho.
+4. Depois: modelos orgânicos mais detalhados, hidrografia localizada, cavernas, áudio ambiental, clima dinâmico, editor e gameplay; não são entregues nesta fase.
+
+# Próximas etapas — Fase 01.2
+1. Abrir INICIAR.bat, F5 e observar materiais e plantas perto do solo; T permite viajar; F2 para pousar. V alterna vegetação, F3 indica FPS e contagens.
+2. Fechar Godot; rodar VALIDAR_MUNDO.bat, VALIDAR_REFINAMENTO.bat e VALIDAR_VEGETACAO.bat; preservar logs.
+3. Medir a mesma posição/resolução com V ligado/desligado, ajustar `vegetation_runtime.json` se necessário; validar os shaders na execução gráfica e capturar screenshots reais.
+4. Se a densidade ainda estiver insuficiente, ajustar perfis e executar ATUALIZAR_VEGETACAO, nunca GERAR_MUNDO para alterar só a flora.
+5. Depois, revisar cavernas, rios secos, atmosfera e editor. Não publicar sem autorização.
+
+# Próximas etapas — Fase 01.1
+1. Abrir em Godot 4.8 e executar F5, testar a aparência de areia, grama, rocha, rocha roxa, neve e lava; capturar screenshots reais.
+2. Fechar e executar VALIDAR_MUNDO.bat e VALIDAR_REFINAMENTO.bat. Registrar saídas, especialmente vulcânica.
+3. Revisar lagos rasos e trechos de rios sem água. Se necessário criar snapshot novo com escultura local e validar física novamente.
+4. Medir FPS/VRAM em Forward+ (mesma resolução/posição da versão anterior), transições LOD e tempo de streaming.
+5. Refinar vegetação, cavernas, oceanos, clima e World Builder posteriormente; não alterar macrogeografia sem necessidade.
+
+## Atualização 01.6 — Nômade
+01.6: importar em Godot 4.8 Forward+, executar VALIDAR_NOMADE.bat e todos os validadores existentes. Inspecionar 10 pontos, salvar A/B na mesma câmera/luz, executar três benchmarks por perfil e comparar p95, FPS, VRAM e draw calls. Corrigir compilação, integração, cobertura, silhuetas e cores antes de aprovar. Não aplicar nas outras 15 ilhas.
+
+
+## Complemento 01.6 — ambientCG
+Executar IMPORTAR_AMBIENTCG.bat no Windows, confirmar perfil ativo, VALIDAR_AMBIENTCG.bat e COMPARAR_AMBIENTCG.bat; inspecionar referência conceitual, FPS, VRAM e alternativas de árvores/samambaias.
+
+
+## Entrega completa — ambientCG local
+Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
+
+
+## Atualização 01.6.1 — biblioteca oficial
+01.6.1: executar importação local dos 14 modelos e Blender, revisar galeria, testar GLBs e máscaras, medir FPS/VRAM e capturar antes/depois. Não expandir a outras ilhas até aprovação visual.

@@ -1,0 +1,78 @@
+{
+  "names": [
+    "Baixa",
+    "Media",
+    "Alta",
+    "Ultra"
+  ],
+  "tree_near_m": [
+    0,
+    105,
+    150,
+    210
+  ],
+  "tree_mid_m": [
+    85,
+    260,
+    350,
+    480
+  ],
+  "grass_lod_bias": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "grass_density_factor": [
+    0.6,
+    0.85,
+    1.0,
+    1.12
+  ],
+  "grass_extra_triangle_cap": [
+    200000,
+    420000,
+    700000,
+    950000
+  ],
+  "tree_extra_triangle_cap": [
+    90000,
+    250000,
+    420000,
+    650000
+  ],
+  "official_tree_m": [
+    [
+      0,
+      65,
+      140
+    ],
+    [
+      46,
+      126,
+      235
+    ],
+    [
+      74,
+      170,
+      290
+    ],
+    [
+      110,
+      225,
+      360
+    ]
+  ],
+  "official_tree_triangle_cap": [
+    270000,
+    880000,
+    1460000,
+    2300000
+  ],
+  "official_ground_triangles_per_anchor": [
+    32,
+    64,
+    108,
+    160
+  ]
+}

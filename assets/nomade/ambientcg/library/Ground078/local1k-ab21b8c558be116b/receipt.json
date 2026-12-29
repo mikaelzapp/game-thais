@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "ab21b8c558be116bfc462124bc0e93919901882dae48ea57e5bffac0aedd8e4f",
+  "asset_id": "Ground078",
+  "conversion": {
+    "maps": {
+      "albedo": "Ground078_1K-JPG_Color.jpg",
+      "ao": "Ground078_1K-JPG_AmbientOcclusion.jpg",
+      "height": "Ground078_1K-JPG_Displacement.jpg",
+      "normal_gl": "Ground078_1K-JPG_NormalGL.jpg",
+      "roughness": "Ground078_1K-JPG_Roughness.jpg"
+    },
+    "neutral_defaults": [],
+    "rectangular_policy": "tile shorter axis without stretching",
+    "source_dimensions": {
+      "albedo": [
+        1024,
+        512
+      ],
+      "ao": [
+        1024,
+        512
+      ],
+      "height": [
+        1024,
+        512
+      ],
+      "normal_gl": [
+        1024,
+        512
+      ],
+      "roughness": [
+        1024,
+        512
+      ]
+    }
+  },
+  "files": {
+    "godot/ah.png": "45c0e041ab78551e5ef89aeda898cd54601867492f4341b8d14c2d023efe4ed3",
+    "godot/albedo.png": "b6101cf9bfdf34d75216fc684204b0b464ed52e35d5f14ac8df05279124f7357",
+    "godot/ao.png": "c265912e2786e1f2565260f2aaa0f3d0d72380a0a3180ec9906e30ccd57771b9",
+    "godot/height.png": "447ba80dc513604f5dce5fd233e58e4c62a331a9ac0d4763fc9e35bed7d669f9",
+    "godot/normal_gl.png": "3d2be2147ea8528d762bb88b7137c8491c202501d15a62f968456c2b964e2f65",
+    "godot/nra.png": "3150475feaa9259e5e241bd786e3de9ccbb55bd0dcc1ff15e8968ca753a18dad",
+    "godot/preview.tres": "4a6dda01f379c96624ea02d244dcf4a892a9849269b68b9f84c70092abcc5549",
+    "godot/roughness.png": "3fcc8a1c36d128b477ab4cfe94529befe747717a3ecf499d32bb53b7dc778601"
+  },
+  "imported_at": "2026-12-29T01:53:26.714280+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "runtime_size": 1024,
+  "source_receipt": "assets/nomade/ambientcg/source_cache/Ground078/local-ab21b8c558be116b/receipt.json",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Ground078",
+  "supplier_sha256": null
+}

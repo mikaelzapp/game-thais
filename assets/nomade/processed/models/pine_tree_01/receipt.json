@@ -1,0 +1,81 @@
+{
+  "id": "pine_tree_01",
+  "source_sha256": {
+    "pine_tree_01_2k.blend": "788d5839aa1d256c20e50adc53ae830b35511d8bb2bc7c16d110dcfc0037651e",
+    "textures/pine_tree_01_bark_diff_2k.png": "334e2775d30fd9085ee67dc93c135de577f4213f5aa2a4e4ca5c992246338f3a",
+    "textures/pine_tree_01_bark_disp_2k.png": "ef3e36ca7993276608f9a1ac5bd08d70986b515b9d8c81c6e700e36369930ecc",
+    "textures/pine_tree_01_bark_nor_gl_2k.png": "c0ea7c6c7624661f4b7fee87c8275999504d9a1f42d5b666a7a84e0c8902ce38",
+    "textures/pine_tree_01_bark_rough_2k.png": "23bd2ea7f94f2885cc0980dfe87e87ba2bc11b31ecfc03d23479bdf222b808d6",
+    "textures/pine_tree_01_trunk_a_diff_2k.png": "5913b7176d9bebb50e5c85bf3aaf8d49d6aee5ff2d6620037b3a18298c397e7f",
+    "textures/pine_tree_01_trunk_a_nor_gl_2k.png": "108acc38dc02a664f7d4d97f1e0792782ce9b4c998348b9fc6301ca003af4809",
+    "textures/pine_tree_01_trunk_a_rough_2k.png": "85ce09c3f6464b84ce3f5a0d8615c2e863ec0172b42531897633c42333984bf5",
+    "textures/pine_tree_01_trunk_b_diff_2k.png": "c075d3be47279820f3b56ec905eaa6dc064006930fd1a9a0db0aa246305a739c",
+    "textures/pine_tree_01_trunk_b_nor_gl_2k.png": "483384cf2a79f0818a2d7da02b2c03609d485df8f709a6b7960f0b5604f53403",
+    "textures/pine_tree_01_trunk_b_rough_2k.png": "aadb282423c2332e0f36ed1c293ecb02c209f72747e40e8f92bc661496c039ce",
+    "textures/pine_tree_01_trunk_c_diff_2k.png": "8a8a832d3180c27f36fbf0411641abc843ddf32a79dbd9c07b26a6223d8eea28",
+    "textures/pine_tree_01_trunk_c_nor_gl_2k.png": "95d58799892fa855dd03f5e908db6d5ceaf0227eb4f2e2b99077913ad0b06269",
+    "textures/pine_tree_01_trunk_c_rough_2k.png": "9617b077a6b453c724dd94bad9faa8efdc4d8e85f62c29f0e236814214d948fb",
+    "textures/pine_tree_01_twig_alpha_2k.png": "1e5a1fe741f4cb731a3f537589db62a1cbcd380775e44d13f1b88b9e717df56b",
+    "textures/pine_tree_01_twig_diff_2k.png": "68b4476c8a4272d51aafdfea3805d24984f3a64c22b4794ceea87317b380eb33",
+    "textures/pine_tree_01_twig_mask_2k.png": "db4e57228bc62dd7a484e1a79a79620474ca52de5974859646e234de60f107ba",
+    "textures/pine_tree_01_twig_nor_gl_2k.png": "546a19689795dd28a48f041ae5a4ff4c6273648b2e0d32d40df6b48cdc122b99",
+    "textures/pine_tree_01_twig_rough_2k.png": "c10b8c98b159162a07de51ac809237a62bdc39de2ca659cfcf06a57eebf162d2"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 11999,
+      "materials": 3,
+      "height_m": 8.0,
+      "file": "lod0.glb",
+      "source_objects": [
+        "pine_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 4000,
+      "materials": 3,
+      "height_m": 8.0,
+      "file": "lod1.glb",
+      "source_objects": [
+        "pine_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 1200,
+      "materials": 3,
+      "height_m": 8.0,
+      "file": "lod2.glb",
+      "source_objects": [
+        "pine_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 400,
+      "materials": 3,
+      "height_m": 8.0,
+      "file": "lod3.glb",
+      "source_objects": [
+        "pine_tree_01_a_LOD2"
+      ]
+    }
+  ],
+  "files": {
+    "lod0.glb": "d6ef869d650f0290b70007a65229e5e41377c8d0cb9b5dd70be643b470d50df7",
+    "lod1.glb": "fb0521eccffb903decd6a61cae5ea8d4a803a4283e865fdb9e71eef7a2c704a3",
+    "lod2.glb": "79dc120747502fb300ca63d137e1d401e110cd3ebd3c0fc6d54da747992ce03f",
+    "lod3.glb": "3c44e657f0adeeaab58e6b18df1146cf74ccfd206711791941df3f4376df2ee5",
+    "pine_tree_01_bark_color.png": "26c6b71d1aa37f225010f708eebf5471b37c4801c7d1db8be01226e5212bd875",
+    "pine_tree_01_bark_normal.png": "fcbfadf5c9e7b5aaf23c05f3e58ffe5d90e44033f8b88a28910c07cd48ef4664",
+    "pine_tree_01_bark_orm.png": "b40c77aeffa9c6d3f87950101e9c26f1a7294ad8ef83b8c9bc84d71c1a0cbf9f",
+    "pine_tree_01_trunk_a_color.png": "8a616b71b1f16bca260dbd72038437cd4e45812436fbc27d26d6c10e1298ab5e",
+    "pine_tree_01_trunk_a_normal.png": "3df384866f484c7b1fb761bc5123a0e5dab2a47433c6b21bba9f02de58eab60b",
+    "pine_tree_01_trunk_a_orm.png": "c64f9eab9d45e768025ce1d3ff625afef5a7c5f2301aa3e4ddef0f53c4ea51d2",
+    "pine_tree_01_twig_color.png": "194baaa513ed1ab7c6519073e9e92d22dbc98e8477aafed00358f27152c17aad",
+    "pine_tree_01_twig_normal.png": "59d159369503148d976dc471b3ff431fae4e3fe642b62394ee3ecbdbbb4db30f",
+    "pine_tree_01_twig_orm.png": "a43572756a972e2be05a800e79fd9f86af2dda6ae026c9b195e5d78f1fc10e28"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "island": "nomade",
+  "seed": 12001,
+  "snapshot": "v001",
+  "source_sha256": {
+    "generated/snapshots/v001/manifest.json": "1b5e4108eff4e1c3cf9a213e646b4f2919d0217e9ec2e355a504c8fb1b015990",
+    "generated/snapshots/v001/nomade/top.bin": "2fa68afe5b6986e4ea8c4a03b6b4f0c59c68524779990d80173ade937e63f5ec",
+    "generated/hydrology/v001/nomade/wetness.bin": "417796ae53a6eb59203499c5c77ec3f9a0dbe70678a3bc2b341272dd7ba55553",
+    "generated/vegetation/v001/nomade/instances.bin": "5467e05602fb232257781a6b361c5eb101b727170b18108114397bb249081cdb",
+    "generated/vegetation/v001/nomade/index.json": "e3fe2257c83b43fb7fadb844ae4d1d710519fc777f2920e471662f515ff3b34c"
+  },
+  "visual_style": "fantasia n\u00f3rdica semirrealista estilizada",
+  "terrain_geometry_unchanged": true
+}

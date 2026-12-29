@@ -1,0 +1,21 @@
+{
+  "id": "pine_roots",
+  "main": "pine_roots_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/pine_roots",
+  "downloaded_at": "2026-12-29T03:01:06.273425+00:00",
+  "files": {
+    "pine_roots_1k.blend": "6c9c21b4e004a6094e0100e9ce0a0f6e1a8a0bed3621301d4d89d8e7426204a2",
+    "textures/pine_roots_a_diff_1k.png": "45d61962c291c0695d8d22ce528424f6ff737479eb75bc6143a478688761104d",
+    "textures/pine_roots_a_nor_gl_1k.png": "d09f19fa84a9555c7a7fe8dc3adc18f4a36baa57bc355612f40438719cbb048e",
+    "textures/pine_roots_a_rough_1k.png": "bbe88f7a0fbe7e24ca9f43d1ae959c15122cad305089b8a3038b2629b9cf18c4",
+    "textures/pine_roots_b_diff_1k.png": "f6073c5817ba2caadfaf79df5a60362a7a8284ddb1069583d1b52b0497c7dac1",
+    "textures/pine_roots_b_nor_gl_1k.png": "4e5d56595ad71dd71e2d10005268709b5734cc0b5c2f064d5ff5d2b7191bd2c0",
+    "textures/pine_roots_b_rough_1k.png": "5d4d629a5aee78bd9765bd96be8a6ba3cfa88778f0e8c1fbfaeb7b1d18864941"
+  },
+  "source_sha256": "2d19a5d35d9481ff5bc680a9c0eb58ccfa247cf8c03f0b3a694566a86076ff18",
+  "ingest": "local-zip",
+  "original_archive_name": "pine_roots_1k.blend.zip",
+  "source_archive_in_package": false
+}

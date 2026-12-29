@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "5c4ba182af130afbf297bc167205c2640f3ea9e0df921fbe0c423ac68004f356",
+  "asset_id": "Ground110",
+  "files": {
+    ".gdignore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source.zip": "5c4ba182af130afbf297bc167205c2640f3ea9e0df921fbe0c423ac68004f356"
+  },
+  "imported_at": "2026-12-29T01:53:23.065432+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Ground110",
+  "supplier_sha256": null
+}

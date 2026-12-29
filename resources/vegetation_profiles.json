@@ -1,0 +1,540 @@
+{
+  "version": "vegetation_v1",
+  "global_density": 1.0,
+  "grid_fine": 56,
+  "grid_coarse": 22,
+  "coast_height": 12,
+  "shore_buffer": 1,
+  "biomes": {
+    "temperada": {
+      "fine_density": 0.78,
+      "coarse_density": 0.76,
+      "fine": {
+        "grass": 5,
+        "tuft": 2,
+        "fern": 3,
+        "flower": 1,
+        "mushroom": 2
+      },
+      "coarse": {
+        "pine": 6,
+        "oak": 3,
+        "bush": 3,
+        "log": 0.6,
+        "rock": 1
+      }
+    },
+    "planicies": {
+      "fine_density": 0.92,
+      "coarse_density": 0.4,
+      "fine": {
+        "grass": 8,
+        "tuft": 3,
+        "flower": 2,
+        "fern": 0.5
+      },
+      "coarse": {
+        "oak": 1,
+        "pine": 1,
+        "bush": 5,
+        "rock": 2,
+        "log": 0.2
+      }
+    },
+    "bambu": {
+      "fine_density": 0.85,
+      "coarse_density": 0.84,
+      "fine": {
+        "grass": 3,
+        "fern": 5,
+        "tuft": 2,
+        "mushroom": 2,
+        "flower": 1
+      },
+      "coarse": {
+        "ancient": 4,
+        "bamboo": 6,
+        "oak": 1,
+        "bush": 2,
+        "log": 1,
+        "rock": 1
+      }
+    },
+    "selva": {
+      "fine_density": 0.85,
+      "coarse_density": 0.74,
+      "fine": {
+        "fern": 5,
+        "grass": 4,
+        "flower": 2,
+        "tuft": 2,
+        "mushroom": 1
+      },
+      "coarse": {
+        "palm": 6,
+        "oak": 2,
+        "ancient": 1,
+        "bush": 4,
+        "rock": 1,
+        "log": 0.5
+      }
+    },
+    "pantano": {
+      "fine_density": 0.72,
+      "coarse_density": 0.5,
+      "fine": {
+        "reed": 5,
+        "grass": 3,
+        "fern": 2,
+        "tuft": 3,
+        "mushroom": 1
+      },
+      "coarse": {
+        "bush": 4,
+        "dead_tree": 2,
+        "oak": 1,
+        "log": 1,
+        "rock": 1
+      }
+    },
+    "rocha": {
+      "fine_density": 0.27,
+      "coarse_density": 0.4,
+      "fine": {
+        "grass": 5,
+        "tuft": 3,
+        "flower": 0.5
+      },
+      "coarse": {
+        "conifer": 2,
+        "rock": 7,
+        "bush": 2
+      }
+    },
+    "neve": {
+      "fine_density": 0.1,
+      "coarse_density": 0.26,
+      "fine": {
+        "tuft": 2,
+        "grass": 1
+      },
+      "coarse": {
+        "conifer": 4,
+        "rock": 5,
+        "dead_tree": 0.5
+      },
+      "fine_max_height": 700
+    },
+    "vulcanico": {
+      "fine_density": 0,
+      "coarse_density": 0.17,
+      "fine": {},
+      "coarse": {
+        "rock": 9,
+        "dead_tree": 0.4,
+        "crystal": 0.3
+      }
+    },
+    "cinzas": {
+      "fine_density": 0,
+      "coarse_density": 0.2,
+      "fine": {},
+      "coarse": {
+        "rock": 9,
+        "dead_tree": 1,
+        "crystal": 1
+      }
+    },
+    "celestial": {
+      "fine_density": 0.91,
+      "coarse_density": 0.53,
+      "fine": {
+        "grass": 7,
+        "flower": 4,
+        "tuft": 2,
+        "fern": 2
+      },
+      "coarse": {
+        "oak": 2,
+        "pine": 2,
+        "bush": 4,
+        "rock": 1,
+        "log": 0.2
+      }
+    },
+    "corrompido": {
+      "fine_density": 0.26,
+      "coarse_density": 0.4,
+      "fine": {
+        "tuft": 5,
+        "mushroom": 2,
+        "fern": 1
+      },
+      "coarse": {
+        "dead_tree": 6,
+        "rock": 3,
+        "crystal": 2,
+        "log": 1,
+        "bush": 1
+      }
+    },
+    "praia": {
+      "fine_density": 0.55,
+      "coarse_density": 0.1,
+      "fine": {
+        "coastal": 6,
+        "tuft": 2
+      },
+      "coarse": {
+        "bush": 2,
+        "rock": 3
+      }
+    },
+    "colinas": {
+      "fine_density": 0.92,
+      "coarse_density": 0.4,
+      "fine": {
+        "grass": 8,
+        "tuft": 3,
+        "flower": 2,
+        "fern": 0.5
+      },
+      "coarse": {
+        "oak": 1,
+        "pine": 1,
+        "bush": 5,
+        "rock": 2,
+        "log": 0.2
+      }
+    },
+    "tundra": {
+      "fine_density": 0.1,
+      "coarse_density": 0.26,
+      "fine": {
+        "tuft": 2,
+        "grass": 1
+      },
+      "coarse": {
+        "conifer": 4,
+        "rock": 5,
+        "dead_tree": 0.5
+      },
+      "fine_max_height": 700
+    },
+    "mangue": {
+      "fine_density": 0.72,
+      "coarse_density": 0.5,
+      "fine": {
+        "reed": 5,
+        "grass": 3,
+        "fern": 2,
+        "tuft": 3,
+        "mushroom": 1
+      },
+      "coarse": {
+        "bush": 4,
+        "dead_tree": 2,
+        "oak": 1,
+        "log": 1,
+        "rock": 1
+      }
+    },
+    "cristal": {
+      "fine_density": 0.03,
+      "coarse_density": 0.33,
+      "fine": {
+        "tuft": 1
+      },
+      "coarse": {
+        "crystal": 7,
+        "rock": 3,
+        "conifer": 0.5
+      },
+      "fine_max_height": 140
+    },
+    "caverna": {
+      "fine_density": 0,
+      "coarse_density": 0,
+      "fine": {},
+      "coarse": {}
+    },
+    "agua": {
+      "fine_density": 0,
+      "coarse_density": 0,
+      "fine": {},
+      "coarse": {}
+    },
+    "oceano_costeiro": {
+      "fine_density": 0,
+      "coarse_density": 0,
+      "fine": {},
+      "coarse": {}
+    },
+    "oceano_profundo": {
+      "fine_density": 0,
+      "coarse_density": 0,
+      "fine": {},
+      "coarse": {}
+    }
+  },
+  "islands": {
+    "nomade": {
+      "density": 1.05
+    },
+    "reino": {
+      "density": 1.0
+    },
+    "planicies": {
+      "density": 1.0
+    },
+    "ancestral": {
+      "density": 1.0
+    },
+    "congelada": {
+      "density": 0.8
+    },
+    "vulcanica": {
+      "density": 0.8
+    },
+    "pantanos": {
+      "density": 1.0
+    },
+    "tropical": {
+      "density": 1.0
+    },
+    "penhascos": {
+      "density": 0.9
+    },
+    "ruinas": {
+      "density": 1.0
+    },
+    "jardim": {
+      "density": 1.0
+    },
+    "ventos": {
+      "density": 0.9
+    },
+    "cristal": {
+      "biome": "cristal",
+      "density": 0.95
+    },
+    "bruxa": {
+      "density": 1.0
+    },
+    "dragoes": {
+      "density": 0.75
+    },
+    "demonio": {
+      "density": 0.85
+    }
+  },
+  "species": {
+    "grass": {
+      "tier": "fine",
+      "slope": 35,
+      "scale": [
+        0.7,
+        1.35
+      ],
+      "clearance": 1,
+      "max_height": 9999,
+      "wind": 0.24
+    },
+    "tuft": {
+      "tier": "fine",
+      "slope": 35,
+      "scale": [
+        0.7,
+        1.5
+      ],
+      "clearance": 1,
+      "max_height": 9999,
+      "wind": 0.19
+    },
+    "coastal": {
+      "tier": "fine",
+      "slope": 30,
+      "scale": [
+        0.7,
+        1.4
+      ],
+      "clearance": 1,
+      "max_height": 9999,
+      "wind": 0.18
+    },
+    "reed": {
+      "tier": "fine",
+      "slope": 20,
+      "scale": [
+        0.8,
+        1.4
+      ],
+      "clearance": 1,
+      "max_height": 9999,
+      "wind": 0.15
+    },
+    "flower": {
+      "tier": "fine",
+      "slope": 27,
+      "scale": [
+        0.8,
+        1.4
+      ],
+      "clearance": 0.6,
+      "max_height": 9999,
+      "wind": 0.12
+    },
+    "fern": {
+      "tier": "fine",
+      "slope": 33,
+      "scale": [
+        0.65,
+        1.4
+      ],
+      "clearance": 1,
+      "max_height": 9999,
+      "wind": 0.08
+    },
+    "mushroom": {
+      "tier": "fine",
+      "slope": 25,
+      "scale": [
+        0.7,
+        1.4
+      ],
+      "clearance": 0.5,
+      "max_height": 9999,
+      "wind": 0
+    },
+    "bush": {
+      "tier": "coarse",
+      "slope": 34,
+      "scale": [
+        0.65,
+        1.5
+      ],
+      "clearance": 2,
+      "max_height": 9999,
+      "wind": 0.05
+    },
+    "pine": {
+      "tier": "coarse",
+      "slope": 36,
+      "scale": [
+        0.65,
+        1.45
+      ],
+      "clearance": 5,
+      "max_height": 1100,
+      "wind": 0.015
+    },
+    "conifer": {
+      "tier": "coarse",
+      "slope": 34,
+      "scale": [
+        0.65,
+        1.3
+      ],
+      "clearance": 4,
+      "max_height": 1100,
+      "wind": 0.015
+    },
+    "oak": {
+      "tier": "coarse",
+      "slope": 30,
+      "scale": [
+        0.75,
+        1.3
+      ],
+      "clearance": 5,
+      "max_height": 800,
+      "wind": 0.012
+    },
+    "ancient": {
+      "tier": "coarse",
+      "slope": 30,
+      "scale": [
+        0.85,
+        1.45
+      ],
+      "clearance": 8,
+      "max_height": 800,
+      "wind": 0.009
+    },
+    "bamboo": {
+      "tier": "coarse",
+      "slope": 30,
+      "scale": [
+        0.65,
+        1.3
+      ],
+      "clearance": 3,
+      "max_height": 700,
+      "wind": 0.025
+    },
+    "palm": {
+      "tier": "coarse",
+      "slope": 24,
+      "scale": [
+        0.7,
+        1.4
+      ],
+      "clearance": 5,
+      "max_height": 250,
+      "wind": 0.017
+    },
+    "dead_tree": {
+      "tier": "coarse",
+      "slope": 37,
+      "scale": [
+        0.65,
+        1.4
+      ],
+      "clearance": 4,
+      "max_height": 9999,
+      "wind": 0.009
+    },
+    "log": {
+      "tier": "coarse",
+      "slope": 21,
+      "scale": [
+        0.65,
+        1.3
+      ],
+      "clearance": 3,
+      "max_height": 9999,
+      "wind": 0
+    },
+    "rock": {
+      "tier": "coarse",
+      "slope": 48,
+      "scale": [
+        0.65,
+        2.3
+      ],
+      "clearance": 2,
+      "max_height": 9999,
+      "wind": 0
+    },
+    "crystal": {
+      "tier": "coarse",
+      "slope": 39,
+      "scale": [
+        0.8,
+        2.2
+      ],
+      "clearance": 3,
+      "max_height": 9999,
+      "wind": 0
+    }
+  },
+  "runtime": {
+    "detail_distance": 145,
+    "medium_distance": 620,
+    "far_distance": 1450,
+    "max_tiles": 70,
+    "max_fine_tiles": 10,
+    "max_instances": 34000,
+    "builds_per_frame": 1
+  }
+}

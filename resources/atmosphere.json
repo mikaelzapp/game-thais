@@ -1,0 +1,9 @@
+{
+  "default": 0,
+  "presets": [
+    {"name":"Manhã de Âmbar", "sun_rotation":[-29,-48,0], "sun":"#ffe3b5", "sun_energy":1.35, "ambient":"#c5d4e0", "ambient_energy":0.62, "zenith":"#4778a5", "horizon":"#c4d9dc", "haze":"#d1d9d8", "cloud_light":"#fff1d6", "cloud_shadow":"#9aaebf", "cloud_coverage":0.53, "fog_density":0.000065, "water_deep":"#174b5d", "water_shallow":"#548e87", "exposure":1.05, "saturation":0.96},
+    {"name":"Dia Escandinavo", "sun_rotation":[-48,28,0], "sun":"#fff1d8", "sun_energy":1.42, "ambient":"#c5d9ed", "ambient_energy":0.68, "zenith":"#3876b2", "horizon":"#c0dbe5", "haze":"#c2d4df", "cloud_light":"#f6f5ee", "cloud_shadow":"#a1b5c7", "cloud_coverage":0.60, "fog_density":0.000043, "water_deep":"#20546b", "water_shallow":"#56a69a", "exposure":1.02, "saturation":0.98},
+    {"name":"Crepúsculo dos Fiordes", "sun_rotation":[-11,135,0], "sun":"#ffc080", "sun_energy":1.2, "ambient":"#adbad9", "ambient_energy":0.67, "zenith":"#535f91", "horizon":"#edc0a6", "haze":"#c6b5be", "cloud_light":"#ffd9a9", "cloud_shadow":"#8f91ac", "cloud_coverage":0.51, "fog_density":0.000083, "water_deep":"#304765", "water_shallow":"#6b9299", "exposure":1.10, "saturation":0.94},
+    {"name":"Névoa do Norte", "sun_rotation":[-32,-18,0], "sun":"#e0e5ea", "sun_energy":0.72, "ambient":"#c6d7e0", "ambient_energy":0.80, "zenith":"#839bab", "horizon":"#d7e0df", "haze":"#c7d3d3", "cloud_light":"#e7ebea", "cloud_shadow":"#9eafb6", "cloud_coverage":0.34, "fog_density":0.000145, "water_deep":"#35565f", "water_shallow":"#648f8d", "exposure":1.10, "saturation":0.86}
+  ]
+}

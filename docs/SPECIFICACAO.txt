@@ -1,0 +1,1062 @@
+# PROJETO THAIS — FASE 01: MODELAGEM GEOGRÁFICA DO MUNDO
+
+Atue como engenheiro de jogos sênior, especialista em Godot Engine, geologia, modelagem procedural, geração de terrenos, level design, arquitetura de mundos abertos, computação gráfica e otimização 3D.
+
+Sua tarefa é criar efetivamente a base geográfica completa de um RPG Sandbox cooperativo medieval de fantasia denominado provisoriamente Projeto Thais.
+
+Não quero apenas explicações, imagens conceituais, exemplos de código ou instruções para criar o terreno manualmente.
+
+Quero arquivos funcionais, importáveis, editáveis e executáveis no Godot.
+
+## 1. Ambiente de desenvolvimento
+
+- Windows 11 Pro.
+- Godot Engine 4.8 Stable, ou a versão efetivamente instalada no projeto.
+- Renderizador Forward+.
+- GDScript com tipagem estática.
+- AMD Ryzen 7 7735HS.
+- NVIDIA RTX 4050.
+- 16 GB de RAM DDR5.
+- SSD NVMe.
+- Plataforma exclusivamente PC Windows nesta etapa.
+- Futuro multiplayer para dois jogadores.
+- Futuro servidor dedicado Godot Headless no TrueNAS SCALE.
+
+Priorize tecnologias gratuitas e recursos de código aberto.
+
+Caso existam arquivos anteriores do Projeto Thais, inspecione-os e preserve as funcionalidades existentes.
+
+Não sobrescreva o projeto original sem criar uma cópia de segurança.
+
+## 2. Objetivo principal
+
+Criar um mundo aberto, finito, tridimensional e explorável, composto por:
+
+- 16 ilhas principais.
+- 10 ilhas marítimas.
+- 6 ilhas flutuantes.
+- 20 biomas.
+- Oceanos.
+- Rios.
+- Lagos.
+- Cachoeiras.
+- Montanhas.
+- Montanhas nevadas.
+- Vulcões.
+- Cavernas.
+- Penhascos.
+- Planícies.
+- Florestas.
+- Regiões subterrâneas.
+- Formações geológicas naturais.
+- Locais reservados para castelos, vilarejos e construções dos jogadores.
+
+O mundo deverá possuir uma identidade visual medieval nórdica, com elementos vikings e fantasia, sem parecer um mundo genérico de plataformas geométricas.
+
+Utilize como referências de atmosfera e composição:
+
+- Valheim.
+- Skyrim.
+- ARK Survival Ascended.
+- V Rising.
+- Zelda: Breath of the Wild.
+
+Não copie mapas, modelos ou recursos protegidos desses jogos.
+
+## 3. Dimensões oficiais do mundo
+
+Defina os seguintes parâmetros iniciais:
+
+- Largura: 24.000 metros.
+- Comprimento: 24.000 metros.
+- Extensão horizontal total: 576 km².
+- Altitude máxima: aproximadamente 3.500 metros.
+- Profundidade oceânica máxima: aproximadamente 400 metros.
+- Escala: uma unidade do Godot corresponde a um metro.
+- Nível do mar: Y = 0.
+- Origem do mundo: X = 0, Z = 0.
+- Limites horizontais: -12.000 a +12.000 metros em X e Z.
+- Chunks iniciais de referência: 256 × 256 metros.
+
+O mundo deverá possuir escala real de exploração.
+
+Não reduza artificialmente as dimensões das ilhas para facilitar a implementação.
+
+Caso seja necessário utilizar versões simplificadas durante o desenvolvimento, diferencie claramente os protótipos das dimensões finais.
+
+## 4. Ilhas marítimas
+
+Crie as seguintes dez ilhas.
+
+### ILHA 01 — Ilha do Nômade
+
+Dimensões: 600 × 500 metros.
+
+Altitude máxima: 45 metros.
+
+Características:
+
+- Pequena ilha inicial do tutorial.
+- Praia acessível.
+- Colinas suaves.
+- Floresta temperada.
+- Árvores e pedras.
+- Pequenos pontos de coleta.
+- Pequena caverna.
+- Clareira para a fogueira do nômade.
+- Área adequada para fabricação da jangada.
+- Vista para a Ilha do Reino.
+- Costa apropriada para embarque.
+
+Posicione esta ilha suficientemente próxima da Ilha do Reino para permitir uma viagem curta com uma jangada rudimentar.
+
+### ILHA 02 — Ilha do Reino
+
+Dimensões: 4.000 × 3.000 metros.
+
+Altitude máxima: 650 metros.
+
+Características:
+
+- Grandes formações montanhosas.
+- Penhascos.
+- Florestas de pinheiros.
+- Praias rochosas.
+- Porto natural protegido.
+- Planícies agrícolas.
+- Rios.
+- Lagos.
+- Área elevada reservada para o castelo real.
+- Área reservada para a cidade medieval.
+- Terreno apropriado para muralhas.
+- Espaço para cemitérios.
+- Cavernas e acessos subterrâneos.
+- Área reservada para masmorras.
+- Terrenos destinados à expansão urbana.
+
+Esta ilha será atingida por uma nevasca sobrenatural durante o primeiro capítulo.
+
+Não transforme permanentemente todo o terreno em neve. Prepare máscaras climáticas e materiais que permitam remover a neve após a derrota da bruxa.
+
+### ILHA 03 — Ilha das Planícies
+
+Dimensões: 5.000 × 4.000 metros.
+
+Altitude máxima: 300 metros.
+
+Características:
+
+- Grandes áreas de campos verdes.
+- Colinas suaves.
+- Lagos extensos.
+- Rios sinuosos.
+- Terras férteis.
+- Florestas próximas.
+- Grandes clareiras.
+- Praias navegáveis.
+- Cavernas.
+- Recursos minerais.
+- Áreas adequadas para construção de castelos, casas, fazendas e cidades.
+
+Esta será a principal ilha destinada à construção livre dos jogadores.
+
+Evite terrenos excessivamente inclinados nas regiões destinadas à construção.
+
+### ILHA 04 — Floresta Ancestral
+
+Dimensões: 3.500 × 3.000 metros.
+
+Altitude máxima: 800 metros.
+
+Características:
+
+- Florestas antigas.
+- Florestas de bambu.
+- Montanhas verdes.
+- Árvores gigantes.
+- Lagos naturais.
+- Rios.
+- Cachoeiras.
+- Cavernas.
+- Clareiras escondidas.
+- Formações rochosas.
+- Locais reservados para templos antigos.
+- Habitats destinados a pandas-vermelhos e guaxinins.
+
+Crie diferentes níveis de elevação e áreas naturais adequadas à exploração vertical.
+
+### ILHA 05 — Cordilheira Congelada
+
+Dimensões: 5.000 × 4.000 metros.
+
+Altitude máxima: 2.400 metros.
+
+Características:
+
+- Grandes cadeias montanhosas.
+- Picos nevados.
+- Geleiras.
+- Vales glaciais.
+- Lagos congelados.
+- Cavernas de gelo.
+- Florestas de coníferas.
+- Penhascos.
+- Desfiladeiros.
+- Passagens montanhosas.
+- Áreas subterrâneas.
+- Região reservada para vestígios do dragão de gelo.
+
+As montanhas deverão possuir silhuetas naturais, diferentes alturas e formações geológicas coerentes.
+
+Evite gerar apenas cones pontiagudos repetitivos.
+
+### ILHA 06 — Ilha Vulcânica
+
+Dimensões: 4.000 × 3.500 metros.
+
+Altitude máxima: 1.800 metros.
+
+Características:
+
+- Grande vulcão central.
+- Vulcões secundários menores.
+- Crateras.
+- Caldeiras.
+- Rios de lava.
+- Lagos de lava.
+- Campos de obsidiana.
+- Formações de basalto.
+- Terras de cinzas.
+- Fontes termais.
+- Cavernas vulcânicas.
+- Depósitos minerais.
+- Região montanhosa.
+- Caverna gigantesca destinada ao dragão de fogo.
+
+A caverna do dragão deverá possuir volume interno suficiente para acomodar uma criatura de grandes proporções e dois jogadores.
+
+### ILHA 07 — Ilha dos Pântanos
+
+Dimensões: 3.000 × 2.500 metros.
+
+Altitude máxima: 120 metros.
+
+Características:
+
+- Pântanos extensos.
+- Águas rasas.
+- Áreas inundáveis.
+- Manguezais em regiões costeiras apropriadas.
+- Pequenas ilhotas internas.
+- Rios lentos.
+- Lagos escuros.
+- Vegetação densa.
+- Formações rochosas.
+- Cavernas úmidas.
+- Clareiras.
+- Áreas reservadas para ruínas abandonadas.
+
+### ILHA 08 — Ilha Tropical
+
+Dimensões: 3.000 × 2.500 metros.
+
+Altitude máxima: 400 metros.
+
+Características:
+
+- Selvas tropicais.
+- Praias de areia clara.
+- Palmeiras.
+- Montanhas verdes.
+- Cachoeiras.
+- Lagoas.
+- Recifes de coral.
+- Cavernas marítimas.
+- Ilhotas costeiras.
+- Áreas reservadas para naufrágios.
+- Habitats de animais tropicais.
+
+### ILHA 09 — Ilha dos Penhascos
+
+Dimensões: 2.500 × 2.000 metros.
+
+Altitude máxima: 950 metros.
+
+Características:
+
+- Penhascos costeiros gigantescos.
+- Desfiladeiros.
+- Formações rochosas verticais.
+- Pontes naturais de pedra.
+- Cavernas.
+- Minas profundas.
+- Pequenas florestas.
+- Platôs elevados.
+- Áreas adequadas para construção de fortalezas.
+- Cachoeiras desembocando no oceano.
+
+### ILHA 10 — Ilha das Ruínas
+
+Dimensões: 2.000 × 1.500 metros.
+
+Altitude máxima: 250 metros.
+
+Características:
+
+- Florestas densas.
+- Colinas.
+- Formações rochosas.
+- Lagos.
+- Cavernas.
+- Regiões subterrâneas.
+- Áreas reservadas para templos.
+- Espaço para uma antiga civilização abandonada.
+- Locais destinados a passagens secretas e masmorras.
+
+## 5. Ilhas flutuantes
+
+Crie seis ilhas flutuantes principais.
+
+ATENÇÃO: as ilhas flutuantes deverão ser massas terrestres tridimensionais reais, compostas por terra, rochas, montanhas, vegetação e formações geológicas.
+
+Não quero nuvens simulando ilhas.
+
+Não quero discos planos, plataformas quadradas ou terrenos sem profundidade.
+
+Cada ilha deverá possuir:
+
+- Superfície superior explorável.
+- Espessura geológica real.
+- Laterais rochosas.
+- Parte inferior tridimensional.
+- Silhueta irregular.
+- Colisões coerentes com a geometria.
+- Penhascos.
+- Variações de altitude.
+- Cavernas quando aplicável.
+- Áreas adequadas para construções.
+- Materiais distintos para solo, rochas e vegetação.
+- Geometria fechada ou superfícies conectadas sem aberturas indevidas.
+
+As ilhas deverão permanecer estáticas em suas posições, sem exigir simulação física de massas gigantescas.
+
+### ILHA 11 — Jardim dos Céus
+
+Dimensões: 2.500 × 2.000 metros.
+
+Altitude de referência da superfície: 600 metros.
+
+Características:
+
+- Campos verdes.
+- Florestas.
+- Lagos.
+- Cachoeiras caindo em direção ao oceano.
+- Colinas.
+- Penhascos suspensos.
+- Áreas amplas destinadas à construção livre.
+- Formações rochosas inferiores.
+
+### ILHA 12 — Templo dos Ventos
+
+Dimensões: 3.000 × 2.500 metros.
+
+Altitude de referência: 1.000 metros.
+
+Características:
+
+- Montanhas suspensas.
+- Desfiladeiros.
+- Arcos naturais de pedra.
+- Plataformas naturais.
+- Ilhotas rochosas próximas.
+- Áreas reservadas para templos.
+- Espaços para futuras pontes suspensas.
+- Terreno adequado a desafios de exploração vertical.
+
+### ILHA 13 — Ilha de Cristal
+
+Dimensões: 2.000 × 2.000 metros.
+
+Altitude de referência: 1.400 metros.
+
+Características:
+
+- Grandes formações cristalinas.
+- Cristais azuis.
+- Cavernas luminosas.
+- Montanhas congeladas.
+- Lagos.
+- Cachoeiras congeladas.
+- Formações rochosas com minerais mágicos.
+- Regiões relacionadas ao dragão de gelo.
+
+### ILHA 14 — Domínio da Bruxa
+
+Dimensões: 3.500 × 3.000 metros.
+
+Altitude de referência: 1.800 metros.
+
+Características:
+
+- Florestas sombrias.
+- Montanhas.
+- Penhascos.
+- Formações rochosas escuras.
+- Pântanos suspensos.
+- Cavernas.
+- Platô destinado ao castelo da bruxa.
+- Locais reservados para laboratórios e masmorras.
+- Regiões corrompidas.
+
+### ILHA 15 — Santuário dos Dragões
+
+Dimensões: 1.500 × 1.200 metros.
+
+Altitude de referência: 2.500 metros.
+
+Características:
+
+- Formações rochosas gigantescas.
+- Cavernas.
+- Ninhos naturais de grandes proporções.
+- Lagos.
+- Áreas destinadas a templos antigos.
+- Vestígios geológicos relacionados aos dragões.
+- Locais secretos.
+- Penhascos.
+
+### ILHA 16 — Domínio do Rei Demônio
+
+Dimensões: 4.000 × 3.000 metros.
+
+Altitude de referência: 3.000 metros.
+
+Picos máximos: aproximadamente 3.500 metros.
+
+Características:
+
+- Montanhas negras.
+- Grandes desfiladeiros.
+- Campos de cinzas.
+- Rios de lava.
+- Cavernas profundas.
+- Formações rochosas ameaçadoras.
+- Terrenos corrompidos.
+- Área gigantesca destinada à fortaleza do Rei Demônio.
+- Áreas destinadas a campos de batalha.
+- Regiões subterrâneas.
+- Penhascos extremos.
+
+## 6. Biomas obrigatórios
+
+Implemente uma arquitetura orientada a dados capaz de representar os seguintes 20 biomas:
+
+1. Praias costeiras.
+2. Selvas tropicais.
+3. Florestas temperadas.
+4. Florestas de bambu.
+5. Planícies.
+6. Colinas.
+7. Montanhas rochosas.
+8. Montanhas nevadas.
+9. Tundras.
+10. Pântanos.
+11. Manguezais.
+12. Regiões vulcânicas.
+13. Terras de cinzas.
+14. Cavernas naturais.
+15. Cavernas cristalinas.
+16. Rios e lagos.
+17. Oceanos costeiros.
+18. Oceanos profundos.
+19. Florestas celestiais.
+20. Terras corrompidas.
+
+Cada bioma deverá possuir configurações próprias:
+
+- Temperatura.
+- Umidade.
+- Altitude.
+- Inclinação.
+- Tipo de solo.
+- Tipo de rocha.
+- Cor predominante.
+- Vegetação permitida.
+- Recursos minerais.
+- Fauna futura.
+- Distribuição de água.
+- Condições climáticas.
+- Densidade de vegetação.
+- Transições para biomas vizinhos.
+
+Evite divisões artificiais e abruptas entre biomas.
+
+## 7. Geração geológica
+
+Utilize técnicas de geração procedural determinística, combinadas com parâmetros manuais por ilha.
+
+Avalie e utilize quando apropriado:
+
+- FastNoiseLite.
+- Fractal Brownian Motion.
+- Ridged Noise.
+- Domain Warping.
+- Máscaras de altitude.
+- Máscaras de umidade.
+- Máscaras de temperatura.
+- Máscaras costeiras.
+- Erosão térmica.
+- Erosão hidráulica simplificada.
+- Geração de cadeias montanhosas.
+- Geração de vales.
+- Redes hidrográficas.
+- Distribuição controlada de cavernas.
+
+Cada ilha deverá possuir uma seed independente.
+
+A mesma seed e a mesma versão do gerador deverão reproduzir a mesma geografia.
+
+Não utilize exclusivamente ruído aleatório para definir todos os terrenos.
+
+A geração deverá respeitar áreas narrativas e características específicas de cada ilha.
+
+## 8. Oceanos e hidrografia
+
+Crie um oceano cobrindo a extensão horizontal do mundo.
+
+Implemente:
+
+- Superfície de água.
+- Fundo oceânico.
+- Variação de profundidade.
+- Regiões costeiras rasas.
+- Regiões oceânicas profundas.
+- Formações subaquáticas.
+- Recifes.
+- Entradas de cavernas marítimas.
+- Lagos internos.
+- Rios.
+- Cachoeiras.
+- Rios vulcânicos.
+- Lagos de lava.
+
+Os rios deverão seguir trajetórias coerentes com o relevo.
+
+Os lagos deverão ocupar depressões naturais.
+
+As cachoeiras deverão possuir origem, direção e destino coerentes.
+
+Prepare pontos de interesse futuros para baleias, orcas, pesca, mergulho e naufrágios.
+
+Não implemente os animais ou sistemas de pesca nesta etapa.
+
+## 9. Composição geográfica do mundo
+
+Crie um mapa-mestre contendo a posição de todas as ilhas.
+
+Garanta:
+
+- Distribuição equilibrada.
+- Distâncias navegáveis.
+- Rotas marítimas.
+- Ausência de sobreposição indevida entre ilhas.
+- Espaçamento adequado entre ilhas flutuantes.
+- Altura suficiente entre massas terrestres.
+- Visibilidade de pontos de interesse.
+- Progressão natural da exploração.
+
+A Ilha do Nômade deverá ficar próxima da Ilha do Reino.
+
+A Ilha das Planícies deverá possuir acesso marítimo relativamente conveniente às principais regiões iniciais.
+
+A Ilha Vulcânica deverá estar suficientemente afastada para representar uma expedição importante.
+
+As ilhas flutuantes deverão ser visíveis de determinadas regiões marítimas, respeitando os limites técnicos da renderização.
+
+## 10. Áreas narrativas reservadas
+
+Embora esta etapa seja exclusivamente geográfica, reserve áreas para:
+
+- Fogueira do nômade.
+- Praia inicial.
+- Porto do pescador.
+- Cidade congelada.
+- Castelo real.
+- Masmorras reais.
+- Base dos jogadores.
+- Vilarejo dos refugiados.
+- Caverna do dragão de fogo.
+- Vestígios do dragão de gelo.
+- Castelo da bruxa.
+- Santuário dos dragões.
+- Fortaleza do Rei Demônio.
+- Campos de batalha.
+- Áreas agrícolas.
+- Minas.
+- Templos.
+- Naufrágios.
+- Habitats de animais.
+
+Utilize marcadores editáveis no Godot para identificar essas posições.
+
+Não implemente a campanha, NPCs ou eventos narrativos.
+
+## 11. Vegetação preliminar
+
+Crie uma distribuição procedural preliminar de vegetação para demonstrar a identidade de cada bioma.
+
+Inclua, conforme apropriado:
+
+- Pinheiros.
+- Carvalhos.
+- Coníferas.
+- Árvores antigas.
+- Bambus.
+- Palmeiras.
+- Arbustos.
+- Grama.
+- Flores.
+- Cogumelos.
+- Vegetação aquática.
+- Árvores secas.
+- Troncos caídos.
+
+Utilize modelos simples estilizados, temporários ou procedurais.
+
+Identifique claramente recursos provisórios.
+
+Evite colocar vegetação em:
+
+- Lagos.
+- Oceanos.
+- Rios de lava.
+- Penhascos impróprios.
+- Interiores de cavernas incompatíveis.
+- Áreas reservadas para construções.
+
+Utilize MultiMesh e outros mecanismos de instanciamento quando apropriado.
+
+## 12. Direção artística
+
+A identidade visual deverá combinar:
+
+- Fantasia medieval.
+- Atmosfera nórdica.
+- Elementos vikings.
+- Paisagens grandiosas.
+- Natureza estilizada.
+- Low Poly detalhado.
+- Formações rochosas convincentes.
+- Paletas naturais.
+- Contrastes climáticos.
+- Iluminação cinematográfica.
+- Distância visual expressiva.
+- Sensação de escala e profundidade.
+
+Evite:
+
+- Terrenos completamente planos.
+- Ilhas quadradas.
+- Montanhas perfeitamente cônicas.
+- Formações repetitivas.
+- Cores excessivamente saturadas.
+- Aparência de jogo infantil genérico.
+- Ilhas flutuantes semelhantes a nuvens.
+- Geometria sem espessura.
+- Cenários vazios sem composição.
+
+## 13. Arquitetura técnica
+
+Não carregue os 576 km² simultaneamente em resolução máxima.
+
+Implemente uma arquitetura modular baseada em:
+
+- World Streaming.
+- Chunks.
+- LOD.
+- Carregamento progressivo.
+- Descarregamento de setores.
+- Geometria simplificada para regiões distantes.
+- Colisões somente nas áreas necessárias.
+- MultiMesh.
+- Frustum Culling.
+- Occlusion Culling quando aplicável.
+- Cache de terrenos.
+- Geração determinística.
+- Persistência por região.
+- Identificadores únicos.
+
+Avalie a necessidade de coordenadas regionais, floating origin ou outras soluções para problemas de precisão espacial.
+
+Não implemente floating origin ingenuamente de maneira incompatível com o futuro multiplayer.
+
+Não utilize terrenos voxels como dependência obrigatória nesta etapa.
+
+Utilize heightmaps ou meshes para terrenos marítimos e meshes tridimensionais apropriados para as ilhas flutuantes.
+
+Avalie Terrain3D, caso seja compatível com a versão instalada do Godot, sem tornar esse plugin uma dependência desnecessária para toda a geografia.
+
+Garanta continuidade geométrica entre chunks com diferentes níveis de detalhe.
+
+## 14. Resoluções e níveis de detalhe
+
+Implemente pelo menos quatro níveis de detalhe.
+
+- LOD 0: exploração próxima.
+- LOD 1: região intermediária.
+- LOD 2: paisagem distante.
+- LOD 3: representação simplificada no horizonte.
+
+As resoluções deverão ser configuráveis.
+
+Evite gerar um único mesh gigantesco para cada ilha.
+
+Não gere colisões complexas para todos os níveis de detalhe.
+
+Garanta que a transição entre chunks não produza buracos, rachaduras ou descontinuidades.
+
+Documente o orçamento de memória, quantidade de vértices, triângulos e regiões carregadas.
+
+## 15. Editor e configurações
+
+Organize parâmetros editáveis utilizando Resources do Godot ou formatos equivalentes.
+
+Permita alterar:
+
+- Seed global.
+- Seed individual.
+- Posição das ilhas.
+- Dimensões.
+- Altitude.
+- Espessura das ilhas flutuantes.
+- Altura das montanhas.
+- Intensidade de erosão.
+- Distribuição de biomas.
+- Densidade de vegetação.
+- Nível do mar.
+- Distância de renderização.
+- Resolução do terreno.
+- Quantidade de chunks ativos.
+
+Crie ferramentas de geração individual e regeneração completa.
+
+A regeneração deverá preservar versões anteriores ou criar snapshots.
+
+As ferramentas deverão permitir desenvolver tanto por programação quanto pelo editor gráfico do Godot.
+
+## 16. Câmera de exploração geográfica
+
+Implemente uma câmera livre para validar o mundo.
+
+Controles:
+
+- W: avançar.
+- S: recuar.
+- A: esquerda.
+- D: direita.
+- Espaço: subir.
+- Ctrl: descer.
+- Shift: aumentar velocidade.
+- Mouse: controlar direção.
+- Scroll: ajustar velocidade.
+- Esc: liberar cursor.
+- F1: exibir controles.
+- F2: alternar modo de inspeção de colisões.
+- F3: exibir diagnóstico.
+- F4: alternar visualização de biomas.
+- F5: comportamento padrão de execução pelo editor.
+- F6: visualização de chunks.
+- F7: visualização de LOD.
+- M: abrir mapa geográfico.
+- T: abrir menu de teletransporte entre ilhas.
+
+Disponibilize velocidades configuráveis para exploração próxima e travessia rápida do mundo.
+
+Implemente dois modos:
+
+1. Voo livre sem colisão para inspeção geográfica.
+2. Modo de teste físico para caminhar, cair e verificar a solidez das superfícies.
+
+A câmera deverá permitir voar acima, abaixo e ao redor das ilhas flutuantes.
+
+## 17. Painel de diagnóstico
+
+Exiba:
+
+- FPS.
+- Tempo de frame.
+- Posição X, Y e Z.
+- Altitude.
+- Bioma atual.
+- Ilha atual.
+- Chunk atual.
+- Chunks carregados.
+- Nível de detalhe.
+- Quantidade de triângulos, quando disponível.
+- Consumo estimado de memória, quando disponível.
+- Velocidade da câmera.
+- Estado das colisões.
+- Seed do mundo.
+
+Crie um menu de teletransporte contendo as 16 ilhas.
+
+## 18. Estrutura de arquivos sugerida
+
+Organize o projeto aproximadamente da seguinte maneira:
+
+```text
+Projeto_Thais/
+├── project.godot
+├── README.md
+├── AGENTS.md
+├── CHANGELOG.md
+├── INICIAR.bat
+├── GERAR_MUNDO.bat
+├── VALIDAR_MUNDO.bat
+├── assets/
+│   ├── terrain/
+│   ├── vegetation/
+│   ├── materials/
+│   ├── textures/
+│   └── shaders/
+├── scenes/
+│   ├── world/
+│   ├── islands/
+│   ├── ocean/
+│   ├── caves/
+│   ├── camera/
+│   └── debug/
+├── scripts/
+│   ├── terrain/
+│   ├── geography/
+│   ├── streaming/
+│   ├── generation/
+│   ├── hydrology/
+│   ├── biomes/
+│   ├── camera/
+│   └── debug/
+├── resources/
+│   ├── world/
+│   ├── islands/
+│   ├── terrain_profiles/
+│   └── biomes/
+├── generated/
+│   ├── terrain/
+│   ├── meshes/
+│   ├── heightmaps/
+│   └── snapshots/
+├── tools/
+├── tests/
+└── docs/
+```
+
+Adapte essa estrutura aos arquivos existentes e às necessidades reais do projeto.
+
+## 19. Testes obrigatórios
+
+Implemente testes automatizados para verificar:
+
+- Existência das 16 ilhas.
+- Existência dos 20 biomas configurados.
+- Dimensões corretas.
+- Altitudes corretas.
+- Limites do mundo.
+- Ausência de sobreposição geométrica indevida.
+- Determinismo das seeds.
+- Continuidade entre chunks.
+- Continuidade entre níveis de detalhe.
+- Existência de colisões físicas.
+- Solidez das superfícies das ilhas.
+- Presença da geometria inferior das ilhas flutuantes.
+- Ausência de buracos indevidos.
+- Carregamento e descarregamento de regiões.
+- Funcionamento da câmera livre.
+- Teletransporte.
+- Inicialização da cena principal.
+- Carregamento das configurações.
+- Consumo de recursos.
+- Ausência de erros impeditivos de execução.
+
+Utilize testes com raycasts e corpos físicos para validar superfícies.
+
+Teste posições representativas de todas as ilhas.
+
+Quando uma ilha possuir cavernas, diferencie as aberturas intencionais dos defeitos de geometria.
+
+Não invente resultados.
+
+Caso o Godot não esteja disponível no ambiente de execução, entregue os testes e scripts de validação local, registrando explicitamente que eles não foram executados.
+
+## 20. Metas de desempenho
+
+No hardware informado, busque:
+
+- 60 FPS em 1080p.
+- Carregamento progressivo sem travamentos prolongados.
+- Ausência de crescimento ilimitado de memória.
+- Consumo de RAM compatível com um computador de 16 GB.
+- Uso controlado de VRAM.
+- Possibilidade de visualizar ilhas distantes.
+- Navegação fluida em velocidades elevadas.
+- Colisões estáveis.
+
+Essas são metas, não resultados garantidos.
+
+Crie configurações gráficas de desenvolvimento:
+
+- Baixa.
+- Média.
+- Alta.
+- Ultra.
+- Inspeção geográfica.
+
+## 21. Documentação
+
+Crie documentação contendo:
+
+- Mapa geral do mundo.
+- Coordenadas de cada ilha.
+- Dimensões de cada ilha.
+- Altitudes.
+- Biomas.
+- Perfis de terreno.
+- Áreas reservadas para construções.
+- Sistema de geração.
+- Sistema de streaming.
+- Arquitetura de LOD.
+- Sistema de colisões.
+- Procedimentos para regenerar terrenos.
+- Procedimentos para editar manualmente.
+- Instruções de execução.
+- Controles da câmera.
+- Resultados dos testes.
+- Limitações.
+- Problemas conhecidos.
+- Próximas etapas.
+
+Gere também, quando tecnicamente possível:
+
+- Mapa-múndi PNG.
+- Mapa topográfico PNG.
+- Mapa de biomas PNG.
+- Mapa de altitudes PNG.
+- Heightmaps em formato apropriado.
+- Mapa de distribuição das ilhas flutuantes.
+- Visualização lateral do mundo.
+- Manifesto JSON contendo todas as ilhas.
+
+Os mapas deverão ser derivados da geografia efetivamente criada, e não imagens genéricas sem correspondência com os terrenos.
+
+## 22. Entrega final
+
+Caso esteja trabalhando em um ambiente capaz de gerar arquivos, crie efetivamente todos os arquivos necessários.
+
+Disponibilize um pacote compactado contendo:
+
+- Projeto Godot.
+- Cenas.
+- Scripts.
+- Resources.
+- Materiais.
+- Shaders.
+- Configurações.
+- Ferramentas.
+- Testes.
+- Documentação.
+- Mapas.
+- Terrenos gerados ou ferramentas necessárias para gerá-los.
+
+Nome sugerido:
+
+Projeto_Thais_Fase_01_Geografia.zip
+
+Caso a geração completa dos terrenos resulte em um arquivo excessivamente grande, disponibilize um pacote contendo o projeto e um gerador local determinístico.
+
+Esse gerador deverá produzir as ilhas nas dimensões especificadas sem exigir modelagem manual de cada terreno.
+
+Verifique a existência e a integridade do pacote antes de disponibilizá-lo.
+
+Não invente links de download.
+
+## 23. Restrições desta fase
+
+NÃO implemente ainda:
+
+- NPCs.
+- Diálogos.
+- Campanha.
+- Combate.
+- Inventário.
+- Agricultura funcional.
+- Pesca funcional.
+- Dragões.
+- Animais com inteligência artificial.
+- Construção funcional.
+- Multiplayer completo.
+- Castelos definitivos.
+- Vilarejos definitivos.
+
+Reserve espaços geográficos e prepare pontos de extensão para esses sistemas.
+
+O foco absoluto desta fase é criar uma base geográfica sólida, bonita, ampla, otimizada, expansível e tecnicamente utilizável.
+
+## 24. Método de execução
+
+Execute o trabalho na seguinte ordem:
+
+1. Inspecione os arquivos disponíveis.
+2. Verifique a versão e as ferramentas do Godot.
+3. Defina a arquitetura geográfica.
+4. Crie o mapa-mestre das 16 ilhas.
+5. Implemente os Resources de configuração.
+6. Desenvolva o gerador de terrenos.
+7. Gere a Ilha do Nômade.
+8. Valide geometria e colisões.
+9. Gere as demais ilhas marítimas.
+10. Desenvolva as ilhas flutuantes.
+11. Implemente oceanos e hidrografia.
+12. Distribua os biomas.
+13. Implemente LOD e streaming.
+14. Adicione vegetação preliminar.
+15. Implemente a câmera de exploração.
+16. Implemente o painel de diagnóstico.
+17. Execute os testes disponíveis.
+18. Corrija problemas encontrados.
+19. Gere a documentação e os mapas.
+20. Prepare o pacote final.
+
+Caso encontre um bloqueio, registre-o e continue as demais tarefas independentes.
+
+Não interrompa o trabalho apenas para solicitar aprovação de decisões técnicas rotineiras.
+
+Não declare o projeto concluído sem evidências.
+
+Se não conseguir implementar todas as funcionalidades na sessão atual, entregue a parte funcional obtida, identificando precisamente o que falta.
+
+## 25. Critério final de aceitação
+
+A fase somente será considerada concluída quando for possível abrir o projeto no Godot, executar a cena principal e explorar a geografia utilizando uma câmera livre.
+
+O usuário deverá conseguir:
+
+- Voar pelo mundo.
+- Visitar as 16 ilhas.
+- Observar montanhas nevadas.
+- Explorar planícies.
+- Visualizar o oceano.
+- Inspecionar vulcões.
+- Observar lagos e rios.
+- Voar por baixo das ilhas flutuantes.
+- Verificar a geometria inferior das ilhas.
+- Testar colisões físicas.
+- Identificar biomas.
+- Alternar níveis de detalhe.
+- Visualizar chunks.
+- Teletransportar-se entre regiões.
+- Editar configurações.
+- Regenerar terrenos individualmente.
+
+O mundo precisa parecer um arquipélago de fantasia medieval nórdica, e não um conjunto de plataformas desconectadas.
+
+Inicie agora a implementação efetiva da Fase 01 — Modelagem Geográfica do Mundo.

@@ -1,0 +1,152 @@
+{
+  "version": "carpet_v1",
+  "enabled": true,
+  "cell_size": 4.0,
+  "grids": [
+    120,
+    60,
+    30
+  ],
+  "distances": [
+    8,
+    16,
+    28
+  ],
+  "max_instances": 320000,
+  "max_triangles": 900000,
+  "max_cells": 175,
+  "samples_per_frame": 3500,
+  "time_budget_usec": 2600,
+  "brush_radius": 8,
+  "max_brushes": 256,
+  "islands": {
+    "nomade": {
+      "coverage": 1,
+      "color": "#829951",
+      "beach_height": 5,
+      "humidity": 0.71,
+      "max_slope": 32,
+      "ground": "grass"
+    },
+    "reino": {
+      "coverage": 1,
+      "color": "#7b914e",
+      "beach_height": 13,
+      "humidity": 0.65,
+      "max_slope": 32,
+      "ground": "grass"
+    },
+    "planicies": {
+      "coverage": 1,
+      "color": "#8c9f5a",
+      "beach_height": 14,
+      "humidity": 0.66,
+      "max_slope": 32,
+      "ground": "grass"
+    },
+    "ancestral": {
+      "coverage": 0.9,
+      "color": "#72884e",
+      "beach_height": 14,
+      "humidity": 0.88,
+      "max_slope": 32,
+      "ground": "moss"
+    },
+    "congelada": {
+      "coverage": 0,
+      "color": "#a9b69b",
+      "beach_height": 8,
+      "humidity": 0.45,
+      "max_slope": 30,
+      "ground": "snow"
+    },
+    "vulcanica": {
+      "coverage": 0,
+      "color": "#95866f",
+      "beach_height": 0,
+      "humidity": 0.12,
+      "max_slope": 30,
+      "ground": "ash"
+    },
+    "pantanos": {
+      "coverage": 0.4,
+      "color": "#73844b",
+      "beach_height": 3,
+      "humidity": 0.95,
+      "max_slope": 25,
+      "ground": "moss"
+    },
+    "tropical": {
+      "coverage": 0.78,
+      "color": "#7f9b48",
+      "beach_height": 19,
+      "humidity": 0.85,
+      "max_slope": 32,
+      "ground": "tropical"
+    },
+    "penhascos": {
+      "coverage": 0.5,
+      "color": "#788755",
+      "beach_height": 14,
+      "humidity": 0.5,
+      "max_slope": 30,
+      "ground": "grass"
+    },
+    "ruinas": {
+      "coverage": 0.7,
+      "color": "#798e51",
+      "beach_height": 14,
+      "humidity": 0.7,
+      "max_slope": 32,
+      "ground": "moss"
+    },
+    "jardim": {
+      "coverage": 1,
+      "color": "#8a9f5f",
+      "beach_height": 14,
+      "humidity": 0.75,
+      "max_slope": 32,
+      "ground": "grass"
+    },
+    "ventos": {
+      "coverage": 0.85,
+      "color": "#82925a",
+      "beach_height": 14,
+      "humidity": 0.37,
+      "max_slope": 32,
+      "ground": "grass"
+    },
+    "cristal": {
+      "coverage": 0,
+      "color": "#b2b0c1",
+      "beach_height": 14,
+      "humidity": 0.45,
+      "max_slope": 25,
+      "ground": "snow"
+    },
+    "bruxa": {
+      "coverage": 0,
+      "color": "#9c8875",
+      "beach_height": 14,
+      "humidity": 0.72,
+      "max_slope": 28,
+      "ground": "corrupted"
+    },
+    "dragoes": {
+      "coverage": 0.22,
+      "color": "#7c8b56",
+      "beach_height": 14,
+      "humidity": 0.4,
+      "max_slope": 28,
+      "ground": "moss"
+    },
+    "demonio": {
+      "coverage": 0,
+      "color": "#8c796b",
+      "beach_height": 14,
+      "humidity": 0.08,
+      "max_slope": 25,
+      "ground": "ash"
+    }
+  }
+}

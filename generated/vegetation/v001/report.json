@@ -1,0 +1,311 @@
+{
+  "version": "vegetation_v1",
+  "snapshot": "v001",
+  "config_sha256": "977ba41fbdd056d107d7337566a193bc00dc5a5dd42c73e3612a6850ab1e0166",
+  "islands": [
+    {
+      "id": "nomade",
+      "records": 4833,
+      "counts_by_lod": [
+        4184,
+        508,
+        141
+      ],
+      "species": {
+        "bush": 213,
+        "log": 56,
+        "oak": 241,
+        "pine": 583,
+        "rock": 83,
+        "coastal": 897,
+        "fern": 656,
+        "flower": 220,
+        "grass": 1103,
+        "mushroom": 381,
+        "tuft": 400
+      }
+    },
+    {
+      "id": "reino",
+      "records": 128840,
+      "counts_by_lod": [
+        109992,
+        14528,
+        4320
+      ],
+      "species": {
+        "oak": 6564,
+        "pine": 16195,
+        "coastal": 7307,
+        "fern": 21102,
+        "flower": 5212,
+        "grass": 37657,
+        "mushroom": 8887,
+        "tuft": 15200,
+        "bush": 6617,
+        "log": 602,
+        "rock": 3497
+      }
+    },
+    {
+      "id": "planicies",
+      "records": 329487,
+      "counts_by_lod": [
+        307607,
+        18625,
+        3255
+      ],
+      "species": {
+        "coastal": 17742,
+        "fern": 10029,
+        "flower": 37111,
+        "grass": 163206,
+        "bush": 20297,
+        "oak": 4784,
+        "pine": 5031,
+        "rock": 9851,
+        "tuft": 60857,
+        "log": 579
+      }
+    },
+    {
+      "id": "ancestral",
+      "records": 111553,
+      "counts_by_lod": [
+        96315,
+        11534,
+        3704
+      ],
+      "species": {
+        "ancient": 7177,
+        "bamboo": 10648,
+        "bush": 3397,
+        "log": 692,
+        "oak": 1876,
+        "rock": 3080,
+        "coastal": 7715,
+        "fern": 31372,
+        "flower": 4271,
+        "grass": 20295,
+        "mushroom": 7507,
+        "tuft": 13523
+      }
+    },
+    {
+      "id": "congelada",
+      "records": 14822,
+      "counts_by_lod": [
+        10046,
+        3450,
+        1326
+      ],
+      "species": {
+        "rock": 5219,
+        "grass": 2236,
+        "tuft": 4326,
+        "dead_tree": 393,
+        "conifer": 2648
+      }
+    },
+    {
+      "id": "vulcanica",
+      "records": 4561,
+      "counts_by_lod": [
+        1921,
+        1888,
+        752
+      ],
+      "species": {
+        "rock": 4296,
+        "dead_tree": 160,
+        "crystal": 105
+      }
+    },
+    {
+      "id": "pantanos",
+      "records": 110630,
+      "counts_by_lod": [
+        99633,
+        9319,
+        1678
+      ],
+      "species": {
+        "fern": 12961,
+        "grass": 19637,
+        "reed": 20528,
+        "tuft": 30601,
+        "bush": 8240,
+        "dead_tree": 5082,
+        "log": 2028,
+        "oak": 2399,
+        "rock": 2579,
+        "mushroom": 6575
+      }
+    },
+    {
+      "id": "tropical",
+      "records": 126267,
+      "counts_by_lod": [
+        111711,
+        11611,
+        2945
+      ],
+      "species": {
+        "mushroom": 5400,
+        "ancient": 2021,
+        "bush": 7341,
+        "log": 544,
+        "oak": 4023,
+        "palm": 9781,
+        "rock": 2493,
+        "coastal": 6677,
+        "fern": 33972,
+        "flower": 11538,
+        "grass": 28325,
+        "tuft": 14152
+      }
+    },
+    {
+      "id": "penhascos",
+      "records": 10642,
+      "counts_by_lod": [
+        8025,
+        1982,
+        635
+      ],
+      "species": {
+        "bush": 485,
+        "conifer": 552,
+        "rock": 3604,
+        "coastal": 123,
+        "grass": 3515,
+        "tuft": 2109,
+        "flower": 254
+      }
+    },
+    {
+      "id": "ruinas",
+      "records": 35204,
+      "counts_by_lod": [
+        30058,
+        3975,
+        1171
+      ],
+      "species": {
+        "bush": 1816,
+        "oak": 1867,
+        "pine": 4389,
+        "rock": 902,
+        "coastal": 2683,
+        "fern": 5514,
+        "flower": 1420,
+        "grass": 9933,
+        "mushroom": 2565,
+        "tuft": 3918,
+        "log": 197
+      }
+    },
+    {
+      "id": "jardim",
+      "records": 112507,
+      "counts_by_lod": [
+        102541,
+        8134,
+        1832
+      ],
+      "species": {
+        "bush": 7099,
+        "oak": 4078,
+        "pine": 4393,
+        "rock": 2300,
+        "fern": 12692,
+        "flower": 23931,
+        "grass": 45063,
+        "tuft": 12662,
+        "log": 289
+      }
+    },
+    {
+      "id": "ventos",
+      "records": 62835,
+      "counts_by_lod": [
+        50331,
+        9426,
+        3078
+      ],
+      "species": {
+        "bush": 3244,
+        "conifer": 3902,
+        "rock": 14799,
+        "flower": 2211,
+        "grass": 24167,
+        "tuft": 14512
+      }
+    },
+    {
+      "id": "cristal",
+      "records": 10821,
+      "counts_by_lod": [
+        5624,
+        3705,
+        1492
+      ],
+      "species": {
+        "conifer": 441,
+        "crystal": 5729,
+        "rock": 2787,
+        "tuft": 1864
+      }
+    },
+    {
+      "id": "bruxa",
+      "records": 80933,
+      "counts_by_lod": [
+        63826,
+        12711,
+        4396
+      ],
+      "species": {
+        "rock": 7665,
+        "fern": 6559,
+        "mushroom": 10751,
+        "tuft": 33736,
+        "bush": 1878,
+        "crystal": 4967,
+        "dead_tree": 14008,
+        "log": 1369
+      }
+    },
+    {
+      "id": "dragoes",
+      "records": 9950,
+      "counts_by_lod": [
+        7920,
+        1549,
+        481
+      ],
+      "species": {
+        "bush": 488,
+        "conifer": 618,
+        "rock": 2472,
+        "flower": 302,
+        "grass": 3845,
+        "tuft": 2225
+      }
+    },
+    {
+      "id": "demonio",
+      "records": 16064,
+      "counts_by_lod": [
+        6706,
+        6681,
+        2677
+      ],
+      "species": {
+        "dead_tree": 1353,
+        "rock": 13302,
+        "crystal": 1409
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/albedo.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/normal_gl.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/roughness.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/ao.png" id="4"]
+
+[resource]
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_texture = ExtResource("2")
+roughness_texture = ExtResource("3")
+roughness_texture_channel = 0
+ao_enabled = true
+ao_texture = ExtResource("4")
+ao_texture_channel = 0

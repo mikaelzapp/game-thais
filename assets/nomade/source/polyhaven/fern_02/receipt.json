@@ -1,0 +1,19 @@
+{
+  "id": "fern_02",
+  "main": "fern_02_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/fern_02",
+  "downloaded_at": "2026-12-29T03:01:05.581888+00:00",
+  "files": {
+    "fern_02_1k.blend": "1bfb6e12d805cc97035c8cbd051187ca6db650e3157fd8884afcf66a6c4e78eb",
+    "textures/fern_02_alpha_1k.png": "ea3c64284c7ebdeedf484d2d816eae92825ec526140c3bb83859ddc7a64001f9",
+    "textures/fern_02_diff_1k.jpg": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029",
+    "textures/fern_02_nor_gl_1k.exr": "318209d70836a9b078c395a2df26bcc732dae3df248ecd5d827005da7c8ff174",
+    "textures/fern_02_rough_1k.exr": "6bde0113a818f78ebcce524fe417b9617a8aadf2873a1948fdbb200cc27eaf3c"
+  },
+  "source_sha256": "4f61a5fd6abbaabec56ec036b345817f57bf792177b730ed29f6fba54a3ff20c",
+  "ingest": "local-zip",
+  "original_archive_name": "fern_02_1k.blend.zip",
+  "source_archive_in_package": false
+}

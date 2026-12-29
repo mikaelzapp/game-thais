@@ -1,0 +1,77 @@
+{
+  "id": "grass_bermuda_01",
+  "source_sha256": {
+    "grass_bermuda_01_1k.blend": "6ff15e278219947ce8013663f918fc3ae074f19157ace2f2dcfb3484e2e4e654",
+    "textures/grass_bermuda_01_alpha_1k.png": "e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e",
+    "textures/grass_bermuda_01_diff_1k.jpg": "ef202eeb8f8fb3312446009acecc87e5679a7d612e4dee859d8a849e00af5fcb",
+    "textures/grass_bermuda_01_nor_gl_1k.exr": "7aab2717abf1395f618639038c873901ef56ccddaceb785120d3c92bf25efe85",
+    "textures/grass_bermuda_01_rough_1k.exr": "d2f7d214ed82da77531027b8f865613d41d0b92582e5054a79fc025970e34cf8"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 83,
+      "materials": 1,
+      "height_m": 0.04,
+      "file": "lod0.glb",
+      "source_objects": [
+        "grass_bermuda_01_medium_c",
+        "grass_bermuda_01_medium_b",
+        "grass_bermuda_01_medium_a",
+        "grass_bermuda_01_medium_e",
+        "grass_bermuda_01_medium_d"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 45,
+      "materials": 1,
+      "height_m": 0.04,
+      "file": "lod1.glb",
+      "source_objects": [
+        "grass_bermuda_01_medium_c",
+        "grass_bermuda_01_medium_b",
+        "grass_bermuda_01_medium_a",
+        "grass_bermuda_01_medium_e",
+        "grass_bermuda_01_medium_d"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 24,
+      "materials": 1,
+      "height_m": 0.04,
+      "file": "lod2.glb",
+      "source_objects": [
+        "grass_bermuda_01_medium_c",
+        "grass_bermuda_01_medium_b",
+        "grass_bermuda_01_medium_a",
+        "grass_bermuda_01_medium_e",
+        "grass_bermuda_01_medium_d"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 12,
+      "materials": 1,
+      "height_m": 0.04,
+      "file": "lod3.glb",
+      "source_objects": [
+        "grass_bermuda_01_medium_c",
+        "grass_bermuda_01_medium_b",
+        "grass_bermuda_01_medium_a",
+        "grass_bermuda_01_medium_e",
+        "grass_bermuda_01_medium_d"
+      ]
+    }
+  ],
+  "files": {
+    "grass_bermuda_01_color.png": "c077c89299d0cb8b321bfda9b7a1bb9ea53d2a3257e2553b7c0c670db004b1cc",
+    "grass_bermuda_01_normal.png": "9b30e54059033a06e2d6a6507418e2881d5ad25bdb046acf260bd9d3f93cde33",
+    "grass_bermuda_01_orm.png": "cdc2aba4fc9eace68053fe9547aff3726f469732e0b330dd5dfcaf43cd888392",
+    "lod0.glb": "49e5f172f07b2f76dd9e26ac07fe366b75a90adbdc4f8e2205995bd7810c4a60",
+    "lod1.glb": "2ff9de1efce2150be00dc546bb948526f50cb7f524c3aadc9daa3c99e2a9105d",
+    "lod2.glb": "32b3e29e2a9911e62f26e0abd099620e6b0b0c1ba51728b859121362f9dd3a33",
+    "lod3.glb": "2230756defb0747992261bd2210ff7447cfa6ba7dbbbb5c2225c41caa77c1dbe"
+  }
+}

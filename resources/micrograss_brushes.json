@@ -1,0 +1,53 @@
+{
+  "version": "micrograss_v1",
+  "brushes": [
+    {
+      "island": "nomade",
+      "x": -110.41666412353516,
+      "z": 33.85416793823242,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    },
+    {
+      "island": "reino",
+      "x": 346.3541564941406,
+      "z": 854.1666870117188,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    },
+    {
+      "island": "planicies",
+      "x": -200.5208282470703,
+      "z": 315.1041564941406,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    },
+    {
+      "island": "ancestral",
+      "x": -533.8541870117188,
+      "z": 20.83333396911621,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    },
+    {
+      "island": "jardim",
+      "x": -8.055706977844238,
+      "z": 205.5161895751953,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    },
+    {
+      "island": "ventos",
+      "x": -549.7587890625,
+      "z": 258.9968566894531,
+      "radius": 12,
+      "mode": "add",
+      "label": "Reforço inicial sugerido ao redor de área narrativa, fora da reserva"
+    }
+  ]
+}

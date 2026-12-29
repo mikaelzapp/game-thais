@@ -1,0 +1,134 @@
+{
+  "version": "micrograss_v1",
+  "patch_cells": 2,
+  "distances": [
+    26,
+    66,
+    112
+  ],
+  "density": [
+    2.0,
+    0.6,
+    0.18
+  ],
+  "max_instances": 56000,
+  "max_patches": 180,
+  "max_triangles": 1450000,
+  "builds_per_frame": 1,
+  "brush_radius": 12,
+  "max_brushes": 256,
+  "islands": {
+    "nomade": {
+      "density": 1.2,
+      "slope": 35,
+      "min_height": 2.5,
+      "max_height": 100,
+      "color": "#a3b87a"
+    },
+    "reino": {
+      "density": 1.1,
+      "slope": 34,
+      "min_height": 6,
+      "max_height": 700,
+      "color": "#a0b67a"
+    },
+    "planicies": {
+      "density": 1.25,
+      "slope": 35,
+      "min_height": 5,
+      "max_height": 350,
+      "color": "#b2c385"
+    },
+    "ancestral": {
+      "density": 0.94,
+      "slope": 35,
+      "min_height": 5,
+      "max_height": 850,
+      "color": "#8ca66d"
+    },
+    "congelada": {
+      "density": 0,
+      "slope": 30,
+      "min_height": 5,
+      "max_height": 600,
+      "color": "#a9b69b"
+    },
+    "vulcanica": {
+      "density": 0,
+      "slope": 30,
+      "min_height": 5,
+      "max_height": 0,
+      "color": "#95866f"
+    },
+    "pantanos": {
+      "density": 0.7,
+      "slope": 25,
+      "min_height": 2,
+      "max_height": 130,
+      "color": "#8d9c60"
+    },
+    "tropical": {
+      "density": 0.95,
+      "slope": 32,
+      "min_height": 9,
+      "max_height": 450,
+      "color": "#98b16a"
+    },
+    "penhascos": {
+      "density": 0.44,
+      "slope": 30,
+      "min_height": 8,
+      "max_height": 850,
+      "color": "#a0ab77"
+    },
+    "ruinas": {
+      "density": 0.9,
+      "slope": 32,
+      "min_height": 5,
+      "max_height": 300,
+      "color": "#92a76b"
+    },
+    "jardim": {
+      "density": 1.2,
+      "slope": 35,
+      "min_height": 3,
+      "max_height": 300,
+      "color": "#b1c78b"
+    },
+    "ventos": {
+      "density": 0.88,
+      "slope": 32,
+      "min_height": 4,
+      "max_height": 400,
+      "color": "#a7b67e"
+    },
+    "cristal": {
+      "density": 0,
+      "slope": 25,
+      "min_height": 3,
+      "max_height": 0,
+      "color": "#b2b0c1"
+    },
+    "bruxa": {
+      "density": 0.2,
+      "slope": 28,
+      "min_height": 4,
+      "max_height": 500,
+      "color": "#9c8875"
+    },
+    "dragoes": {
+      "density": 0.3,
+      "slope": 28,
+      "min_height": 5,
+      "max_height": 300,
+      "color": "#9aa675"
+    },
+    "demonio": {
+      "density": 0,
+      "slope": 25,
+      "min_height": 4,
+      "max_height": 0,
+      "color": "#8c796b"
+    }
+  }
+}

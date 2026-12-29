@@ -1,0 +1,1 @@
+Armazene aqui capturas reais de execução no Godot (Nômade, Planícies, Ancestral, Jardim, Cristal, Vulcânica), com preset, resolução, qualidade e FPS. Nenhuma captura gráfica foi produzida nesta revisão.

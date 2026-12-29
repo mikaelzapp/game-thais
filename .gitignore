@@ -1,0 +1,23 @@
+# Godot
+.godot/
+.import/
+.mono/
+
+# Builds
+/build/
+/builds/
+/exports/
+*.exe
+*.pck
+
+# Arquivos temporarios
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Credenciais
+.env
+.env.local

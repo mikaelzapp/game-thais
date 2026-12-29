@@ -1,0 +1,61 @@
+{
+  "id": "flower_empodium",
+  "source_sha256": {
+    "flower_empodium_1k.blend": "9d4559df23311c4d7dcf8a0f0aefc8345d0e24954dc2d7af169fa22de428687e",
+    "textures/flower_empodium_alpha_1k.png": "41aa40a0f570160ca64e8d99e49b4eecdc852158a6b021545831f0d654b0529e",
+    "textures/flower_empodium_diff_1k.jpg": "eca8de7f24d5612d918ddd02339698f9c44b00ad5a9d2fb61d6acda267786129",
+    "textures/flower_empodium_nor_gl_1k.exr": "85d669b3164174463934a6fac24b602ba9c6c87fd61b38e84ce2177035af22ed",
+    "textures/flower_empodium_rough_1k.exr": "3a423e726f0ad1101b7da7e5f1cde47208fbaea6f64aea78a4ee04d7411f1194"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 450,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod0.glb",
+      "source_objects": [
+        "flower_empodium_a_LOD0"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 159,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod1.glb",
+      "source_objects": [
+        "flower_empodium_a_LOD0"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 58,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod2.glb",
+      "source_objects": [
+        "flower_empodium_a_LOD0"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 30,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod3.glb",
+      "source_objects": [
+        "flower_empodium_a_LOD0"
+      ]
+    }
+  ],
+  "files": {
+    "flower_empodium_color.png": "f1706909c3b6a379373130c1ff64fc57dc7c9328c032b4394851397a4905668c",
+    "flower_empodium_normal.png": "8d0f4eabde17c2da0c23273a2aea31f3ff73019b2eefd6d639dffff3c48ee3f5",
+    "flower_empodium_orm.png": "3bb40927f61fdc00439bb15520aed3363fe3a17a49f5e49d05df61f4318156df",
+    "lod0.glb": "bb22a3e60fb47f3eb26cdd222d94c07f0d434ccd751ac8a6f4533f60a600be23",
+    "lod1.glb": "d032b83cd38c4a06adaea4135a8e498e0b1b9b72938c72bb6ed8611ce99a9867",
+    "lod2.glb": "8d5b0bdb64f3261dddc3fdd43e3d7501556d630e894b3a2f1209043036cd7510",
+    "lod3.glb": "a7949d42bc087fa83391247d191119ec22285854d43e7e3a08dcf68fbce40e26"
+  }
+}

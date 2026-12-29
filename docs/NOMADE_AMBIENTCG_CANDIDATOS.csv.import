@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c7t6sjk0igqbe"
+
+[deps]
+
+files=["res://docs/NOMADE_AMBIENTCG_CANDIDATOS.aplicacao.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.origem.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.licenca.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.status.translation"]
+
+source_file="res://docs/NOMADE_AMBIENTCG_CANDIDATOS.csv"
+dest_files=["res://docs/NOMADE_AMBIENTCG_CANDIDATOS.aplicacao.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.origem.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.licenca.translation", "res://docs/NOMADE_AMBIENTCG_CANDIDATOS.status.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,20 @@
+{
+  "id": "dandelion_01",
+  "main": "dandelion_01_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/dandelion_01",
+  "downloaded_at": "2026-12-29T03:01:04.860004+00:00",
+  "files": {
+    "dandelion_01_1k.blend": "9751bb96fe8a10f19cd04c736e1417825f71aa7fbf1cb632e8c5ebc08f77a3d4",
+    "textures/dandelion_01_alpha_1k.png": "8fa462009b79d58741ba058418cd0ac7e9ec61b049b601f1351179204256c8eb",
+    "textures/dandelion_01_diff_1k.jpg": "17e49d535dfce890e539038a80eaa77d90dab5f1781350266dd8f736ee7370d6",
+    "textures/dandelion_01_mask_1k.png": "4dddc23570f264502aa41797209d7f68b7318d27196da9032297c91c17b078a1",
+    "textures/dandelion_01_nor_gl_1k.exr": "c31ff18d9c53b95dda567b621b5dcd71a268f44ad30fef975d08bd3bf8cc1479",
+    "textures/dandelion_01_rough_1k.exr": "6d9cbf9118fb98d264eece432e40263a7b20e5bbf7799749e13a7d34f6ed2872"
+  },
+  "source_sha256": "9bfbea87f88e4e9f5b63ba719ed011886a83e9ec6d27b30d38f9c90883391dd4",
+  "ingest": "local-zip",
+  "original_archive_name": "dandelion_01_1k.blend.zip",
+  "source_archive_in_package": false
+}

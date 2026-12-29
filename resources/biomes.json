@@ -1,0 +1,565 @@
+[
+  {
+    "id": "praia",
+    "name": "Praias costeiras",
+    "temperature_c": 15,
+    "humidity": 0.55,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 15,
+    "soil": "areia",
+    "rock": "arenito",
+    "color": "#a9a18a",
+    "vegetation": [
+      "grama"
+    ],
+    "minerals": [
+      "quartzo"
+    ],
+    "fauna_future": [
+      "aves"
+    ],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "selva",
+    "name": "Selvas tropicais",
+    "temperature_c": 28,
+    "humidity": 0.95,
+    "min_altitude": 5,
+    "max_altitude": 3500,
+    "max_slope": 40,
+    "soil": "humus",
+    "rock": "granito",
+    "color": "#466343",
+    "vegetation": [
+      "palmeira",
+      "arbusto",
+      "flor"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "animais tropicais"
+    ],
+    "water_distribution": "alta",
+    "climate": "quente",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "temperada",
+    "name": "Florestas temperadas",
+    "temperature_c": 14,
+    "humidity": 0.65,
+    "min_altitude": 5,
+    "max_altitude": 3500,
+    "max_slope": 40,
+    "soil": "humus",
+    "rock": "granito",
+    "color": "#53654b",
+    "vegetation": [
+      "carvalho",
+      "pinheiro",
+      "cogumelo"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "guaxinim"
+    ],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "bambu",
+    "name": "Florestas de bambu",
+    "temperature_c": 22,
+    "humidity": 0.8,
+    "min_altitude": 10,
+    "max_altitude": 3500,
+    "max_slope": 35,
+    "soil": "humus",
+    "rock": "granito",
+    "color": "#60764b",
+    "vegetation": [
+      "bambu",
+      "arvore_antiga"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "panda-vermelho"
+    ],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "planicies",
+    "name": "Planícies",
+    "temperature_c": 17,
+    "humidity": 0.5,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 18,
+    "soil": "terra fértil",
+    "rock": "calcário",
+    "color": "#87916a",
+    "vegetation": [
+      "grama",
+      "flor",
+      "carvalho"
+    ],
+    "minerals": [
+      "argila"
+    ],
+    "fauna_future": [
+      "cervo"
+    ],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "colinas",
+    "name": "Colinas",
+    "temperature_c": 12,
+    "humidity": 0.5,
+    "min_altitude": 30,
+    "max_altitude": 3500,
+    "max_slope": 35,
+    "soil": "terra",
+    "rock": "gnaisse",
+    "color": "#747c58",
+    "vegetation": [
+      "grama",
+      "arbusto"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "cervo"
+    ],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "planicies",
+      "temperada"
+    ]
+  },
+  {
+    "id": "rocha",
+    "name": "Montanhas rochosas",
+    "temperature_c": 5,
+    "humidity": 0.35,
+    "min_altitude": 100,
+    "max_altitude": 3500,
+    "max_slope": 85,
+    "soil": "cascalho",
+    "rock": "gnaisse",
+    "color": "#7d7d73",
+    "vegetation": [
+      "arbusto",
+      "pinheiro"
+    ],
+    "minerals": [
+      "cobre",
+      "ferro"
+    ],
+    "fauna_future": [
+      "cabra"
+    ],
+    "water_distribution": "baixa",
+    "climate": "frio",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "planicies",
+      "temperada"
+    ]
+  },
+  {
+    "id": "neve",
+    "name": "Montanhas nevadas",
+    "temperature_c": -10,
+    "humidity": 0.45,
+    "min_altitude": 500,
+    "max_altitude": 3500,
+    "max_slope": 85,
+    "soil": "neve",
+    "rock": "granito",
+    "color": "#ccd6d8",
+    "vegetation": [
+      "conifera"
+    ],
+    "minerals": [
+      "prata"
+    ],
+    "fauna_future": [
+      "fauna fria"
+    ],
+    "water_distribution": "moderada",
+    "climate": "frio",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "tundra",
+    "name": "Tundras",
+    "temperature_c": -2,
+    "humidity": 0.4,
+    "min_altitude": 100,
+    "max_altitude": 3500,
+    "max_slope": 30,
+    "soil": "permafrost",
+    "rock": "gnaisse",
+    "color": "#9a9d8d",
+    "vegetation": [
+      "arbusto",
+      "grama"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "rena"
+    ],
+    "water_distribution": "baixa",
+    "climate": "frio",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "pantano",
+    "name": "Pântanos",
+    "temperature_c": 18,
+    "humidity": 0.95,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 15,
+    "soil": "turfa",
+    "rock": "sedimento",
+    "color": "#58634c",
+    "vegetation": [
+      "arvore_seca",
+      "aquatica"
+    ],
+    "minerals": [
+      "turfa"
+    ],
+    "fauna_future": [
+      "anfíbios"
+    ],
+    "water_distribution": "alta",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "mangue",
+    "name": "Manguezais",
+    "temperature_c": 24,
+    "humidity": 0.95,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 8,
+    "soil": "lodo",
+    "rock": "sedimento",
+    "color": "#5e7058",
+    "vegetation": [
+      "aquatica",
+      "arbusto"
+    ],
+    "minerals": [
+      "argila"
+    ],
+    "fauna_future": [
+      "crustáceos"
+    ],
+    "water_distribution": "alta",
+    "climate": "quente",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "vulcanico",
+    "name": "Regiões vulcânicas",
+    "temperature_c": 32,
+    "humidity": 0.15,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 85,
+    "soil": "cinzas",
+    "rock": "basalto",
+    "color": "#504843",
+    "vegetation": [
+      "arvore_seca"
+    ],
+    "minerals": [
+      "obsidiana"
+    ],
+    "fauna_future": [],
+    "water_distribution": "baixa",
+    "climate": "quente",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "cinzas",
+    "name": "Terras de cinzas",
+    "temperature_c": 26,
+    "humidity": 0.12,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 60,
+    "soil": "cinzas",
+    "rock": "basalto",
+    "color": "#48444a",
+    "vegetation": [
+      "arvore_seca"
+    ],
+    "minerals": [
+      "enxofre"
+    ],
+    "fauna_future": [],
+    "water_distribution": "baixa",
+    "climate": "quente",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "caverna",
+    "name": "Cavernas naturais",
+    "temperature_c": 12,
+    "humidity": 0.9,
+    "min_altitude": -400,
+    "max_altitude": 3500,
+    "max_slope": 90,
+    "soil": "rocha",
+    "rock": "calcário",
+    "color": "#625e59",
+    "vegetation": [
+      "cogumelo"
+    ],
+    "minerals": [
+      "ferro"
+    ],
+    "fauna_future": [
+      "morcego"
+    ],
+    "water_distribution": "alta",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "cristal",
+    "name": "Cavernas cristalinas",
+    "temperature_c": 2,
+    "humidity": 0.6,
+    "min_altitude": -400,
+    "max_altitude": 3500,
+    "max_slope": 90,
+    "soil": "rocha",
+    "rock": "quartzo",
+    "color": "#658899",
+    "vegetation": [],
+    "minerals": [
+      "cristal"
+    ],
+    "fauna_future": [],
+    "water_distribution": "moderada",
+    "climate": "frio",
+    "vegetation_density": 0,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "agua",
+    "name": "Rios e lagos",
+    "temperature_c": 12,
+    "humidity": 1,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 10,
+    "soil": "sedimento",
+    "rock": "cascalho",
+    "color": "#477d83",
+    "vegetation": [
+      "aquatica"
+    ],
+    "minerals": [
+      "areia"
+    ],
+    "fauna_future": [
+      "peixe"
+    ],
+    "water_distribution": "alta",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "oceano_costeiro",
+    "name": "Oceanos costeiros",
+    "temperature_c": 12,
+    "humidity": 1,
+    "min_altitude": -60,
+    "max_altitude": 0,
+    "max_slope": 35,
+    "soil": "areia",
+    "rock": "calcário",
+    "color": "#34748a",
+    "vegetation": [
+      "aquatica"
+    ],
+    "minerals": [
+      "sal"
+    ],
+    "fauna_future": [
+      "peixe"
+    ],
+    "water_distribution": "alta",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "oceano_profundo",
+    "name": "Oceanos profundos",
+    "temperature_c": 4,
+    "humidity": 1,
+    "min_altitude": -400,
+    "max_altitude": 0,
+    "max_slope": 80,
+    "soil": "sedimento",
+    "rock": "basalto",
+    "color": "#233f55",
+    "vegetation": [],
+    "minerals": [
+      "minerais"
+    ],
+    "fauna_future": [
+      "baleia",
+      "orca"
+    ],
+    "water_distribution": "alta",
+    "climate": "frio",
+    "vegetation_density": 0,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "celestial",
+    "name": "Florestas celestiais",
+    "temperature_c": 10,
+    "humidity": 0.65,
+    "min_altitude": 500,
+    "max_altitude": 3500,
+    "max_slope": 35,
+    "soil": "humus",
+    "rock": "gnaisse",
+    "color": "#789176",
+    "vegetation": [
+      "carvalho",
+      "arvore_antiga",
+      "flor"
+    ],
+    "minerals": [
+      "cristal"
+    ],
+    "fauna_future": [],
+    "water_distribution": "moderada",
+    "climate": "temperado",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  },
+  {
+    "id": "corrompido",
+    "name": "Terras corrompidas",
+    "temperature_c": 5,
+    "humidity": 0.65,
+    "min_altitude": 0,
+    "max_altitude": 3500,
+    "max_slope": 70,
+    "soil": "solo escuro",
+    "rock": "basalto",
+    "color": "#575062",
+    "vegetation": [
+      "arvore_seca",
+      "cogumelo"
+    ],
+    "minerals": [
+      "minério mágico"
+    ],
+    "fauna_future": [],
+    "water_distribution": "moderada",
+    "climate": "frio",
+    "vegetation_density": 0.8,
+    "transitions": [
+      "colinas",
+      "rocha"
+    ]
+  }
+]

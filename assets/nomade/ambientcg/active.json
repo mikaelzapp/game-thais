@@ -1,0 +1,50 @@
+{
+  "enabled": true,
+  "island": "nomade",
+  "layers": {
+    "dry": {
+      "ah": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/ah.png",
+      "ah_sha256": "45c0e041ab78551e5ef89aeda898cd54601867492f4341b8d14c2d023efe4ed3",
+      "asset_id": "Ground078",
+      "nra": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/nra.png",
+      "nra_sha256": "3150475feaa9259e5e241bd786e3de9ccbb55bd0dcc1ff15e8968ca753a18dad",
+      "receipt": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/receipt.json"
+    },
+    "forest": {
+      "ah": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/ah.png",
+      "ah_sha256": "45c0e041ab78551e5ef89aeda898cd54601867492f4341b8d14c2d023efe4ed3",
+      "asset_id": "Ground078",
+      "nra": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/nra.png",
+      "nra_sha256": "3150475feaa9259e5e241bd786e3de9ccbb55bd0dcc1ff15e8968ca753a18dad",
+      "receipt": "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/receipt.json"
+    },
+    "grass": {
+      "ah": "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/ah.png",
+      "ah_sha256": "c7f735e01f03b057d76eb5c10dd9286a408c7ad1487515a8c3bb1cc392d629c8",
+      "asset_id": "Grass004",
+      "nra": "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/nra.png",
+      "nra_sha256": "115d98bd554648d0a5574675872aa6d04f0c84bddee3e0f80d2e21ea85abba64",
+      "receipt": "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/receipt.json"
+    },
+    "pebbles": {
+      "ah": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/ah.png",
+      "ah_sha256": "64d62dec1b14abd3f17200a14560c52d02dfdfc59a26bf088fa8ab92f9233ac5",
+      "asset_id": "Ground110",
+      "nra": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/nra.png",
+      "nra_sha256": "2863be68304d086ccc8047aa9bd63bbe43c774d94d2740a5b3f2477f4e2c1e5b",
+      "receipt": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/receipt.json"
+    },
+    "wet": {
+      "ah": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/ah.png",
+      "ah_sha256": "64d62dec1b14abd3f17200a14560c52d02dfdfc59a26bf088fa8ab92f9233ac5",
+      "asset_id": "Ground110",
+      "nra": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/nra.png",
+      "nra_sha256": "2863be68304d086ccc8047aa9bd63bbe43c774d94d2740a5b3f2477f4e2c1e5b",
+      "receipt": "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/receipt.json"
+    }
+  },
+  "partial": true,
+  "runtime_size": 1024,
+  "schema": 1,
+  "source_resolution": "1K"
+}

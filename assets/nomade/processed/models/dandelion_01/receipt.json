@@ -1,0 +1,62 @@
+{
+  "id": "dandelion_01",
+  "source_sha256": {
+    "dandelion_01_1k.blend": "9751bb96fe8a10f19cd04c736e1417825f71aa7fbf1cb632e8c5ebc08f77a3d4",
+    "textures/dandelion_01_alpha_1k.png": "8fa462009b79d58741ba058418cd0ac7e9ec61b049b601f1351179204256c8eb",
+    "textures/dandelion_01_diff_1k.jpg": "17e49d535dfce890e539038a80eaa77d90dab5f1781350266dd8f736ee7370d6",
+    "textures/dandelion_01_mask_1k.png": "4dddc23570f264502aa41797209d7f68b7318d27196da9032297c91c17b078a1",
+    "textures/dandelion_01_nor_gl_1k.exr": "c31ff18d9c53b95dda567b621b5dcd71a268f44ad30fef975d08bd3bf8cc1479",
+    "textures/dandelion_01_rough_1k.exr": "6d9cbf9118fb98d264eece432e40263a7b20e5bbf7799749e13a7d34f6ed2872"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 450,
+      "materials": 1,
+      "height_m": 0.18,
+      "file": "lod0.glb",
+      "source_objects": [
+        "dandelion_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 160,
+      "materials": 1,
+      "height_m": 0.18,
+      "file": "lod1.glb",
+      "source_objects": [
+        "dandelion_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 60,
+      "materials": 1,
+      "height_m": 0.18,
+      "file": "lod2.glb",
+      "source_objects": [
+        "dandelion_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 30,
+      "materials": 1,
+      "height_m": 0.18,
+      "file": "lod3.glb",
+      "source_objects": [
+        "dandelion_01_a_LOD2"
+      ]
+    }
+  ],
+  "files": {
+    "dandelion_01_color.png": "67e2658d0bb52a59936e019dcea320d1109497bff88ad2316932b96cd51bc908",
+    "dandelion_01_normal.png": "b7fce1c15b5b6f74de8ed77dbf3005066ee11afb37be89fe972b31a8f1fc1371",
+    "dandelion_01_orm.png": "5c61a34ce0472377033a76d790efb5d854bac3c2ad21c942bbcd782f560ec34d",
+    "lod0.glb": "862a3c70f554b9f637a823ce2b5d4c0c6d86e8932c538f42be6a7b5d04d2d02b",
+    "lod1.glb": "a3d6bef89b72459a0aef6f0fd3d56d9b069aca4f36b78fa75068ef58e8f4101b",
+    "lod2.glb": "5ac2f6468ab4179f90c602119e9c1bbe81a015ccd7b8df240f9086b17775700c",
+    "lod3.glb": "e1488545abbea4043456d9853d44a94032196156550d7615094af26c2d715779"
+  }
+}

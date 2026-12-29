@@ -1,0 +1,9 @@
+PROJETO THAIS — PATCH 01.6 (NOMADE)
+1. Feche o Godot. Faça uma cópia integral da pasta 01.5.1 atual.
+2. Extraia este ZIP diretamente na pasta onde está project.godot da cópia. Autorize substituir arquivos. Não crie outra pasta dentro dela.
+3. Execute INICIAR.bat, aguarde a importação, pressione F5.
+4. N alterna original/novo, C componentes, Shift+C folhagem, Y qualidade, I inspeção, R captura, U benchmark.
+5. Feche o editor, execute VALIDAR_NOMADE.bat. Envie importacao_nomade.log e validacao_nomade.log se houver erros. Execute também os validadores antigos.
+NÃO execute GERAR_MUNDO.bat. A geografia, água e arquivos de pintura são preservados.
+Rollback: N retorna visualmente à 01.5.1; para reverter arquivos, use a cópia integral anterior (recomendado) ou extraia o ZIP de rollback. O rollback repõe arquivos substituídos, deixando novos assets inertes; não apaga saves nem os seus arquivos.
+Aprovação gráfica pendente: nenhum Godot disponível no ambiente de geração.

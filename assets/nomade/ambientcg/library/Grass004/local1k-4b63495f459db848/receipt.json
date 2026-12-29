@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+  "asset_id": "Grass004",
+  "conversion": {
+    "maps": {
+      "albedo": "Grass004_1K-JPG_Color.jpg",
+      "ao": "Grass004_1K-JPG_AmbientOcclusion.jpg",
+      "height": "Grass004_1K-JPG_Displacement.jpg",
+      "normal_gl": "Grass004_1K-JPG_NormalGL.jpg",
+      "roughness": "Grass004_1K-JPG_Roughness.jpg"
+    },
+    "neutral_defaults": []
+  },
+  "files": {
+    "godot/ah.png": "c7f735e01f03b057d76eb5c10dd9286a408c7ad1487515a8c3bb1cc392d629c8",
+    "godot/albedo.png": "7799b935d201abab09c1d47107a0d63a460ff5912dc1e3898fc63df8bcbf91d8",
+    "godot/ao.png": "7fd8b9bea4296b08f67cc0966e42c8285369deb3031c09cb1dec184dd63bc87b",
+    "godot/height.png": "2aea83afad90d7e07219237f84353970a3f823ca34ca7a7e8432098b2ead5b96",
+    "godot/normal_gl.png": "7eac6e9090070c06251a2919ee5df9204a6a196dfd322d4267c1c19c3f91d41a",
+    "godot/nra.png": "115d98bd554648d0a5574675872aa6d04f0c84bddee3e0f80d2e21ea85abba64",
+    "godot/preview.tres": "7da085a5dba19ccd10d3e7d7d8525fa715dd772fbb1f344bc231d392d9972f85",
+    "godot/roughness.png": "0b8f16d3f326ff9bfda12464cef453e37d3dda3ce8f5f81a64d7155bd1206aed"
+  },
+  "imported_at": "2026-12-29T01:53:25.040287+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "runtime_size": 1024,
+  "source_receipt": "assets/nomade/ambientcg/source_cache/Grass004/local-4b63495f459db848/receipt.json",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Grass004",
+  "supplier_sha256": null
+}

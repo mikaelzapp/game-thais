@@ -1,0 +1,19 @@
+{
+  "id": "flower_empodium",
+  "main": "flower_empodium_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/flower_empodium",
+  "downloaded_at": "2026-12-29T03:01:05.352671+00:00",
+  "files": {
+    "flower_empodium_1k.blend": "9d4559df23311c4d7dcf8a0f0aefc8345d0e24954dc2d7af169fa22de428687e",
+    "textures/flower_empodium_alpha_1k.png": "41aa40a0f570160ca64e8d99e49b4eecdc852158a6b021545831f0d654b0529e",
+    "textures/flower_empodium_diff_1k.jpg": "eca8de7f24d5612d918ddd02339698f9c44b00ad5a9d2fb61d6acda267786129",
+    "textures/flower_empodium_nor_gl_1k.exr": "85d669b3164174463934a6fac24b602ba9c6c87fd61b38e84ce2177035af22ed",
+    "textures/flower_empodium_rough_1k.exr": "3a423e726f0ad1101b7da7e5f1cde47208fbaea6f64aea78a4ee04d7411f1194"
+  },
+  "source_sha256": "3695e612b90f1ad9a125618f81922fc65188a8f31a578937d1530d1825b35714",
+  "ingest": "local-zip",
+  "original_archive_name": "flower_empodium_1k.blend.zip",
+  "source_archive_in_package": false
+}

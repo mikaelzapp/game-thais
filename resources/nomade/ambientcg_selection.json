@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "island": "nomade",
+  "source_resolution": "1K",
+  "runtime_size": 1024,
+  "layers": {
+    "dry": "Ground078",
+    "forest": "Ground078",
+    "grass": "Grass004",
+    "pebbles": "Ground110",
+    "wet": "Ground110"
+  },
+  "candidates": [],
+  "notes": "Biblioteca fechada 01.6.1; nenhum download ambientCG novo. Use os ZIPs originais fornecidos."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "fir_tree_01",
+  "source_sha256": {
+    "fir_tree_01_1k.blend": "153d20aae6d7c63a4c52689d91e8bead78f6d17a70e11ef4d03d19953383de00",
+    "textures/fir_tree_01_bark_diff_1k.png": "508ca0a40d118beec98e8375b4611e8a16123eec94b5d2b4870617cf4d24e6fa",
+    "textures/fir_tree_01_bark_disp_1k.png": "ab08f400d208487b7bfd5d9cd4386456ed8e5fbcfdd045eca1705e3ed4b3dab8",
+    "textures/fir_tree_01_bark_nor_gl_1k.png": "b889e7080d6efb0592f83e64cc5a5afa5fb7787b4b7d1ae13a65602689e793e8",
+    "textures/fir_tree_01_bark_rough_1k.png": "b198105d3022db6c459ae9c307ecdb7b644832ee20bcbfd89c3741cecc77881f",
+    "textures/fir_tree_01_trunk_a_diff_1k.png": "50e8911ac39d8eeb720d7412495d00f8639f2a0ad01dec1c22aa79efc16e9f08",
+    "textures/fir_tree_01_trunk_a_nor_gl_1k.png": "e1dfe1dcfd4d92eb7dd732cff98ac32c8a3aa5a36b9eea220e22030ea604ec09",
+    "textures/fir_tree_01_trunk_a_rough_1k.png": "ebda61e833608c3df8d65018330c9e0bb80ec39b30d9416de0cc088c520ca8b6",
+    "textures/fir_tree_01_trunk_b_diff_1k.png": "41bd8a65e0a827646b3a33dc1607eba2082ddc25fe714752259447c49d0600cc",
+    "textures/fir_tree_01_trunk_b_nor_gl_1k.png": "fe5f1dafe611a7f04142abf7878622a6212ed7c1737711d548ec3301b3210cf7",
+    "textures/fir_tree_01_trunk_b_rough_1k.png": "ff399f6d054f903deee0e4d455c09f12ac3441f5c9547a0e9d06c163e6958dee",
+    "textures/fir_tree_01_trunk_c_diff_1k.png": "edbceb8657a036e98831a3550433ab2d78928fcf9060e400ca84748cedcaf962",
+    "textures/fir_tree_01_trunk_c_nor_gl_1k.png": "08a40a7486ad3a8d97cf3da0afe5951f1a038cb51395020e2c4a2113f46d1610",
+    "textures/fir_tree_01_trunk_c_rough_1k.png": "48fcced840b4beed4e03e09a352a67dd36185c9cd4247090069391bfb9746de9",
+    "textures/fir_tree_01_twig_alpha_1k.png": "3f399629337e7ac3af27a01b08ffb9c0d60224a9dd374a1427761a5c2eea9d6e",
+    "textures/fir_tree_01_twig_diff_1k.png": "76f6d0c0044d76bac08fbbd3d2ac1c9b66bb046de7d0b1a22aa9b319308f3833",
+    "textures/fir_tree_01_twig_mask_1k.png": "67ac3d141278c0e21dbca3e821683fc618240c51ace7cf34d37aeb42a5aeba52",
+    "textures/fir_tree_01_twig_nor_gl_1k.png": "cbb6b8179a9f7f6e84fd15d1f422bc342841d20845b2bad437612f03fb0067de",
+    "textures/fir_tree_01_twig_rough_1k.png": "a4f0a4c8bc93946dea229def779ffe5d32c555c717e4bf7b0e4b4d86bc21987a"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 12000,
+      "materials": 3,
+      "height_m": 7.5,
+      "file": "lod0.glb",
+      "source_objects": [
+        "fir_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 4000,
+      "materials": 3,
+      "height_m": 7.5,
+      "file": "lod1.glb",
+      "source_objects": [
+        "fir_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 1200,
+      "materials": 3,
+      "height_m": 7.5,
+      "file": "lod2.glb",
+      "source_objects": [
+        "fir_tree_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 400,
+      "materials": 3,
+      "height_m": 7.5,
+      "file": "lod3.glb",
+      "source_objects": [
+        "fir_tree_01_a_LOD2"
+      ]
+    }
+  ],
+  "files": {
+    "fir_tree_01_bark_color.png": "79efd1fd5570a8345e025fc62232787b8da059a61d2f1c23cb413234e395a42d",
+    "fir_tree_01_bark_normal.png": "18b5c821b841f0adca5f771073b755991941ff82333a0b9c901ebd4b532b1bd5",
+    "fir_tree_01_bark_orm.png": "404fec73a4c3338ce94397a72c338ce5c52914ae28a2f95fbf9d8f5ad9785ed7",
+    "fir_tree_01_trunk_a_color.png": "aad9fa4c6aafcda83de4d791606968588f2d8648f4daebe0b131399f9366afc0",
+    "fir_tree_01_trunk_a_normal.png": "87ab2aafbba12e522bbb78c23ede426edfe8722e2db6b4a10360f57ad1e1b7e8",
+    "fir_tree_01_trunk_a_orm.png": "30a58f4abb5078a3456a53ee253e4dddaec3afae26f0b908be5ea2b37da11ed8",
+    "fir_tree_01_twig_color.png": "a65b20a18fb0429c9e996d024cf19bb10a4e96f2eccf70fe64b4b21642438b03",
+    "fir_tree_01_twig_normal.png": "6b39340d2054dac6546c3e0f5597ac5ed0a228fec165aca2349c9acfd1dad6bf",
+    "fir_tree_01_twig_orm.png": "8772accf70451f812115071b693438229965de0c18fc07d849931bb1cbd0f543",
+    "lod0.glb": "0631882c9e23f2451a083dd4c68ed8845e42854c945bd545db5f9d46501e2dea",
+    "lod1.glb": "7df7d8883a1e4fcc420a6a8b1730bbd575cc15cd095ef6e752bf16babbccb3c4",
+    "lod2.glb": "8e7f74e2053ea1e3355fed489ad5afa3fcc127c4d5811316edd443168439c85c",
+    "lod3.glb": "a1603a7ac2f8bb98cf7ae735e856dced533961d156c4b1c71a530e828d9dc404"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "detail_distance": 145,
+  "medium_distance": 620,
+  "far_distance": 1450,
+  "max_tiles": 60,
+  "max_fine_tiles": 8,
+  "max_instances": 26000,
+  "builds_per_frame": 1,
+  "max_triangles": 2400000
+}

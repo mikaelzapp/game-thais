@@ -1,0 +1,519 @@
+{
+  "version": "phase01-2.0",
+  "seed": 731942,
+  "world_size": 24000,
+  "sea_level": 0,
+  "ocean_depth": 400,
+  "chunk_size": 256,
+  "resolution": 32,
+  "lod_distances": [
+    420,
+    1100,
+    2700
+  ],
+  "collision_distance": 180,
+  "changes_per_frame": 4,
+  "vegetation_density": 1.0,
+  "islands": [
+    {
+      "id": "nomade",
+      "name": "Ilha do Nômade",
+      "width": 600,
+      "depth": 500,
+      "peak": 45,
+      "x": -2500,
+      "z": -1250,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "temperada",
+      "style": "nomad",
+      "seed": 12001,
+      "markers": [
+        {
+          "name": "Fogueira do nômade",
+          "u": -0.2,
+          "v": 0.1,
+          "radius": 35
+        },
+        {
+          "name": "Praia inicial",
+          "u": 0.1,
+          "v": 0.63,
+          "radius": 25
+        },
+        {
+          "name": "Fabricação da jangada",
+          "u": 0.28,
+          "v": 0.52,
+          "radius": 25
+        },
+        {
+          "name": "Caverna inicial",
+          "u": -0.42,
+          "v": -0.15,
+          "radius": 15
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "reino",
+      "name": "Ilha do Reino",
+      "width": 4000,
+      "depth": 3000,
+      "peak": 650,
+      "x": -3000,
+      "z": -3550,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "temperada",
+      "style": "kingdom",
+      "seed": 12938,
+      "markers": [
+        {
+          "name": "Porto do pescador",
+          "u": 0.12,
+          "v": 0.64,
+          "radius": 90
+        },
+        {
+          "name": "Cidade congelada",
+          "u": -0.25,
+          "v": 0.26,
+          "radius": 210
+        },
+        {
+          "name": "Castelo real",
+          "u": -0.28,
+          "v": -0.15,
+          "radius": 180
+        },
+        {
+          "name": "Masmorras reais",
+          "u": -0.5,
+          "v": -0.2,
+          "radius": 80
+        },
+        {
+          "name": "Cemitério",
+          "u": 0.3,
+          "v": 0.24,
+          "radius": 70
+        },
+        {
+          "name": "Áreas agrícolas",
+          "u": 0.36,
+          "v": 0.1,
+          "radius": 140
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "planicies",
+      "name": "Ilha das Planícies",
+      "width": 5000,
+      "depth": 4000,
+      "peak": 300,
+      "x": 3800,
+      "z": 1000,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "planicies",
+      "style": "plains",
+      "seed": 13875,
+      "markers": [
+        {
+          "name": "Base dos jogadores",
+          "u": -0.22,
+          "v": 0.1,
+          "radius": 350
+        },
+        {
+          "name": "Vilarejo dos refugiados",
+          "u": 0.22,
+          "v": 0.25,
+          "radius": 200
+        },
+        {
+          "name": "Áreas agrícolas",
+          "u": -0.25,
+          "v": -0.33,
+          "radius": 260
+        },
+        {
+          "name": "Minas",
+          "u": 0.44,
+          "v": -0.35,
+          "radius": 80
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "ancestral",
+      "name": "Floresta Ancestral",
+      "width": 3500,
+      "depth": 3000,
+      "peak": 800,
+      "x": -7600,
+      "z": 2800,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "bambu",
+      "style": "forest",
+      "seed": 14812,
+      "markers": [
+        {
+          "name": "Templo ancestral",
+          "u": -0.28,
+          "v": 0.1,
+          "radius": 120
+        },
+        {
+          "name": "Habitat pandas-vermelhos",
+          "u": 0.3,
+          "v": -0.25,
+          "radius": 100
+        },
+        {
+          "name": "Habitat guaxinins",
+          "u": -0.45,
+          "v": 0.32,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "congelada",
+      "name": "Cordilheira Congelada",
+      "width": 5000,
+      "depth": 4000,
+      "peak": 2400,
+      "x": -4700,
+      "z": -8750,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "neve",
+      "style": "ice",
+      "seed": 15749,
+      "markers": [
+        {
+          "name": "Vestígios do dragão de gelo",
+          "u": -0.28,
+          "v": -0.15,
+          "radius": 180
+        },
+        {
+          "name": "Caverna de gelo",
+          "u": 0.4,
+          "v": 0.3,
+          "radius": 80
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "vulcanica",
+      "name": "Ilha Vulcânica",
+      "width": 4000,
+      "depth": 3500,
+      "peak": 1800,
+      "x": 8500,
+      "z": -7900,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "vulcanico",
+      "style": "volcano",
+      "seed": 16686,
+      "markers": [
+        {
+          "name": "Caverna do dragão de fogo",
+          "u": -0.42,
+          "v": 0.24,
+          "radius": 220
+        },
+        {
+          "name": "Minas de obsidiana",
+          "u": 0.38,
+          "v": -0.35,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "pantanos",
+      "name": "Ilha dos Pântanos",
+      "width": 3000,
+      "depth": 2500,
+      "peak": 120,
+      "x": -1700,
+      "z": 6800,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "pantano",
+      "style": "swamp",
+      "seed": 17623,
+      "markers": [
+        {
+          "name": "Ruínas abandonadas",
+          "u": -0.26,
+          "v": 0.18,
+          "radius": 150
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "tropical",
+      "name": "Ilha Tropical",
+      "width": 3000,
+      "depth": 2500,
+      "peak": 400,
+      "x": 7600,
+      "z": 8200,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "selva",
+      "style": "tropical",
+      "seed": 18560,
+      "markers": [
+        {
+          "name": "Naufrágio",
+          "u": 0.25,
+          "v": 0.65,
+          "radius": 60
+        },
+        {
+          "name": "Habitat tropical",
+          "u": -0.25,
+          "v": -0.18,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "penhascos",
+      "name": "Ilha dos Penhascos",
+      "width": 2500,
+      "depth": 2000,
+      "peak": 950,
+      "x": 8200,
+      "z": -2900,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "rocha",
+      "style": "cliffs",
+      "seed": 19497,
+      "markers": [
+        {
+          "name": "Fortaleza costeira",
+          "u": -0.28,
+          "v": 0.1,
+          "radius": 150
+        },
+        {
+          "name": "Minas profundas",
+          "u": 0.32,
+          "v": -0.2,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "ruinas",
+      "name": "Ilha das Ruínas",
+      "width": 2000,
+      "depth": 1500,
+      "peak": 250,
+      "x": -8400,
+      "z": -3400,
+      "altitude": 0,
+      "thickness": 0,
+      "biome": "temperada",
+      "style": "ruins",
+      "seed": 20434,
+      "markers": [
+        {
+          "name": "Templo em ruínas",
+          "u": -0.22,
+          "v": 0.12,
+          "radius": 140
+        },
+        {
+          "name": "Passagens secretas",
+          "u": 0.32,
+          "v": -0.2,
+          "radius": 75
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "jardim",
+      "name": "Jardim dos Céus",
+      "width": 2500,
+      "depth": 2000,
+      "peak": 820,
+      "x": -4500,
+      "z": 1700,
+      "altitude": 600,
+      "thickness": 250,
+      "biome": "celestial",
+      "style": "plains",
+      "seed": 21371,
+      "markers": [
+        {
+          "name": "Construção celestial",
+          "u": -0.28,
+          "v": 0.08,
+          "radius": 230
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "ventos",
+      "name": "Templo dos Ventos",
+      "width": 3000,
+      "depth": 2500,
+      "peak": 1350,
+      "x": 2100,
+      "z": -4400,
+      "altitude": 1000,
+      "thickness": 390,
+      "biome": "rocha",
+      "style": "cliffs",
+      "seed": 22308,
+      "markers": [
+        {
+          "name": "Templo dos ventos",
+          "u": -0.28,
+          "v": 0.16,
+          "radius": 140
+        },
+        {
+          "name": "Ponte suspensa futura",
+          "u": 0.4,
+          "v": 0.25,
+          "radius": 50
+        }
+      ],
+      "water": false
+    },
+    {
+      "id": "cristal",
+      "name": "Ilha de Cristal",
+      "width": 2000,
+      "depth": 2000,
+      "peak": 1750,
+      "x": -9200,
+      "z": -8100,
+      "altitude": 1400,
+      "thickness": 450,
+      "biome": "neve",
+      "style": "ice",
+      "seed": 23245,
+      "markers": [
+        {
+          "name": "Caverna cristalina",
+          "u": -0.32,
+          "v": 0.17,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "bruxa",
+      "name": "Domínio da Bruxa",
+      "width": 3500,
+      "depth": 3000,
+      "peak": 2250,
+      "x": 3200,
+      "z": 6600,
+      "altitude": 1800,
+      "thickness": 630,
+      "biome": "corrompido",
+      "style": "forest",
+      "seed": 24182,
+      "markers": [
+        {
+          "name": "Castelo da bruxa",
+          "u": -0.28,
+          "v": 0.1,
+          "radius": 220
+        },
+        {
+          "name": "Laboratórios",
+          "u": 0.25,
+          "v": -0.25,
+          "radius": 100
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "dragoes",
+      "name": "Santuário dos Dragões",
+      "width": 1500,
+      "depth": 1200,
+      "peak": 2790,
+      "x": -6000,
+      "z": 8500,
+      "altitude": 2500,
+      "thickness": 440,
+      "biome": "rocha",
+      "style": "cliffs",
+      "seed": 25119,
+      "markers": [
+        {
+          "name": "Santuário dos dragões",
+          "u": -0.25,
+          "v": 0.1,
+          "radius": 150
+        },
+        {
+          "name": "Ninhos naturais",
+          "u": 0.3,
+          "v": -0.2,
+          "radius": 120
+        }
+      ],
+      "water": true
+    },
+    {
+      "id": "demonio",
+      "name": "Domínio do Rei Demônio",
+      "width": 4000,
+      "depth": 3000,
+      "peak": 3500,
+      "x": 10000,
+      "z": 1000,
+      "altitude": 3000,
+      "thickness": 740,
+      "biome": "cinzas",
+      "style": "volcano",
+      "seed": 26056,
+      "markers": [
+        {
+          "name": "Fortaleza do Rei Demônio",
+          "u": -0.28,
+          "v": 0.12,
+          "radius": 300
+        },
+        {
+          "name": "Campo de batalha",
+          "u": 0.3,
+          "v": 0.25,
+          "radius": 240
+        }
+      ],
+      "water": true
+    }
+  ]
+}

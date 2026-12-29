@@ -1,0 +1,60 @@
+{
+  "id": "tree_stump_01",
+  "source_sha256": {
+    "textures/tree_stump_01_diff_1k.jpg": "781ebe420ac4d84f2e44b9e9937a596e3d5d90711d978a1392f8bf3771b5bf31",
+    "textures/tree_stump_01_nor_gl_1k.exr": "01c10a13548227561f4cd9b9badd2c3225603e773d57cb5c7d836de89192f8cc",
+    "textures/tree_stump_01_rough_1k.exr": "993a28b4f555d7499dca815d520c0b91a9863e50a3cfb3d0e683c85bc8ea84ec",
+    "tree_stump_01_1k.blend": "9dc013f54dc1cda5f4fc87147ac9f4c70df11d2761de9d01224bcdf11f296592"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 449,
+      "materials": 1,
+      "height_m": 0.5,
+      "file": "lod0.glb",
+      "source_objects": [
+        "tree_stump_01"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 159,
+      "materials": 1,
+      "height_m": 0.5,
+      "file": "lod1.glb",
+      "source_objects": [
+        "tree_stump_01"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 60,
+      "materials": 1,
+      "height_m": 0.5,
+      "file": "lod2.glb",
+      "source_objects": [
+        "tree_stump_01"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 29,
+      "materials": 1,
+      "height_m": 0.5,
+      "file": "lod3.glb",
+      "source_objects": [
+        "tree_stump_01"
+      ]
+    }
+  ],
+  "files": {
+    "lod0.glb": "4e7c9907826618f6dabe19c788fe83629bdca0c9215634ac247f24de1312618d",
+    "lod1.glb": "5e0670d190cc10ef1305260ea647a471001d93f88e40a475692a3102ced7ca23",
+    "lod2.glb": "ffa6c87985c2a7fc705730a0dc9428f57b6645daa9b3c6da9d4beb1ce44eb23c",
+    "lod3.glb": "7ccd38b0c95eb6ae4a39c485ab3c3757dab6ed62752e3ca7d69b54dce738e99c",
+    "tree_stump_01_color.png": "f940fc38ddc39a42617c20c95fa49fa7908bd745fc65c16c3ca8773f4c611961",
+    "tree_stump_01_normal.png": "8c24edfe34978b4f6df6aa32a8bb76f9b0fe92feb63498c6c431adb87046592b",
+    "tree_stump_01_orm.png": "f61fb0489859b1ee4148ed576768907027f81d127ae6b55f319f8c481538aace"
+  }
+}

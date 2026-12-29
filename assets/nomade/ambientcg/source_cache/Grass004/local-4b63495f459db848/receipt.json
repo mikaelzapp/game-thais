@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+  "asset_id": "Grass004",
+  "files": {
+    ".gdignore": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source.zip": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469"
+  },
+  "imported_at": "2026-12-29T01:53:25.040287+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Grass004",
+  "supplier_sha256": null
+}

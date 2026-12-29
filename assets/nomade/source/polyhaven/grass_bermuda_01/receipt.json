@@ -1,0 +1,32 @@
+{
+  "id": "grass_bermuda_01",
+  "main": "grass_bermuda_01_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/grass_bermuda_01",
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "downloaded_at": "2026-12-29T12:04:29.911410+00:00",
+  "files": {
+    "grass_bermuda_01_1k.blend": "6ff15e278219947ce8013663f918fc3ae074f19157ace2f2dcfb3484e2e4e654",
+    "textures/grass_bermuda_01_alpha_1k.png": "e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e",
+    "textures/grass_bermuda_01_diff_1k.jpg": "ef202eeb8f8fb3312446009acecc87e5679a7d612e4dee859d8a849e00af5fcb",
+    "textures/grass_bermuda_01_nor_gl_1k.exr": "7aab2717abf1395f618639038c873901ef56ccddaceb785120d3c92bf25efe85",
+    "textures/grass_bermuda_01_rough_1k.exr": "d2f7d214ed82da77531027b8f865613d41d0b92582e5054a79fc025970e34cf8"
+  },
+  "supplier_md5": {
+    "grass_bermuda_01_1k.blend": "61d700a2259ec67ba8ed6846ebc680cc",
+    "textures/grass_bermuda_01_alpha_1k.png": "274285abb11b3b7a0fd277b9923d1074",
+    "textures/grass_bermuda_01_diff_1k.jpg": "234be9f52cfcd3380c7f782baaa841c3",
+    "textures/grass_bermuda_01_nor_gl_1k.exr": "4b81e770a8d6a27af63f28bc27c58b68",
+    "textures/grass_bermuda_01_rough_1k.exr": "52c9560c10329520735fa6ed242d4ed3"
+  },
+  "supplier_urls": {
+    "grass_bermuda_01_1k.blend": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/grass_bermuda_01/grass_bermuda_01_1k.blend",
+    "textures/grass_bermuda_01_alpha_1k.png": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_bermuda_01/grass_bermuda_01_alpha_1k.png",
+    "textures/grass_bermuda_01_diff_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_diff_1k.jpg",
+    "textures/grass_bermuda_01_nor_gl_1k.exr": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/grass_bermuda_01/grass_bermuda_01_nor_gl_1k.exr",
+    "textures/grass_bermuda_01_rough_1k.exr": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/grass_bermuda_01/grass_bermuda_01_rough_1k.exr"
+  }
+}

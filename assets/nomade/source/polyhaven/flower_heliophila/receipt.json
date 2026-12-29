@@ -1,0 +1,20 @@
+{
+  "id": "flower_heliophila",
+  "main": "flower_heliophila_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/flower_heliophila",
+  "downloaded_at": "2026-12-29T03:01:05.133382+00:00",
+  "files": {
+    "flower_heliophila_1k.blend": "746f6cbf9b7a11104cd4a80edfeed4a2feb6db9a79049d27b0dd807367e5ea63",
+    "textures/flower_heliophila_alpha_1k.png": "5680fb3b96c6061844eb3bfefaa3f7f6fcba04197e0a9df37d947fdf3ad503f5",
+    "textures/flower_heliophila_diff_1k.jpg": "50a3eb8afd206eff0ea95ff73db7dc3ca9188d3e120d93a708d2a72790fa0240",
+    "textures/flower_heliophila_nor_gl_1k.exr": "85237b58134c4fe652d81921fd0064b1446c22ecfff24893a4e0ae091906ff34",
+    "textures/flower_heliophila_rough_1k.exr": "1845ba6fba55a690877dd010d29094351d528a5a6aa1c59d6ff03c86148337d7",
+    "textures/flower_heliophila_translucency_1k.png": "f3b006616c2130c91e65c352a7aeb5e4099a6982568c3616598425f698411ae1"
+  },
+  "source_sha256": "b4784f3d89295078a62bff9358aa28e34e3b78a58dce4ea243b6e4e9909a27e8",
+  "ingest": "local-zip",
+  "original_archive_name": "flower_heliophila_1k.blend.zip",
+  "source_archive_in_package": false
+}

@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "5c4ba182af130afbf297bc167205c2640f3ea9e0df921fbe0c423ac68004f356",
+  "asset_id": "Ground110",
+  "conversion": {
+    "maps": {
+      "albedo": "Ground110_1K-JPG_Color.jpg",
+      "ao": "Ground110_1K-JPG_AmbientOcclusion.jpg",
+      "height": "Ground110_1K-JPG_Displacement.jpg",
+      "normal_gl": "Ground110_1K-JPG_NormalGL.jpg",
+      "roughness": "Ground110_1K-JPG_Roughness.jpg"
+    },
+    "neutral_defaults": []
+  },
+  "files": {
+    "godot/ah.png": "64d62dec1b14abd3f17200a14560c52d02dfdfc59a26bf088fa8ab92f9233ac5",
+    "godot/albedo.png": "cff26425c111f752116fb2d47fb5b3ffc3cab2b271bc90ef7a2966baef257c5f",
+    "godot/ao.png": "f11f81234ef01c8c9cad79b713ec9e697065b25454bb3c9494853ecf8ce3a121",
+    "godot/height.png": "c584b810bf305b8979518f179700c4c83f2c9d594f47b03346dcc3c64bd0346e",
+    "godot/normal_gl.png": "dea6c60d4c27df58308e792be2ecc8776c99ea4fc119ecc6fb8eaab2322767d5",
+    "godot/nra.png": "2863be68304d086ccc8047aa9bd63bbe43c774d94d2740a5b3f2477f4e2c1e5b",
+    "godot/preview.tres": "d40a8b451931e7ff54cc93b6382fcdc0216433ee3eb475e11b2d7c9e5edeacfd",
+    "godot/roughness.png": "0ac41cda0a29a7d389c37c879f17994ed16a06084a5506d3764014c711353b33"
+  },
+  "imported_at": "2026-12-29T01:53:23.065432+00:00",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "origin": "ZIP fornecido pelo usuário; sem download pela API",
+  "runtime_size": 1024,
+  "source_receipt": "assets/nomade/ambientcg/source_cache/Ground110/local-5c4ba182af130afb/receipt.json",
+  "source_resolution": "1K",
+  "source_url": "https://ambientcg.com/a/Ground110",
+  "supplier_sha256": null
+}

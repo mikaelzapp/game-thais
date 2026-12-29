@@ -1,0 +1,18 @@
+{
+  "id": "tree_stump_01",
+  "main": "tree_stump_01_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/tree_stump_01",
+  "downloaded_at": "2026-12-29T03:01:06.550430+00:00",
+  "files": {
+    "textures/tree_stump_01_diff_1k.jpg": "781ebe420ac4d84f2e44b9e9937a596e3d5d90711d978a1392f8bf3771b5bf31",
+    "textures/tree_stump_01_nor_gl_1k.exr": "01c10a13548227561f4cd9b9badd2c3225603e773d57cb5c7d836de89192f8cc",
+    "textures/tree_stump_01_rough_1k.exr": "993a28b4f555d7499dca815d520c0b91a9863e50a3cfb3d0e683c85bc8ea84ec",
+    "tree_stump_01_1k.blend": "9dc013f54dc1cda5f4fc87147ac9f4c70df11d2761de9d01224bcdf11f296592"
+  },
+  "source_sha256": "7d1b8633c130d09b2eae02762ae7c3dfd30f02313ee55ad3017501e118733613",
+  "ingest": "local-zip",
+  "original_archive_name": "tree_stump_01_1k.blend.zip",
+  "source_archive_in_package": false
+}

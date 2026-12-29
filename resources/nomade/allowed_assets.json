@@ -1,0 +1,1340 @@
+{
+  "schema": 1,
+  "island": "nomade",
+  "assets": [
+    {
+      "id": "Grass004",
+      "name": "Grass004",
+      "category": "terrain",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/a/Grass004",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/ambientcg/source_cache/Grass004/local-4b63495f459db848/source.zip"
+      ],
+      "processed_files": {
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/ah.png": "c7f735e01f03b057d76eb5c10dd9286a408c7ad1487515a8c3bb1cc392d629c8",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/albedo.png": "7799b935d201abab09c1d47107a0d63a460ff5912dc1e3898fc63df8bcbf91d8",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/ao.png": "7fd8b9bea4296b08f67cc0966e42c8285369deb3031c09cb1dec184dd63bc87b",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/height.png": "2aea83afad90d7e07219237f84353970a3f823ca34ca7a7e8432098b2ead5b96",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/normal_gl.png": "7eac6e9090070c06251a2919ee5df9204a6a196dfd322d4267c1c19c3f91d41a",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/nra.png": "115d98bd554648d0a5574675872aa6d04f0c84bddee3e0f80d2e21ea85abba64",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/preview.tres": "7da085a5dba19ccd10d3e7d7d8525fa715dd772fbb1f344bc231d392d9972f85",
+        "assets/nomade/ambientcg/library/Grass004/local1k-4b63495f459db848/godot/roughness.png": "0b8f16d3f326ff9bfda12464cef453e37d3dda3ce8f5f81a64d7155bd1206aed"
+      },
+      "sha256": "4b63495f459db8481f4d5144e4e9069345c81cf898cc71f2216f5dd3bb344469",
+      "triangles": null,
+      "materials": 1,
+      "lods": [],
+      "status": "imported",
+      "applications": [
+        "terrain",
+        "nomade"
+      ],
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "Ground078",
+      "name": "Ground078",
+      "category": "terrain",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/a/Ground078",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/ambientcg/source_cache/Ground078/local-ab21b8c558be116b/source.zip"
+      ],
+      "processed_files": {
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/ah.png": "45c0e041ab78551e5ef89aeda898cd54601867492f4341b8d14c2d023efe4ed3",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/albedo.png": "b6101cf9bfdf34d75216fc684204b0b464ed52e35d5f14ac8df05279124f7357",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/ao.png": "c265912e2786e1f2565260f2aaa0f3d0d72380a0a3180ec9906e30ccd57771b9",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/height.png": "447ba80dc513604f5dce5fd233e58e4c62a331a9ac0d4763fc9e35bed7d669f9",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/normal_gl.png": "3d2be2147ea8528d762bb88b7137c8491c202501d15a62f968456c2b964e2f65",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/nra.png": "3150475feaa9259e5e241bd786e3de9ccbb55bd0dcc1ff15e8968ca753a18dad",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/preview.tres": "4a6dda01f379c96624ea02d244dcf4a892a9849269b68b9f84c70092abcc5549",
+        "assets/nomade/ambientcg/library/Ground078/local1k-ab21b8c558be116b/godot/roughness.png": "3fcc8a1c36d128b477ab4cfe94529befe747717a3ecf499d32bb53b7dc778601"
+      },
+      "sha256": "ab21b8c558be116bfc462124bc0e93919901882dae48ea57e5bffac0aedd8e4f",
+      "triangles": null,
+      "materials": 1,
+      "lods": [],
+      "status": "imported",
+      "applications": [
+        "terrain",
+        "nomade"
+      ],
+      "resolution": [
+        1024,
+        512
+      ]
+    },
+    {
+      "id": "Ground110",
+      "name": "Ground110",
+      "category": "terrain",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/a/Ground110",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/ambientcg/source_cache/Ground110/local-5c4ba182af130afb/source.zip"
+      ],
+      "processed_files": {
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/ah.png": "64d62dec1b14abd3f17200a14560c52d02dfdfc59a26bf088fa8ab92f9233ac5",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/albedo.png": "cff26425c111f752116fb2d47fb5b3ffc3cab2b271bc90ef7a2966baef257c5f",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/ao.png": "f11f81234ef01c8c9cad79b713ec9e697065b25454bb3c9494853ecf8ce3a121",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/height.png": "c584b810bf305b8979518f179700c4c83f2c9d594f47b03346dcc3c64bd0346e",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/normal_gl.png": "dea6c60d4c27df58308e792be2ecc8776c99ea4fc119ecc6fb8eaab2322767d5",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/nra.png": "2863be68304d086ccc8047aa9bd63bbe43c774d94d2740a5b3f2477f4e2c1e5b",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/preview.tres": "d40a8b451931e7ff54cc93b6382fcdc0216433ee3eb475e11b2d7c9e5edeacfd",
+        "assets/nomade/ambientcg/library/Ground110/local1k-5c4ba182af130afb/godot/roughness.png": "0ac41cda0a29a7d389c37c879f17994ed16a06084a5506d3764014c711353b33"
+      },
+      "sha256": "5c4ba182af130afbf297bc167205c2640f3ea9e0df921fbe0c423ac68004f356",
+      "triangles": null,
+      "materials": 1,
+      "lods": [],
+      "status": "imported",
+      "applications": [
+        "terrain",
+        "nomade"
+      ],
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "pine_tree_01",
+      "name": "Pine Tree 01",
+      "category": "tree",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/pine_tree_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "2k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/pine_tree_01/pine_tree_01_2k.blend",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_bark_diff_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_bark_disp_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_bark_nor_gl_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_bark_rough_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_a_diff_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_a_nor_gl_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_a_rough_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_b_diff_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_b_nor_gl_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_b_rough_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_c_diff_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_c_nor_gl_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_trunk_c_rough_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_twig_alpha_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_twig_diff_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_twig_mask_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_twig_nor_gl_2k.png",
+        "assets/nomade/source/polyhaven/pine_tree_01/textures/pine_tree_01_twig_rough_2k.png"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/pine_tree_01/lod0.glb": "d6ef869d650f0290b70007a65229e5e41377c8d0cb9b5dd70be643b470d50df7",
+        "assets/nomade/processed/models/pine_tree_01/lod1.glb": "fb0521eccffb903decd6a61cae5ea8d4a803a4283e865fdb9e71eef7a2c704a3",
+        "assets/nomade/processed/models/pine_tree_01/lod2.glb": "79dc120747502fb300ca63d137e1d401e110cd3ebd3c0fc6d54da747992ce03f",
+        "assets/nomade/processed/models/pine_tree_01/lod3.glb": "3c44e657f0adeeaab58e6b18df1146cf74ccfd206711791941df3f4376df2ee5",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_bark_color.png": "26c6b71d1aa37f225010f708eebf5471b37c4801c7d1db8be01226e5212bd875",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_bark_normal.png": "fcbfadf5c9e7b5aaf23c05f3e58ffe5d90e44033f8b88a28910c07cd48ef4664",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_bark_orm.png": "b40c77aeffa9c6d3f87950101e9c26f1a7294ad8ef83b8c9bc84d71c1a0cbf9f",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_trunk_a_color.png": "8a616b71b1f16bca260dbd72038437cd4e45812436fbc27d26d6c10e1298ab5e",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_trunk_a_normal.png": "3df384866f484c7b1fb761bc5123a0e5dab2a47433c6b21bba9f02de58eab60b",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_trunk_a_orm.png": "c64f9eab9d45e768025ce1d3ff625afef5a7c5f2301aa3e4ddef0f53c4ea51d2",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_twig_color.png": "194baaa513ed1ab7c6519073e9e92d22dbc98e8477aafed00358f27152c17aad",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_twig_normal.png": "59d159369503148d976dc471b3ff431fae4e3fe642b62394ee3ecbdbbb4db30f",
+        "assets/nomade/processed/models/pine_tree_01/pine_tree_01_twig_orm.png": "a43572756a972e2be05a800e79fd9f86af2dda6ae026c9b195e5d78f1fc10e28"
+      },
+      "sha256": {
+        "pine_tree_01_2k.blend": "788d5839aa1d256c20e50adc53ae830b35511d8bb2bc7c16d110dcfc0037651e",
+        "textures/pine_tree_01_bark_diff_2k.png": "334e2775d30fd9085ee67dc93c135de577f4213f5aa2a4e4ca5c992246338f3a",
+        "textures/pine_tree_01_bark_disp_2k.png": "ef3e36ca7993276608f9a1ac5bd08d70986b515b9d8c81c6e700e36369930ecc",
+        "textures/pine_tree_01_bark_nor_gl_2k.png": "c0ea7c6c7624661f4b7fee87c8275999504d9a1f42d5b666a7a84e0c8902ce38",
+        "textures/pine_tree_01_bark_rough_2k.png": "23bd2ea7f94f2885cc0980dfe87e87ba2bc11b31ecfc03d23479bdf222b808d6",
+        "textures/pine_tree_01_trunk_a_diff_2k.png": "5913b7176d9bebb50e5c85bf3aaf8d49d6aee5ff2d6620037b3a18298c397e7f",
+        "textures/pine_tree_01_trunk_a_nor_gl_2k.png": "108acc38dc02a664f7d4d97f1e0792782ce9b4c998348b9fc6301ca003af4809",
+        "textures/pine_tree_01_trunk_a_rough_2k.png": "85ce09c3f6464b84ce3f5a0d8615c2e863ec0172b42531897633c42333984bf5",
+        "textures/pine_tree_01_trunk_b_diff_2k.png": "c075d3be47279820f3b56ec905eaa6dc064006930fd1a9a0db0aa246305a739c",
+        "textures/pine_tree_01_trunk_b_nor_gl_2k.png": "483384cf2a79f0818a2d7da02b2c03609d485df8f709a6b7960f0b5604f53403",
+        "textures/pine_tree_01_trunk_b_rough_2k.png": "aadb282423c2332e0f36ed1c293ecb02c209f72747e40e8f92bc661496c039ce",
+        "textures/pine_tree_01_trunk_c_diff_2k.png": "8a8a832d3180c27f36fbf0411641abc843ddf32a79dbd9c07b26a6223d8eea28",
+        "textures/pine_tree_01_trunk_c_nor_gl_2k.png": "95d58799892fa855dd03f5e908db6d5ceaf0227eb4f2e2b99077913ad0b06269",
+        "textures/pine_tree_01_trunk_c_rough_2k.png": "9617b077a6b453c724dd94bad9faa8efdc4d8e85f62c29f0e236814214d948fb",
+        "textures/pine_tree_01_twig_alpha_2k.png": "1e5a1fe741f4cb731a3f537589db62a1cbcd380775e44d13f1b88b9e717df56b",
+        "textures/pine_tree_01_twig_diff_2k.png": "68b4476c8a4272d51aafdfea3805d24984f3a64c22b4794ceea87317b380eb33",
+        "textures/pine_tree_01_twig_mask_2k.png": "db4e57228bc62dd7a484e1a79a79620474ca52de5974859646e234de60f107ba",
+        "textures/pine_tree_01_twig_nor_gl_2k.png": "546a19689795dd28a48f041ae5a4ff4c6273648b2e0d32d40df6b48cdc122b99",
+        "textures/pine_tree_01_twig_rough_2k.png": "c10b8c98b159162a07de51ac809237a62bdc39de2ca659cfcf06a57eebf162d2"
+      },
+      "triangles": 11999,
+      "materials": 3,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 11999,
+          "materials": 3,
+          "height_m": 8.0,
+          "file": "lod0.glb",
+          "source_objects": [
+            "pine_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 4000,
+          "materials": 3,
+          "height_m": 8.0,
+          "file": "lod1.glb",
+          "source_objects": [
+            "pine_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 1200,
+          "materials": 3,
+          "height_m": 8.0,
+          "file": "lod2.glb",
+          "source_objects": [
+            "pine_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 400,
+          "materials": 3,
+          "height_m": 8.0,
+          "file": "lod3.glb",
+          "source_objects": [
+            "pine_tree_01_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "tree",
+        "nomade"
+      ],
+      "resolution": "2k",
+      "authors": {
+        "Rob Tuytel": "photography",
+        "Rico Cilliers": "modeling"
+      }
+    },
+    {
+      "id": "fir_tree_01",
+      "name": "Fir Tree 01",
+      "category": "tree",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "2k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/fir_tree_01/fir_tree_01_1k.blend",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_bark_diff_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_bark_disp_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_bark_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_bark_rough_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_a_diff_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_a_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_a_rough_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_b_diff_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_b_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_b_rough_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_c_diff_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_c_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_trunk_c_rough_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_twig_alpha_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_twig_diff_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_twig_mask_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_twig_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/fir_tree_01/textures/fir_tree_01_twig_rough_1k.png"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_bark_color.png": "79efd1fd5570a8345e025fc62232787b8da059a61d2f1c23cb413234e395a42d",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_bark_normal.png": "18b5c821b841f0adca5f771073b755991941ff82333a0b9c901ebd4b532b1bd5",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_bark_orm.png": "404fec73a4c3338ce94397a72c338ce5c52914ae28a2f95fbf9d8f5ad9785ed7",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_trunk_a_color.png": "aad9fa4c6aafcda83de4d791606968588f2d8648f4daebe0b131399f9366afc0",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_trunk_a_normal.png": "87ab2aafbba12e522bbb78c23ede426edfe8722e2db6b4a10360f57ad1e1b7e8",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_trunk_a_orm.png": "30a58f4abb5078a3456a53ee253e4dddaec3afae26f0b908be5ea2b37da11ed8",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_twig_color.png": "a65b20a18fb0429c9e996d024cf19bb10a4e96f2eccf70fe64b4b21642438b03",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_twig_normal.png": "6b39340d2054dac6546c3e0f5597ac5ed0a228fec165aca2349c9acfd1dad6bf",
+        "assets/nomade/processed/models/fir_tree_01/fir_tree_01_twig_orm.png": "8772accf70451f812115071b693438229965de0c18fc07d849931bb1cbd0f543",
+        "assets/nomade/processed/models/fir_tree_01/lod0.glb": "0631882c9e23f2451a083dd4c68ed8845e42854c945bd545db5f9d46501e2dea",
+        "assets/nomade/processed/models/fir_tree_01/lod1.glb": "7df7d8883a1e4fcc420a6a8b1730bbd575cc15cd095ef6e752bf16babbccb3c4",
+        "assets/nomade/processed/models/fir_tree_01/lod2.glb": "8e7f74e2053ea1e3355fed489ad5afa3fcc127c4d5811316edd443168439c85c",
+        "assets/nomade/processed/models/fir_tree_01/lod3.glb": "a1603a7ac2f8bb98cf7ae735e856dced533961d156c4b1c71a530e828d9dc404"
+      },
+      "sha256": "9c5f6470d4acf2cce7b2e26cac93cb4a6ed2d53037c851dd25afff4523bf7a40",
+      "triangles": 12000,
+      "materials": 3,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 12000,
+          "materials": 3,
+          "height_m": 7.5,
+          "file": "lod0.glb",
+          "source_objects": [
+            "fir_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 4000,
+          "materials": 3,
+          "height_m": 7.5,
+          "file": "lod1.glb",
+          "source_objects": [
+            "fir_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 1200,
+          "materials": 3,
+          "height_m": 7.5,
+          "file": "lod2.glb",
+          "source_objects": [
+            "fir_tree_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 400,
+          "materials": 3,
+          "height_m": 7.5,
+          "file": "lod3.glb",
+          "source_objects": [
+            "fir_tree_01_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "tree",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "pine_sapling_medium",
+      "name": "Pine Sapling Medium",
+      "category": "tree",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/pine_sapling_medium",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "2k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/pine_sapling_medium/pine_sapling_medium_1k.blend",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_bark_diff_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_bark_disp_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_bark_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_bark_rough_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_twig_alpha_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_twig_diff_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_twig_mask_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_twig_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/pine_sapling_medium/textures/pine_sapling_medium_twig_rough_1k.png"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/pine_sapling_medium/lod0.glb": "a76edcd6fbe74aab1ab431aa732da6f6c1f46dec05c98e248661ffc721b79386",
+        "assets/nomade/processed/models/pine_sapling_medium/lod1.glb": "1cd6395c2d0fd130f706993f1d4a1b3ec530561c4a5c20ff0d77db551583cfcd",
+        "assets/nomade/processed/models/pine_sapling_medium/lod2.glb": "3531886c34d3b8e1dbd707498510b4b4bd0a64a2afdf9562a01bb37669efdee3",
+        "assets/nomade/processed/models/pine_sapling_medium/lod3.glb": "33e10ac10a7703311615895a9f3e7ab46550f04d82f93404a7a30da7ec5909c6",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_bark_color.png": "06e732f1adf08c10c890800a07878c86321f964268f9d89ad42b5e098f4f4c03",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_bark_normal.png": "704455ccd9e2cca172b4a54e282a5a804bb8ff8126c5c63dddf35bbb91fa333a",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_bark_orm.png": "5e320c87b02267b1c3f1f0cb35f58ac36c042840b478842ed29aadfaca3a2284",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_twig_color.png": "7bd02410e5e84445ce243acce03b9548884770c5f93b94e105dfc6cfae6393dd",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_twig_normal.png": "b94b5138e6b661f854f581cb42495b018e5a0c5ba721a268546e49d09e204fce",
+        "assets/nomade/processed/models/pine_sapling_medium/pine_sapling_medium_twig_orm.png": "b4f94c40cf18f28a6b7835d7872d5af7b0043efe923d0f95d9f0521e5a30888d"
+      },
+      "sha256": "f9f965fb3cb48dae7cff5974b987a6873d80e20a28050055c433a3709f2d5ac4",
+      "triangles": 12000,
+      "materials": 2,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 12000,
+          "materials": 2,
+          "height_m": 2.4,
+          "file": "lod0.glb",
+          "source_objects": [
+            "pine_sapling_medium_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 4000,
+          "materials": 2,
+          "height_m": 2.4,
+          "file": "lod1.glb",
+          "source_objects": [
+            "pine_sapling_medium_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 1199,
+          "materials": 2,
+          "height_m": 2.4,
+          "file": "lod2.glb",
+          "source_objects": [
+            "pine_sapling_medium_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 399,
+          "materials": 2,
+          "height_m": 2.4,
+          "file": "lod3.glb",
+          "source_objects": [
+            "pine_sapling_medium_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "tree",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "grass_bermuda_01",
+      "name": "Grass Bermuda 01",
+      "category": "grass",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/grass_bermuda_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/grass_bermuda_01/grass_bermuda_01_1k.blend",
+        "assets/nomade/source/polyhaven/grass_bermuda_01/textures/grass_bermuda_01_alpha_1k.png",
+        "assets/nomade/source/polyhaven/grass_bermuda_01/textures/grass_bermuda_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/grass_bermuda_01/textures/grass_bermuda_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/grass_bermuda_01/textures/grass_bermuda_01_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/grass_bermuda_01/grass_bermuda_01_color.png": "c077c89299d0cb8b321bfda9b7a1bb9ea53d2a3257e2553b7c0c670db004b1cc",
+        "assets/nomade/processed/models/grass_bermuda_01/grass_bermuda_01_normal.png": "9b30e54059033a06e2d6a6507418e2881d5ad25bdb046acf260bd9d3f93cde33",
+        "assets/nomade/processed/models/grass_bermuda_01/grass_bermuda_01_orm.png": "cdc2aba4fc9eace68053fe9547aff3726f469732e0b330dd5dfcaf43cd888392",
+        "assets/nomade/processed/models/grass_bermuda_01/lod0.glb": "49e5f172f07b2f76dd9e26ac07fe366b75a90adbdc4f8e2205995bd7810c4a60",
+        "assets/nomade/processed/models/grass_bermuda_01/lod1.glb": "2ff9de1efce2150be00dc546bb948526f50cb7f524c3aadc9daa3c99e2a9105d",
+        "assets/nomade/processed/models/grass_bermuda_01/lod2.glb": "32b3e29e2a9911e62f26e0abd099620e6b0b0c1ba51728b859121362f9dd3a33",
+        "assets/nomade/processed/models/grass_bermuda_01/lod3.glb": "2230756defb0747992261bd2210ff7447cfa6ba7dbbbb5c2225c41caa77c1dbe"
+      },
+      "sha256": {
+        "grass_bermuda_01_1k.blend": "6ff15e278219947ce8013663f918fc3ae074f19157ace2f2dcfb3484e2e4e654",
+        "textures/grass_bermuda_01_alpha_1k.png": "e58b3052aad2f107cdd763e437f80ed8fb5a31bcc43b44023f7f767cb3d9888e",
+        "textures/grass_bermuda_01_diff_1k.jpg": "ef202eeb8f8fb3312446009acecc87e5679a7d612e4dee859d8a849e00af5fcb",
+        "textures/grass_bermuda_01_nor_gl_1k.exr": "7aab2717abf1395f618639038c873901ef56ccddaceb785120d3c92bf25efe85",
+        "textures/grass_bermuda_01_rough_1k.exr": "d2f7d214ed82da77531027b8f865613d41d0b92582e5054a79fc025970e34cf8"
+      },
+      "triangles": 83,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 83,
+          "materials": 1,
+          "height_m": 0.04,
+          "file": "lod0.glb",
+          "source_objects": [
+            "grass_bermuda_01_medium_c",
+            "grass_bermuda_01_medium_b",
+            "grass_bermuda_01_medium_a",
+            "grass_bermuda_01_medium_e",
+            "grass_bermuda_01_medium_d"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 45,
+          "materials": 1,
+          "height_m": 0.04,
+          "file": "lod1.glb",
+          "source_objects": [
+            "grass_bermuda_01_medium_c",
+            "grass_bermuda_01_medium_b",
+            "grass_bermuda_01_medium_a",
+            "grass_bermuda_01_medium_e",
+            "grass_bermuda_01_medium_d"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 24,
+          "materials": 1,
+          "height_m": 0.04,
+          "file": "lod2.glb",
+          "source_objects": [
+            "grass_bermuda_01_medium_c",
+            "grass_bermuda_01_medium_b",
+            "grass_bermuda_01_medium_a",
+            "grass_bermuda_01_medium_e",
+            "grass_bermuda_01_medium_d"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 12,
+          "materials": 1,
+          "height_m": 0.04,
+          "file": "lod3.glb",
+          "source_objects": [
+            "grass_bermuda_01_medium_c",
+            "grass_bermuda_01_medium_b",
+            "grass_bermuda_01_medium_a",
+            "grass_bermuda_01_medium_e",
+            "grass_bermuda_01_medium_d"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "grass",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {
+        "Rico Cilliers": "All"
+      }
+    },
+    {
+      "id": "grass_medium_01",
+      "name": "Grass Medium 01",
+      "category": "grass",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/grass_medium_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/grass_medium_01/grass_medium_01_1k.blend",
+        "assets/nomade/source/polyhaven/grass_medium_01/textures/grass_medium_01_alpha_1k.png",
+        "assets/nomade/source/polyhaven/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/grass_medium_01/textures/grass_medium_01_dry_diff_1k.png",
+        "assets/nomade/source/polyhaven/grass_medium_01/textures/grass_medium_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/grass_medium_01/textures/grass_medium_01_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/grass_medium_01/grass_medium_01_color.png": "4b908851844f3fcacf9d573fd880c14b9482e36368e202d407e28252182a327c",
+        "assets/nomade/processed/models/grass_medium_01/grass_medium_01_normal.png": "ca2f29117bc6e8c18ae2ddaac51f8cf5aed428383ecd090eb3d7055e9312cbf0",
+        "assets/nomade/processed/models/grass_medium_01/grass_medium_01_orm.png": "c7244e1c3d03853c8a553c661372f32321867a3ec0f470f975d83b5e67f04772",
+        "assets/nomade/processed/models/grass_medium_01/lod0.glb": "aae37ee5872d5a2507d49bebbe1556fcca50e25515ef8a1b1248334c36f2ba35",
+        "assets/nomade/processed/models/grass_medium_01/lod1.glb": "5112dc5ebdb567c3a9c6a46afc7d6c1681913c0f180d855b3efd7d815675a553",
+        "assets/nomade/processed/models/grass_medium_01/lod2.glb": "d84a621a383b2e21b71dbd4341714a8f9009109dae6e76c3cc76f3e35821ed7c",
+        "assets/nomade/processed/models/grass_medium_01/lod3.glb": "354cbf3e313867c7e9277c91c81ec19fffd19d03f2a2f5599e2cf84d466c62de"
+      },
+      "sha256": "c75e36fda0b01aee8e40fa6a0749fa8bb4d0b2cd736842ceab63bd5f1d225f59",
+      "triangles": 450,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 450,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod0.glb",
+          "source_objects": [
+            "grass_medium_01_mid_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod1.glb",
+          "source_objects": [
+            "grass_medium_01_mid_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod2.glb",
+          "source_objects": [
+            "grass_medium_01_mid_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 24,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod3.glb",
+          "source_objects": [
+            "grass_medium_01_mid_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "grass",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "grass_medium_02",
+      "name": "Grass Medium 02",
+      "category": "grass",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/grass_medium_02",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/grass_medium_02/grass_medium_02_1k.blend",
+        "assets/nomade/source/polyhaven/grass_medium_02/textures/grass_medium_02_alpha_1k.png",
+        "assets/nomade/source/polyhaven/grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/grass_medium_02/textures/grass_medium_02_dry_diff_1k.png",
+        "assets/nomade/source/polyhaven/grass_medium_02/textures/grass_medium_02_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/grass_medium_02/textures/grass_medium_02_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/grass_medium_02/grass_medium_02_color.png": "a8f946e43cb28c98048deff2ee9667581330e90d4d1f46fa5b4b7a9198a00918",
+        "assets/nomade/processed/models/grass_medium_02/grass_medium_02_normal.png": "5758baaa196737de16f7f449bb7697d3aece5dbccd2238d62967711b48453804",
+        "assets/nomade/processed/models/grass_medium_02/grass_medium_02_orm.png": "faa7f86a1955f30808cb68779301bed099eed78aa909a628edba7394f4577671",
+        "assets/nomade/processed/models/grass_medium_02/lod0.glb": "1e590a6f011a61be90174979eedea4d0704d080926d41ad48f22e04fa56e5527",
+        "assets/nomade/processed/models/grass_medium_02/lod1.glb": "504bfc13fc0a3741b2667fab8ce5622ae07b0e2ea383d899aad5c9c7a3d81ce5",
+        "assets/nomade/processed/models/grass_medium_02/lod2.glb": "891ab093d48674a44c43ae293a13cc23f8877da54dd439d82e0f6b2405d36bfe",
+        "assets/nomade/processed/models/grass_medium_02/lod3.glb": "a14dd74cc4eb22ce7e9dbf2f407b489fefafedb23b69c19c42ec5c370a98689f"
+      },
+      "sha256": "92a08e35d87dcfa073da45c38f4a95abc04a7906cb3c86ed772480e6e689187d",
+      "triangles": 450,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 450,
+          "materials": 1,
+          "height_m": 0.26,
+          "file": "lod0.glb",
+          "source_objects": [
+            "grass_medium_02_c"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 159,
+          "materials": 1,
+          "height_m": 0.26,
+          "file": "lod1.glb",
+          "source_objects": [
+            "grass_medium_02_c"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.26,
+          "file": "lod2.glb",
+          "source_objects": [
+            "grass_medium_02_c"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.26,
+          "file": "lod3.glb",
+          "source_objects": [
+            "grass_medium_02_c"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "grass",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "moss_01",
+      "name": "Moss 01",
+      "category": "plant",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/moss_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/moss_01/moss_01_1k.blend",
+        "assets/nomade/source/polyhaven/moss_01/textures/moss_01_alpha_1k.png",
+        "assets/nomade/source/polyhaven/moss_01/textures/moss_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/moss_01/textures/moss_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/moss_01/textures/moss_01_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/moss_01/lod0.glb": "82e98dc053b21af7cae6e55ec76402081e1143a329b29fa7fb3b389eba7c3a61",
+        "assets/nomade/processed/models/moss_01/lod1.glb": "b88771921a30b7e67741c5310929b89ff9a4c6c2428f1c4db2420d9cc5d9d131",
+        "assets/nomade/processed/models/moss_01/lod2.glb": "0ba164d0936fc0727d0b9db2a95b8856d163b90b275fa44897fd4bd79fe64cfe",
+        "assets/nomade/processed/models/moss_01/lod3.glb": "ae53b38bee5ae9c769002e62cd72e29218e0ebb4e7be1a7d4d2a4116e14c4207",
+        "assets/nomade/processed/models/moss_01/moss_01_color.png": "0b1bfb6d79598b0057856a38cc4e61d0d91d10c742620f7b361f94c1481ead1d",
+        "assets/nomade/processed/models/moss_01/moss_01_normal.png": "a82aa64ec88f9645712ec75f15060aa6891436ed4392bff5da39641db93f5c2e",
+        "assets/nomade/processed/models/moss_01/moss_01_orm.png": "25b29ccc8ca7c3b60fdde98e537dfb99a09f04fdeed44716e85af23a244e8049"
+      },
+      "sha256": "7c435de450fcde72aa3de7925e8e9efce4dd95aafe6ad9ed1886864ab610d1b0",
+      "triangles": 240,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 240,
+          "materials": 1,
+          "height_m": 0.07,
+          "file": "lod0.glb",
+          "source_objects": [
+            "moss_01_a_LOD0",
+            "moss_01_b_LOD0",
+            "moss_01_c_LOD0",
+            "moss_01_d_LOD0",
+            "moss_01_e_LOD0"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 140,
+          "materials": 1,
+          "height_m": 0.07,
+          "file": "lod1.glb",
+          "source_objects": [
+            "moss_01_a_LOD0",
+            "moss_01_b_LOD0",
+            "moss_01_c_LOD0",
+            "moss_01_d_LOD0",
+            "moss_01_e_LOD0"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.07,
+          "file": "lod2.glb",
+          "source_objects": [
+            "moss_01_a_LOD0",
+            "moss_01_b_LOD0",
+            "moss_01_c_LOD0",
+            "moss_01_d_LOD0",
+            "moss_01_e_LOD0"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.07,
+          "file": "lod3.glb",
+          "source_objects": [
+            "moss_01_a_LOD0",
+            "moss_01_b_LOD0",
+            "moss_01_c_LOD0",
+            "moss_01_d_LOD0",
+            "moss_01_e_LOD0"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "plant",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "dandelion_01",
+      "name": "Dandelion 01",
+      "category": "flower",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/dandelion_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/dandelion_01/dandelion_01_1k.blend",
+        "assets/nomade/source/polyhaven/dandelion_01/textures/dandelion_01_alpha_1k.png",
+        "assets/nomade/source/polyhaven/dandelion_01/textures/dandelion_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/dandelion_01/textures/dandelion_01_mask_1k.png",
+        "assets/nomade/source/polyhaven/dandelion_01/textures/dandelion_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/dandelion_01/textures/dandelion_01_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/dandelion_01/dandelion_01_color.png": "67e2658d0bb52a59936e019dcea320d1109497bff88ad2316932b96cd51bc908",
+        "assets/nomade/processed/models/dandelion_01/dandelion_01_normal.png": "b7fce1c15b5b6f74de8ed77dbf3005066ee11afb37be89fe972b31a8f1fc1371",
+        "assets/nomade/processed/models/dandelion_01/dandelion_01_orm.png": "5c61a34ce0472377033a76d790efb5d854bac3c2ad21c942bbcd782f560ec34d",
+        "assets/nomade/processed/models/dandelion_01/lod0.glb": "862a3c70f554b9f637a823ce2b5d4c0c6d86e8932c538f42be6a7b5d04d2d02b",
+        "assets/nomade/processed/models/dandelion_01/lod1.glb": "a3d6bef89b72459a0aef6f0fd3d56d9b069aca4f36b78fa75068ef58e8f4101b",
+        "assets/nomade/processed/models/dandelion_01/lod2.glb": "5ac2f6468ab4179f90c602119e9c1bbe81a015ccd7b8df240f9086b17775700c",
+        "assets/nomade/processed/models/dandelion_01/lod3.glb": "e1488545abbea4043456d9853d44a94032196156550d7615094af26c2d715779"
+      },
+      "sha256": "9bfbea87f88e4e9f5b63ba719ed011886a83e9ec6d27b30d38f9c90883391dd4",
+      "triangles": 450,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 450,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod0.glb",
+          "source_objects": [
+            "dandelion_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod1.glb",
+          "source_objects": [
+            "dandelion_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod2.glb",
+          "source_objects": [
+            "dandelion_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.18,
+          "file": "lod3.glb",
+          "source_objects": [
+            "dandelion_01_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "flower",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "flower_heliophila",
+      "name": "Flower Heliophila",
+      "category": "flower",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/flower_heliophila",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/flower_heliophila/flower_heliophila_1k.blend",
+        "assets/nomade/source/polyhaven/flower_heliophila/textures/flower_heliophila_alpha_1k.png",
+        "assets/nomade/source/polyhaven/flower_heliophila/textures/flower_heliophila_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/flower_heliophila/textures/flower_heliophila_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/flower_heliophila/textures/flower_heliophila_rough_1k.exr",
+        "assets/nomade/source/polyhaven/flower_heliophila/textures/flower_heliophila_translucency_1k.png"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/flower_heliophila/flower_heliophila_color.png": "a8de8a0eeae50a1a675f64a930a13c3ce8803e2142ce03874d52ba273ad74bfa",
+        "assets/nomade/processed/models/flower_heliophila/flower_heliophila_normal.png": "1b143e8a2ed141345bb1ca76950ef58baa992e2b007e9d9087e31d84d7067120",
+        "assets/nomade/processed/models/flower_heliophila/flower_heliophila_orm.png": "2aebfd32edc9e29d8e1ba3b18c0b4670b2fb1630e5e8c7a37aa8efd41ad97ee7",
+        "assets/nomade/processed/models/flower_heliophila/lod0.glb": "c84b6397e95e597f0ceca801ed252fccc7c2cb3326c2f51d19073142b7964b67",
+        "assets/nomade/processed/models/flower_heliophila/lod1.glb": "4bd5a4e73ab9fb4f4fc355f6562793a872131fb1fc4ae9362c3db1bb18791768",
+        "assets/nomade/processed/models/flower_heliophila/lod2.glb": "a4fc03cc8bbc9c5263a255e73f8f610afbc57ed9ae868a01ebebbfa701288994",
+        "assets/nomade/processed/models/flower_heliophila/lod3.glb": "2ec75fefa7a1bfba5a671266b753cbc675a40f2271b1b0a84fe99515f955e1a3"
+      },
+      "sha256": "b4784f3d89295078a62bff9358aa28e34e3b78a58dce4ea243b6e4e9909a27e8",
+      "triangles": 449,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 449,
+          "materials": 1,
+          "height_m": 0.24,
+          "file": "lod0.glb",
+          "source_objects": [
+            "flower_heliophila_small_LOD3"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.24,
+          "file": "lod1.glb",
+          "source_objects": [
+            "flower_heliophila_small_LOD3"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.24,
+          "file": "lod2.glb",
+          "source_objects": [
+            "flower_heliophila_small_LOD3"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.24,
+          "file": "lod3.glb",
+          "source_objects": [
+            "flower_heliophila_small_LOD3"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "flower",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "flower_empodium",
+      "name": "Flower Empodium",
+      "category": "flower",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/flower_empodium",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/flower_empodium/flower_empodium_1k.blend",
+        "assets/nomade/source/polyhaven/flower_empodium/textures/flower_empodium_alpha_1k.png",
+        "assets/nomade/source/polyhaven/flower_empodium/textures/flower_empodium_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/flower_empodium/textures/flower_empodium_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/flower_empodium/textures/flower_empodium_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/flower_empodium/flower_empodium_color.png": "f1706909c3b6a379373130c1ff64fc57dc7c9328c032b4394851397a4905668c",
+        "assets/nomade/processed/models/flower_empodium/flower_empodium_normal.png": "8d0f4eabde17c2da0c23273a2aea31f3ff73019b2eefd6d639dffff3c48ee3f5",
+        "assets/nomade/processed/models/flower_empodium/flower_empodium_orm.png": "3bb40927f61fdc00439bb15520aed3363fe3a17a49f5e49d05df61f4318156df",
+        "assets/nomade/processed/models/flower_empodium/lod0.glb": "bb22a3e60fb47f3eb26cdd222d94c07f0d434ccd751ac8a6f4533f60a600be23",
+        "assets/nomade/processed/models/flower_empodium/lod1.glb": "d032b83cd38c4a06adaea4135a8e498e0b1b9b72938c72bb6ed8611ce99a9867",
+        "assets/nomade/processed/models/flower_empodium/lod2.glb": "8d5b0bdb64f3261dddc3fdd43e3d7501556d630e894b3a2f1209043036cd7510",
+        "assets/nomade/processed/models/flower_empodium/lod3.glb": "a7949d42bc087fa83391247d191119ec22285854d43e7e3a08dcf68fbce40e26"
+      },
+      "sha256": "3695e612b90f1ad9a125618f81922fc65188a8f31a578937d1530d1825b35714",
+      "triangles": 450,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 450,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod0.glb",
+          "source_objects": [
+            "flower_empodium_a_LOD0"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 159,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod1.glb",
+          "source_objects": [
+            "flower_empodium_a_LOD0"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 58,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod2.glb",
+          "source_objects": [
+            "flower_empodium_a_LOD0"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod3.glb",
+          "source_objects": [
+            "flower_empodium_a_LOD0"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "flower",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "fern_02",
+      "name": "Fern 02",
+      "category": "plant",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/fern_02",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/fern_02/fern_02_1k.blend",
+        "assets/nomade/source/polyhaven/fern_02/textures/fern_02_alpha_1k.png",
+        "assets/nomade/source/polyhaven/fern_02/textures/fern_02_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/fern_02/textures/fern_02_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/fern_02/textures/fern_02_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/fern_02/fern_02_color.png": "9b749f050c1e455f03dcd7fc4e3619b96d97d8e58e4b14bbbc50d62129df9889",
+        "assets/nomade/processed/models/fern_02/fern_02_normal.png": "7c6bf0d2e38baa2613bb3d90c9be8db26e5ab64bf6feb4a0e55dd082ec87202f",
+        "assets/nomade/processed/models/fern_02/fern_02_orm.png": "cd4e7430ef6bd7db4380c45b64e8fcac89bbc8a5be6d2f1420b6f35c202fbb8d",
+        "assets/nomade/processed/models/fern_02/lod0.glb": "94750e04a7f37bea7bfb79433705ee72ee121efc8109d5637d88a510bb5a55a4",
+        "assets/nomade/processed/models/fern_02/lod1.glb": "19246cba2ed0c45925bf41c299fd6b721b2d07dd4c408f0a6db888b97dbc73bf",
+        "assets/nomade/processed/models/fern_02/lod2.glb": "51d1b18f3add59ed56501fe692e99cae2f421c9ac7299d0600fe6901cb5ef4f6",
+        "assets/nomade/processed/models/fern_02/lod3.glb": "7d474d1cc33ab143fe03b1229cc8831fe61a2db6d18fc0c6b4e30fd93d4ba2c8"
+      },
+      "sha256": "4f61a5fd6abbaabec56ec036b345817f57bf792177b730ed29f6fba54a3ff20c",
+      "triangles": 449,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 449,
+          "materials": 1,
+          "height_m": 0.42,
+          "file": "lod0.glb",
+          "source_objects": [
+            "fern_02_b"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.42,
+          "file": "lod1.glb",
+          "source_objects": [
+            "fern_02_b"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.42,
+          "file": "lod2.glb",
+          "source_objects": [
+            "fern_02_b"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.42,
+          "file": "lod3.glb",
+          "source_objects": [
+            "fern_02_b"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "plant",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "shrub_01",
+      "name": "Shrub 01",
+      "category": "plant",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/shrub_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/shrub_01/shrub_01_1k.blend",
+        "assets/nomade/source/polyhaven/shrub_01/textures/shrub_01_alpha_1k.png",
+        "assets/nomade/source/polyhaven/shrub_01/textures/shrub_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/shrub_01/textures/shrub_01_disp_1k.png",
+        "assets/nomade/source/polyhaven/shrub_01/textures/shrub_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/shrub_01/textures/shrub_01_rough_1k.exr"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/shrub_01/lod0.glb": "27b5dea48f1216c13441f68851d266ba23bb920994dd2944796b11b09eea3c1c",
+        "assets/nomade/processed/models/shrub_01/lod1.glb": "7bebf9300718ad6ffff4b6a10b895683a106bc8e7e95023f29c6b093cd0a6ab2",
+        "assets/nomade/processed/models/shrub_01/lod2.glb": "3f3fc73cbca11837ca7b3129e4b251ce6a3210f9bc26ea56b0ff598e1ad386fa",
+        "assets/nomade/processed/models/shrub_01/lod3.glb": "5fdd68c07c820fb1327ef02e7bec06b2c59e6c7d8cad9a9101255e994a635532",
+        "assets/nomade/processed/models/shrub_01/shrub_01_color.png": "3fd8f640fcb6e405d775708ebf563a7da988cb6b98fc067b8b2e927779ab5c14",
+        "assets/nomade/processed/models/shrub_01/shrub_01_normal.png": "588635a2ade5b4472b96d401168af8991068e9bdf6415dc90dfb84a0b11409ef",
+        "assets/nomade/processed/models/shrub_01/shrub_01_orm.png": "c20d1b79177e55ae054a7cc146ed7a338f02b5332637a3ec5a632cc93ed42268"
+      },
+      "sha256": "f1ccd89018b8f88f339c7bb6ecb34225a3a52e587dc9999908e705dba2f72190",
+      "triangles": 449,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 449,
+          "materials": 1,
+          "height_m": 0.7,
+          "file": "lod0.glb",
+          "source_objects": [
+            "shrub_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.7,
+          "file": "lod1.glb",
+          "source_objects": [
+            "shrub_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 58,
+          "materials": 1,
+          "height_m": 0.7,
+          "file": "lod2.glb",
+          "source_objects": [
+            "shrub_01_a_LOD2"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.7,
+          "file": "lod3.glb",
+          "source_objects": [
+            "shrub_01_a_LOD2"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "plant",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "pine_roots",
+      "name": "Pine Roots",
+      "category": "detail",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/pine_roots",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "1k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/pine_roots/pine_roots_1k.blend",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_a_diff_1k.png",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_a_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_a_rough_1k.png",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_b_diff_1k.png",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_b_nor_gl_1k.png",
+        "assets/nomade/source/polyhaven/pine_roots/textures/pine_roots_b_rough_1k.png"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/pine_roots/lod0.glb": "7bb7fb10c16a80447d0f1df5dc44b5f556a7d19d9027690af7075c925d914132",
+        "assets/nomade/processed/models/pine_roots/lod1.glb": "608c306ee12289a722663e9746061fc3df297df07de7a746e21525b19bc3e417",
+        "assets/nomade/processed/models/pine_roots/lod2.glb": "6dfac26fd7bce1a3094a395cfc1cd2e283f8070c9e60b404e296b2a6514619fb",
+        "assets/nomade/processed/models/pine_roots/lod3.glb": "d7189f2b9c5cb35775c1d8b1aec7117b5f87455d5dd013fa248849f1e6e8ea57",
+        "assets/nomade/processed/models/pine_roots/pine_roots_b_color.png": "24521c2aa87c25570489c472de842aba2bd23e09eecf2d6ace2117f1ef627604",
+        "assets/nomade/processed/models/pine_roots/pine_roots_b_normal.png": "087300c48d56bf40df52238f171ab8c7ecbade4cd3cc5785b4cf1aabe12c86d2",
+        "assets/nomade/processed/models/pine_roots/pine_roots_b_orm.png": "8af9c73b8fb41ec8b8d39490c4bac3a8c1de22ee14af6360e7a0a78932943760"
+      },
+      "sha256": "2d19a5d35d9481ff5bc680a9c0eb58ccfa247cf8c03f0b3a694566a86076ff18",
+      "triangles": 449,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 449,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod0.glb",
+          "source_objects": [
+            "pine_roots_b"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 160,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod1.glb",
+          "source_objects": [
+            "pine_roots_b"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod2.glb",
+          "source_objects": [
+            "pine_roots_b"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 30,
+          "materials": 1,
+          "height_m": 0.15,
+          "file": "lod3.glb",
+          "source_objects": [
+            "pine_roots_b"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "detail",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    },
+    {
+      "id": "tree_stump_01",
+      "name": "Tree Stump 01",
+      "category": "detail",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/tree_stump_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "license_scope": "Licença geral do catálogo verificada; origem individual confirmada por recibo após aquisição",
+      "preferred_resolution": "2k",
+      "original_files": [
+        "assets/nomade/source/polyhaven/tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+        "assets/nomade/source/polyhaven/tree_stump_01/textures/tree_stump_01_nor_gl_1k.exr",
+        "assets/nomade/source/polyhaven/tree_stump_01/textures/tree_stump_01_rough_1k.exr",
+        "assets/nomade/source/polyhaven/tree_stump_01/tree_stump_01_1k.blend"
+      ],
+      "processed_files": {
+        "assets/nomade/processed/models/tree_stump_01/lod0.glb": "4e7c9907826618f6dabe19c788fe83629bdca0c9215634ac247f24de1312618d",
+        "assets/nomade/processed/models/tree_stump_01/lod1.glb": "5e0670d190cc10ef1305260ea647a471001d93f88e40a475692a3102ced7ca23",
+        "assets/nomade/processed/models/tree_stump_01/lod2.glb": "ffa6c87985c2a7fc705730a0dc9428f57b6645daa9b3c6da9d4beb1ce44eb23c",
+        "assets/nomade/processed/models/tree_stump_01/lod3.glb": "7ccd38b0c95eb6ae4a39c485ab3c3757dab6ed62752e3ca7d69b54dce738e99c",
+        "assets/nomade/processed/models/tree_stump_01/tree_stump_01_color.png": "f940fc38ddc39a42617c20c95fa49fa7908bd745fc65c16c3ca8773f4c611961",
+        "assets/nomade/processed/models/tree_stump_01/tree_stump_01_normal.png": "8c24edfe34978b4f6df6aa32a8bb76f9b0fe92feb63498c6c431adb87046592b",
+        "assets/nomade/processed/models/tree_stump_01/tree_stump_01_orm.png": "f61fb0489859b1ee4148ed576768907027f81d127ae6b55f319f8c481538aace"
+      },
+      "sha256": "7d1b8633c130d09b2eae02762ae7c3dfd30f02313ee55ad3017501e118733613",
+      "triangles": 449,
+      "materials": 1,
+      "lods": [
+        {
+          "lod": 0,
+          "triangles": 449,
+          "materials": 1,
+          "height_m": 0.5,
+          "file": "lod0.glb",
+          "source_objects": [
+            "tree_stump_01"
+          ]
+        },
+        {
+          "lod": 1,
+          "triangles": 159,
+          "materials": 1,
+          "height_m": 0.5,
+          "file": "lod1.glb",
+          "source_objects": [
+            "tree_stump_01"
+          ]
+        },
+        {
+          "lod": 2,
+          "triangles": 60,
+          "materials": 1,
+          "height_m": 0.5,
+          "file": "lod2.glb",
+          "source_objects": [
+            "tree_stump_01"
+          ]
+        },
+        {
+          "lod": 3,
+          "triangles": 29,
+          "materials": 1,
+          "height_m": 0.5,
+          "file": "lod3.glb",
+          "source_objects": [
+            "tree_stump_01"
+          ]
+        }
+      ],
+      "status": "processed",
+      "applications": [
+        "detail",
+        "nomade"
+      ],
+      "resolution": "1k",
+      "authors": {}
+    }
+  ]
+}

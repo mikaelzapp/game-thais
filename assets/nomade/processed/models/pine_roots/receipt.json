@@ -1,0 +1,63 @@
+{
+  "id": "pine_roots",
+  "source_sha256": {
+    "pine_roots_1k.blend": "6c9c21b4e004a6094e0100e9ce0a0f6e1a8a0bed3621301d4d89d8e7426204a2",
+    "textures/pine_roots_a_diff_1k.png": "45d61962c291c0695d8d22ce528424f6ff737479eb75bc6143a478688761104d",
+    "textures/pine_roots_a_nor_gl_1k.png": "d09f19fa84a9555c7a7fe8dc3adc18f4a36baa57bc355612f40438719cbb048e",
+    "textures/pine_roots_a_rough_1k.png": "bbe88f7a0fbe7e24ca9f43d1ae959c15122cad305089b8a3038b2629b9cf18c4",
+    "textures/pine_roots_b_diff_1k.png": "f6073c5817ba2caadfaf79df5a60362a7a8284ddb1069583d1b52b0497c7dac1",
+    "textures/pine_roots_b_nor_gl_1k.png": "4e5d56595ad71dd71e2d10005268709b5734cc0b5c2f064d5ff5d2b7191bd2c0",
+    "textures/pine_roots_b_rough_1k.png": "5d4d629a5aee78bd9765bd96be8a6ba3cfa88778f0e8c1fbfaeb7b1d18864941"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 449,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod0.glb",
+      "source_objects": [
+        "pine_roots_b"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 160,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod1.glb",
+      "source_objects": [
+        "pine_roots_b"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 60,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod2.glb",
+      "source_objects": [
+        "pine_roots_b"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 30,
+      "materials": 1,
+      "height_m": 0.15,
+      "file": "lod3.glb",
+      "source_objects": [
+        "pine_roots_b"
+      ]
+    }
+  ],
+  "files": {
+    "lod0.glb": "7bb7fb10c16a80447d0f1df5dc44b5f556a7d19d9027690af7075c925d914132",
+    "lod1.glb": "608c306ee12289a722663e9746061fc3df297df07de7a746e21525b19bc3e417",
+    "lod2.glb": "6dfac26fd7bce1a3094a395cfc1cd2e283f8070c9e60b404e296b2a6514619fb",
+    "lod3.glb": "d7189f2b9c5cb35775c1d8b1aec7117b5f87455d5dd013fa248849f1e6e8ea57",
+    "pine_roots_b_color.png": "24521c2aa87c25570489c472de842aba2bd23e09eecf2d6ace2117f1ef627604",
+    "pine_roots_b_normal.png": "087300c48d56bf40df52238f171ab8c7ecbade4cd3cc5785b4cf1aabe12c86d2",
+    "pine_roots_b_orm.png": "8af9c73b8fb41ec8b8d39490c4bac3a8c1de22ee14af6360e7a0a78932943760"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "grass_medium_01",
+  "main": "grass_medium_01_1k.blend",
+  "resolution": "1k",
+  "license": "CC0-1.0",
+  "url": "https://polyhaven.com/a/grass_medium_01",
+  "downloaded_at": "2026-12-29T03:01:04.154599+00:00",
+  "files": {
+    "grass_medium_01_1k.blend": "5bbeaf7161508c1de66f137e7fcaec6fdea9c4ac0faa134c384c89c97271bec2",
+    "textures/grass_medium_01_alpha_1k.png": "711a8e49af758d6a6ce1f610db858899a27be19da6d1866bd35c13bc7b8ffeff",
+    "textures/grass_medium_01_diff_1k.jpg": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050",
+    "textures/grass_medium_01_dry_diff_1k.png": "da85639d6eb8f029b50e7920aaf7e649940541bb24fe6ad239dbae7400af2eb2",
+    "textures/grass_medium_01_nor_gl_1k.exr": "7e9c4ca6dfca96b67e799a268493a6871ffaa215624dd1ade8b09044095f2a1d",
+    "textures/grass_medium_01_rough_1k.exr": "79a4d6ac2b567c4b7a394a11e1a57c7823730c02878f792153ce5a41dfacedee"
+  },
+  "source_sha256": "c75e36fda0b01aee8e40fa6a0749fa8bb4d0b2cd736842ceab63bd5f1d225f59",
+  "ingest": "local-zip",
+  "original_archive_name": "grass_medium_01_1k.blend.zip",
+  "source_archive_in_package": false
+}

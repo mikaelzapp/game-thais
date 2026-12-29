@@ -1,0 +1,62 @@
+{
+  "id": "shrub_01",
+  "source_sha256": {
+    "shrub_01_1k.blend": "a6ba7e56937853891eae84dc875fcc653d1ac38d50364b32a250025d7d4a80b0",
+    "textures/shrub_01_alpha_1k.png": "eb693835205913dfc705a08fb45f3e8d1c338332bd0097e9837773765b421603",
+    "textures/shrub_01_diff_1k.jpg": "fe60e639d694e1807c0a3ae97dd1d5a7e7b3f84e5fc32d0610b868ce48f36331",
+    "textures/shrub_01_disp_1k.png": "14860a84281cc4cc28bf4cadcba6cd68110c6a6558f288090a83ab40dab83199",
+    "textures/shrub_01_nor_gl_1k.exr": "b940c0e6e7f52c3b40562a190286efb6941d5f22e39d9f07728c313cb019d5bb",
+    "textures/shrub_01_rough_1k.exr": "138f5fb22a95bf443e21dbfdc62714ad9f21986f3cdd35eba1e45293d74ca63d"
+  },
+  "lods": [
+    {
+      "lod": 0,
+      "triangles": 449,
+      "materials": 1,
+      "height_m": 0.7,
+      "file": "lod0.glb",
+      "source_objects": [
+        "shrub_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 160,
+      "materials": 1,
+      "height_m": 0.7,
+      "file": "lod1.glb",
+      "source_objects": [
+        "shrub_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 2,
+      "triangles": 58,
+      "materials": 1,
+      "height_m": 0.7,
+      "file": "lod2.glb",
+      "source_objects": [
+        "shrub_01_a_LOD2"
+      ]
+    },
+    {
+      "lod": 3,
+      "triangles": 30,
+      "materials": 1,
+      "height_m": 0.7,
+      "file": "lod3.glb",
+      "source_objects": [
+        "shrub_01_a_LOD2"
+      ]
+    }
+  ],
+  "files": {
+    "lod0.glb": "27b5dea48f1216c13441f68851d266ba23bb920994dd2944796b11b09eea3c1c",
+    "lod1.glb": "7bebf9300718ad6ffff4b6a10b895683a106bc8e7e95023f29c6b093cd0a6ab2",
+    "lod2.glb": "3f3fc73cbca11837ca7b3129e4b251ce6a3210f9bc26ea56b0ff598e1ad386fa",
+    "lod3.glb": "5fdd68c07c820fb1327ef02e7bec06b2c59e6c7d8cad9a9101255e994a635532",
+    "shrub_01_color.png": "3fd8f640fcb6e405d775708ebf563a7da988cb6b98fc067b8b2e927779ab5c14",
+    "shrub_01_normal.png": "588635a2ade5b4472b96d401168af8991068e9bdf6415dc90dfb84a0b11409ef",
+    "shrub_01_orm.png": "c20d1b79177e55ae054a7cc146ed7a338f02b5332637a3ec5a632cc93ed42268"
+  }
+}

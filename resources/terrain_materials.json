@@ -1,0 +1,147 @@
+{
+  "default": {
+    "ground": "grass",
+    "soil": "dirt",
+    "rock": "rock",
+    "accent": "moss",
+    "accent_strength": 0.24,
+    "snow_strength": 0.0,
+    "snow_line": 2400,
+    "humidity": 0.55,
+    "beach_height": 14,
+    "rock_scale": 8.0,
+    "ground_scale": 3.2,
+    "wet_strength": 0.65
+  },
+  "islands": {
+    "nomade": {
+      "beach_height": 5,
+      "ground_scale": 2.5,
+      "humidity": 0.71
+    },
+    "reino": {
+      "beach_height": 13,
+      "humidity": 0.65,
+      "snow_strength": 0.0,
+      "snow_line": 180
+    },
+    "planicies": {
+      "accent_strength": 0.12,
+      "ground_scale": 3.1,
+      "humidity": 0.66
+    },
+    "ancestral": {
+      "ground": "moss",
+      "soil": "dirt",
+      "accent": "tropical",
+      "accent_strength": 0.36,
+      "humidity": 0.88,
+      "ground_scale": 3.3
+    },
+    "congelada": {
+      "ground": "snow",
+      "soil": "ice",
+      "rock": "rock",
+      "accent": "snow",
+      "accent_strength": 0.0,
+      "snow_strength": 1.0,
+      "snow_line": 650,
+      "humidity": 0.45,
+      "beach_height": 8
+    },
+    "vulcanica": {
+      "ground": "ash",
+      "soil": "basalt",
+      "rock": "basalt",
+      "accent": "purple_rock",
+      "accent_strength": 0.14,
+      "humidity": 0.12,
+      "beach_height": 0,
+      "wet_strength": 0.0
+    },
+    "pantanos": {
+      "ground": "moss",
+      "soil": "mud",
+      "rock": "rock",
+      "accent": "mud",
+      "accent_strength": 0.55,
+      "humidity": 0.95,
+      "beach_height": 3,
+      "wet_strength": 1.0
+    },
+    "tropical": {
+      "ground": "tropical",
+      "soil": "dirt",
+      "accent": "moss",
+      "accent_strength": 0.22,
+      "humidity": 0.85,
+      "beach_height": 19
+    },
+    "penhascos": {
+      "ground": "grass",
+      "soil": "dirt",
+      "rock": "rock",
+      "accent": "moss",
+      "accent_strength": 0.12,
+      "humidity": 0.5,
+      "rock_scale": 7.5
+    },
+    "ruinas": {
+      "ground": "moss",
+      "soil": "dirt",
+      "accent": "rock",
+      "accent_strength": 0.2,
+      "humidity": 0.7
+    },
+    "jardim": {
+      "ground": "grass",
+      "soil": "dirt",
+      "accent": "moss",
+      "accent_strength": 0.33,
+      "humidity": 0.75
+    },
+    "ventos": {
+      "ground": "grass",
+      "soil": "dirt",
+      "rock": "rock",
+      "accent": "ice",
+      "accent_strength": 0.15,
+      "humidity": 0.37
+    },
+    "cristal": {
+      "ground": "snow",
+      "soil": "ice",
+      "rock": "purple_rock",
+      "accent": "crystal",
+      "accent_strength": 0.36,
+      "snow_strength": 0.55,
+      "snow_line": 1600,
+      "humidity": 0.45
+    },
+    "bruxa": {
+      "ground": "corrupted",
+      "soil": "mud",
+      "rock": "purple_rock",
+      "accent": "corrupted",
+      "accent_strength": 0.42,
+      "humidity": 0.72
+    },
+    "dragoes": {
+      "ground": "moss",
+      "soil": "dirt",
+      "rock": "rock",
+      "accent": "purple_rock",
+      "accent_strength": 0.22,
+      "humidity": 0.4
+    },
+    "demonio": {
+      "ground": "ash",
+      "soil": "corrupted",
+      "rock": "basalt",
+      "accent": "purple_rock",
+      "accent_strength": 0.3,
+      "humidity": 0.08,
+      "wet_strength": 0.0
+    }
+  }
+}

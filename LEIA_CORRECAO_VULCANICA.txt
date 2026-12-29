@@ -1,0 +1,7 @@
+CORREÇÃO EXPERIMENTAL — ILHA VULCÂNICA / FASE 01
+
+Feche o Godot. Faça backup dos dois arquivos scripts/island.gd e tests/validate_godot.gd. Extraia este ZIP na pasta phase01 (a que contém project.godot) e autorize substituir somente esses dois arquivos. Execute VALIDAR_MUNDO.bat novamente. Não execute GERAR_MUNDO.bat.
+
+O patch muda somente a escolha do ponto de teletransporte da ilha vulcânica e adiciona diagnóstico aos testes, mantendo a mesma condição de aprovação. A busca procura uma região seca de 5x5 amostras com normais indicando inclinação até 30 graus num raio de 700 m do marcador. O marcador narrativo, geometria, snapshots, colisões e demais ilhas não são alterados.
+
+Análise numérica do snapshot v001: encosta original com aproximadamente 67 graus; candidato seco perto de X=7289.0625, Y=340.5495, Z=-7321.875 com inclinação máxima dos triângulos locais de aproximadamente 28.19 graus. Godot não foi executado neste ambiente: teste de execução pendente.
