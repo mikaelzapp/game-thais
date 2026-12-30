@@ -1,0 +1,60 @@
+shader_type spatial;
+render_mode cull_disabled, diffuse_burley, specular_disabled;
+uniform sampler2D blade_atlas : source_color, filter_linear_mipmap, repeat_enable;
+uniform sampler2D zones : filter_linear_mipmap, repeat_disable;
+uniform float reach=119.0;
+uniform float long_grass=1.0;
+uniform float short_grass=1.0;
+varying vec3 pigment;
+varying float along;
+varying float sunlight;
+void vertex(){
+ vec3 origin=MODEL_MATRIX[3].xyz;
+ vec3 local=VERTEX;
+ vec2 pivot=(mat3(MODEL_MATRIX)*vec3(UV2.x,0.,UV2.y)).xz;
+ vec2 p=origin.xz+pivot;
+ vec4 env=textureLod(zones,(origin.xz+vec2(2800.,1500.))/vec2(600.,500.),0.);
+ float patch=INSTANCE_CUSTOM.z;
+ float r=INSTANCE_CUSTOM.w;
+ float blade=COLOR.g;
+ along=COLOR.r;
+ float tall=COLOR.b;
+ float t=along*along;
+ float phase=dot(p,vec2(.27,.16));
+ float wave=sin(phase-TIME*1.63+.53*sin(p.y*.27+TIME*.55));
+ float gust=.51+.30*wave+.16*sin(p.x*.48-p.y*.21-TIME*2.18);
+ float height=mix((.062+.126*r+.059*patch)*short_grass,(.155+1.425*patch)*(.62+.38*r)*long_grass,tall);
+ height*=mix(.38,1.,smoothstep(.0,.19,r))*mix(.69,1.0,blade);
+ float dist=length(origin-CAMERA_POSITION_WORLD);
+ height*=1.-smoothstep(reach*.79,reach,dist);
+ float seed=(1.-COLOR.a)*smoothstep(.37,.89,patch);
+ float s=height*local.y;
+ vec2 dir=normalize(vec2(.9,.43)+.24*vec2(wave,sin(phase)));
+ vec2 bend=dir*(.050+.21*gust+.035*sin(TIME*3.7+phase*4.+blade*5.))*height*t;
+ vec3 w=mat3(MODEL_MATRIX)*vec3(local.x,0.,local.z);
+ w.xz=pivot+(w.xz-pivot)*(.68+height*.45+blade*.26)+bend;
+ w.y=s+dot(pivot,INSTANCE_CUSTOM.xy)-.012*(1.-along);
+ VERTEX=transpose(mat3(MODEL_MATRIX))*w;
+ // Tilt light capture progressively away from the roots.
+ vec3 up=normalize(vec3(-INSTANCE_CUSTOM.x,1.,-INSTANCE_CUSTOM.y)+vec3(w.x-pivot.x,0.,w.z-pivot.y)*1.7);
+ NORMAL=transpose(mat3(MODEL_MATRIX))*up;
+ float amber=smoothstep(.57,1.03,.39*patch+.21*r+.37*blade+.14*sin(p.x*.23+p.y*.31));
+ vec3 cool=vec3(.059,.123,.026);
+ vec3 tip=mix(vec3(.195,.326,.069),vec3(.558,.396,.123),amber);
+ tip=mix(tip,vec3(.10,.238,.079),env.g*.86);
+ vec3 base=mix(cool*.31,cool,.22+r*.55);
+ pigment=mix(base,tip,smoothstep(.02,.95,along))*(.76+.32*r+.21*blade);
+ pigment=mix(pigment,vec3(.65,.49,.192),seed*smoothstep(.78,.86,along)*(.60+.38*r));
+ pigment*=1.-.46*env.g-.32*env.a;
+ sunlight=.25+.75*along;
+}
+void fragment(){
+ vec3 tex=texture(blade_atlas,vec2(.17+.018*UV.x,.84-.62*UV.y)).rgb;
+ float rib=1.-smoothstep(.0,.21,abs(UV.x));
+ float veins=sin(18.*UV.x+UV.y*3.1)*.036+rib*.16;
+ ALBEDO=pigment*(.85+.42*tex+veins*(1.-smoothstep(1.,6.,length(VERTEX))));
+ ROUGHNESS=.84;
+ AO=sunlight;
+ AO_LIGHT_AFFECT=.42;
+ BACKLIGHT=ALBEDO*(.11+.28*along);
+}

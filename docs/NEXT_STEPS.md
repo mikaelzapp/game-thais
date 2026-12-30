@@ -1,3 +1,9 @@
+# Situação após 01.7
+
+O perfil local está ativo e a comparação F9 está disponível. O [guia da 01.7](NOMADE_01_7.md) reúne reprodução, medições e evidências. Para ampliar a cobertura, priorizar sessões longas em outras GPUs e medições de partida a frio. Antes de eventual publicação autorizada, verificar limites de arquivo e cotas de LFS atualizados. Os ZIPs de origem permanecem locais.
+
+---
+
 # Situação após 01.6.1
 
 A versão local está pronta para inspeção no [comparador](NOMADE_COMPARAR_01_6_1.html) e no editor com F5. Uma eventual revisão artística pode usar as vistas 09, 10, 11 e 13 para comparar cobertura, troncos, copas e grama ao nível do solo. Preserve o snapshot v001, o nome interno e a lista de 17 IDs em qualquer continuidade. A expansão a outras ilhas e a publicação dependem de escopo próprio.

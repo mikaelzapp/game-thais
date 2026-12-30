@@ -432,6 +432,9 @@ func build_vegetation(tile: Dictionary, detail: bool) -> int:
 			var span: Array = entries[species]
 			var near: bool=detail and int(tile["level"])==0
 			var local_lod: int=int(tile.get("nomade_tree_lod",-1))
+			if nomade_assets!=null and nomade_assets.reborn_active:
+				if species in ["pine","oak"] and nomade_assets.uses("trees"):continue
+				if species=="rock" and nomade_assets.uses("details"):continue
 			if nomade_assets!=null and nomade_assets.uses("trees") and species in ["pine","oak"] and local_lod>=0:
 				for replacement: MultiMeshInstance3D in nomade_assets.tree_batches(species,vegetation_data,int(span[0]),int(span[1]),local_lod):
 					group.add_child(replacement)

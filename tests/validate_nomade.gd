@@ -18,6 +18,8 @@ func run() -> void:
 	var scene: PackedScene=load("res://scenes/inspection.tscn") as PackedScene
 	var world: World=scene.instantiate() as World
 	root.add_child(world)
+	# This validator exercises the 01.6.1 control. Reborn has its own physical tests.
+	if world.reborn:world.reborn.set_enabled(false)
 	await process_frame
 	world.set_process(false)
 	if not world.ready_ok or world.nomade==null or not world.nomade_assets.ok:

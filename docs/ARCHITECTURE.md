@@ -1,3 +1,9 @@
+# Arquitetura ativa · Nômade 01.7
+
+O mundo liga a extensão somente ao Nômade da base v001. O carregador bank_017 valida manifestos, arquivos, materiais e malhas antes de ligar reborn.gd. O coordenador mantém lotes por variante e LOD, colisão na camada 3, máscara de solo e material local da água. meadow_017 carrega blocos de grama por distância. Perto da ilha, o mundo distribui as atualizações periódicas do terreno, micrograma e tapete por três quadros. Teleportes e chamadas diretas mantêm a atualização imediata. [Guia técnico](NOMADE_01_7.md).
+
+---
+
 # Arquitetura ativa · Nômade 01.6.1
 
 Somente a ilha com o ID `nomade` recebe a biblioteca visual. `scripts/nomade/assets.gd` carrega o perfil PBR e planeja os LODs das árvores. `official_assets.gd` valida a lista de IDs, os arquivos de cada modelo e os materiais. Terreno, micrograma e tapete consultam a biblioteca da própria ilha. Cada grupo MultiMesh reutiliza uma malha preparada. Uma falha na biblioteca 3D preserva a seleção anterior do terreno e mantém disponíveis os modelos 01.6. As fontes ficam isoladas por `.gdignore`. [Detalhes de integração](NOMADE_ASSETS_01_6_1.md).

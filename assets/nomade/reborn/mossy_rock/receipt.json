@@ -1,0 +1,20 @@
+{
+  "role": "surface",
+  "maps": {
+    "mossy_rock_color.png": {
+      "sha256": "5c040427f51ae3813835c299f18c99f9714d981af7d52834aca91e867ea17424",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "mossy_rock_nra.png": {
+      "sha256": "4bf2684d60196215973919d01e1283d5570652cd072864bd390cca0546bde6f4",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": []
+}

@@ -85,3 +85,27 @@ Manter o mesmo solo PBR nas comparações com a vegetação 01.6 e informar a ca
 ## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
 
 Incluir fontes, recibos, configurações de importação e logs da validação no ZIP. Excluir caches, metadados Git, capturas preliminares e a medição rejeitada. Preservar os originais e manter a entrega local. O arquivo SHA-256 externo e o log de empacotamento são gerados após fechar o ZIP.
+
+## 01.7 · CP01 · auditoria e processamento · 2026-12-29 22:13
+
+Usar a geometria glTF apenas dos modelos. Ignorar as esferas de demonstração e as posições de apresentação. As referências JPG ausentes têm equivalentes PNG. O pacote completo rock_moss_set_01 contém as seis rochas. Os três arquivos comuns aos dois ZIPs coincidem por CRC e tamanho. Converter canais de 16 bits antes de empacotar.
+
+## 01.7 · CP02 · terreno e biblioteca · 2026-12-29 22:19
+
+Amostragem pela topologia de colisão LOD0. Conferir as diagonais antes de gerar as posições. Usar o contorno real de água doce, máscara de zonas e distâncias de exclusão. Manter LODs próximos do pinheiro com mapas 2K derivados da fonte já autorizada.
+
+## 01.7 · CP03 · integração e inspeção gráfica · 2026-12-29 22:23
+
+A primeira inspeção encontrou uma célula inicial sem atualização ao desaparecer o proxy. A chave de atualização considera agora a visibilidade. A segunda composição quebrou o contorno uniforme do lago com afloramentos ancorados, reduziu o brilho da água e corrigiu a sombra das pedras.
+
+## 01.7 · CP04 · revisão de LOD e validação · 2026-12-29 22:55
+
+A primeira reimportação concorrente alterou dois UIDs de normais. Restaurar as duas configurações e reconstruir as 28 cenas derivadas afetadas. Usar os mapas ARM e PNG disponíveis quando os arquivos de apresentação indicarem dependências externas. Preservar os quatro raios narrativos com mistura de solo e sem obstáculos.
+
+## 01.7 · CP05 · carregamento em movimento · 2026-12-29 23:01
+
+Distribuir os cálculos periódicos do Nômade próximo em três quadros, preservando as atualizações imediatas de teleporte, troca de perfil e testes explícitos. Fixar as terminações de linha dos manifestos que entram nas verificações de integridade.
+
+## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
+
+Manter as quatro reservas abertas, geografia, pinturas e biblioteca anterior. Guardar os ZIPs locais fora do Git, os derivados otimizados e as evidências em versão separada. Confirmada a política de fim de linha dos JSONs com hash.

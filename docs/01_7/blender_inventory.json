@@ -1,0 +1,549 @@
+{
+  "fir_sapling_medium_2k.zip": {
+    "objects": [
+      "fir_sapling_medium_a_LOD0",
+      "fir_sapling_medium_a_LOD1",
+      "fir_sapling_medium_a_LOD2",
+      "fir_sapling_medium_b_LOD0",
+      "fir_sapling_medium_b_LOD1",
+      "fir_sapling_medium_b_LOD2",
+      "fir_sapling_medium_c_LOD0",
+      "fir_sapling_medium_c_LOD1",
+      "fir_sapling_medium_c_LOD2",
+      "fir_sapling_medium_dead_branches_a",
+      "fir_sapling_medium_dead_branches_b",
+      "fir_sapling_medium_dead_branches_c",
+      "fir_sapling_medium_dead_branches_d",
+      "fir_sapling_medium_dead_branches_e",
+      "fir_sapling_medium_dead_branches_f",
+      "fir_sapling_medium_dead_branches_g",
+      "fir_sapling_medium_dead_branches_h",
+      "fir_sapling_medium_dead_branches_i",
+      "fir_sapling_medium_dead_branches_j",
+      "fir_sapling_medium_geometry_nodes",
+      "fir_sapling_medium_needles_a",
+      "fir_sapling_medium_needles_b",
+      "fir_sapling_medium_needles_c",
+      "fir_sapling_medium_needles_d",
+      "fir_sapling_medium_twigs_a_LOD0",
+      "fir_sapling_medium_twigs_a_LOD1",
+      "fir_sapling_medium_twigs_a_LOD2",
+      "fir_sapling_medium_twigs_b_LOD0",
+      "fir_sapling_medium_twigs_b_LOD1",
+      "fir_sapling_medium_twigs_b_LOD2",
+      "fir_sapling_medium_twigs_c_LOD0",
+      "fir_sapling_medium_twigs_c_LOD1",
+      "fir_sapling_medium_twigs_c_LOD2",
+      "fir_sapling_medium_twigs_tip_a_LOD1",
+      "fir_sapling_medium_twigs_tip_a_LOD2",
+      "fir_sapling_medium_twigs_tip_b_LOD1",
+      "fir_sapling_medium_twigs_tip_b_LOD2",
+      "fir_sapling_medium_twigs_tip_c_LOD1",
+      "fir_sapling_medium_twigs_tip_c_LOD2",
+      "fir_sapling_medium_twigs_tip_d_LOD1",
+      "fir_sapling_medium_twigs_tip_d_LOD2",
+      "fir_sapling_medium_twigs_tips_a_LOD0",
+      "fir_sapling_medium_twigs_tips_b_LOD0",
+      "fir_sapling_medium_twigs_tips_c_LOD0",
+      "fir_sapling_medium_twigs_tips_d_LOD0"
+    ],
+    "materials": [
+      "fir_sapling_medium_branches",
+      "fir_sapling_medium_branches_dead",
+      "fir_sapling_medium_twigs"
+    ],
+    "images": [
+      {
+        "file": "fir_sapling_medium_twigs_rough_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "fir_sapling_medium_twigs_nor_gl_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "fir_sapling_medium_twigs_mask_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "fir_sapling_medium_twigs_diff_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "fir_sapling_medium_twigs_alpha_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "fir_sapling_medium_branches_rough_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "fir_sapling_medium_branches_nor_gl_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "fir_sapling_medium_branches_disp_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "fir_sapling_medium_branches_diff_2k.png",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {
+      "fir_sapling_medium_2k.fbx": [
+        "fir_sapling_medium_branches_diff.png",
+        "fir_sapling_medium_branches_diff_2k.png",
+        "fir_sapling_medium_branches_nor_gl.png",
+        "fir_sapling_medium_branches_nor_gl_2k.png",
+        "fir_sapling_medium_branches_rough.png",
+        "fir_sapling_medium_branches_rough_2k.png",
+        "fir_sapling_medium_twigs_alpha.png",
+        "fir_sapling_medium_twigs_alpha_2k.png",
+        "fir_sapling_medium_twigs_diff.png",
+        "fir_sapling_medium_twigs_diff_2k.png",
+        "fir_sapling_medium_twigs_nor_gl.png",
+        "fir_sapling_medium_twigs_nor_gl_2k.png",
+        "fir_sapling_medium_twigs_rough.png",
+        "fir_sapling_medium_twigs_rough_2k.png"
+      ],
+      "fir_sapling_medium_2k.usdc": [
+        "isp_2k.png"
+      ]
+    },
+    "sha256": "37066f18c0d2e8d801e9441f6dad3182a03a32b039eae46ac5df32049c92d17b"
+  },
+  "leafy_grass_2k.zip": {
+    "objects": [
+      "Camera",
+      "Fill",
+      "Key",
+      "Key Kick",
+      "Key Sharp",
+      "Kick",
+      "Plane",
+      "Rim1",
+      "Rim1.001",
+      "Rim1.002",
+      "Sphere"
+    ],
+    "materials": [
+      "leafy_grass"
+    ],
+    "images": [
+      {
+        "file": "leafy_grass_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "leafy_grass_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "leafy_grass_mask_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "leafy_grass_disp_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "leafy_grass_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "graffiti_shelter_1k.hdr",
+        "packed": false,
+        "in_archive": false
+      }
+    ],
+    "auxiliary_texture_strings": {
+      "leafy_grass_2k.mtlx": [
+        "leafy_grass_diff_2k.jpg",
+        "leafy_grass_disp_2k.png",
+        "leafy_grass_nor_gl_2k.exr",
+        "leafy_grass_rough_2k.exr"
+      ]
+    },
+    "sha256": "77eedaf8fe84ce2a1ac9152ba46fc82d15b9659fd26306ab4b7acceefefa00a2"
+  },
+  "lichen_rock_2k.zip": {
+    "objects": [
+      "Camera",
+      "Fill",
+      "Key",
+      "Key Kick",
+      "Key Sharp",
+      "Kick",
+      "Plane",
+      "Rim1",
+      "Rim1.001",
+      "Rim1.002",
+      "Sphere"
+    ],
+    "materials": [
+      "lichen_rock"
+    ],
+    "images": [
+      {
+        "file": "lichen_rock_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "lichen_rock_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "lichen_rock_disp_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "lichen_rock_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {
+      "lichen_rock_2k.mtlx": [
+        "lichen_rock_diff_2k.jpg",
+        "lichen_rock_disp_2k.png",
+        "lichen_rock_nor_gl_2k.exr",
+        "lichen_rock_rough_2k.exr"
+      ]
+    },
+    "sha256": "52f532d08e684f79def905dee8b8ea680d7f9a58996cb1365856bf1fef186d28"
+  },
+  "mossy_rock_2k.zip": {
+    "objects": [
+      "Camera",
+      "Plane",
+      "Sphere",
+      "Spot",
+      "Sun"
+    ],
+    "materials": [
+      "mossy_rock"
+    ],
+    "images": [
+      {
+        "file": "mossy_rock_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "mossy_rock_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "mossy_rock_disp_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "mossy_rock_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {
+      "mossy_rock_2k.mtlx": [
+        "mossy_rock_diff_2k.jpg",
+        "mossy_rock_disp_2k.png",
+        "mossy_rock_nor_gl_2k.exr",
+        "mossy_rock_rough_2k.exr"
+      ]
+    },
+    "sha256": "afbf9c82a8beb7bb3f29d2a68f3e30d26366985b9af62269dd397493d081fd36"
+  },
+  "pine_sapling_small_2k.zip": {
+    "objects": [
+      "pine_sapling_small_a",
+      "pine_sapling_small_b",
+      "pine_sapling_small_c"
+    ],
+    "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+    ],
+    "images": [
+      {
+        "file": "pine_sapling_small_twig_rough_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "pine_sapling_small_twig_nor_gl_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "pine_sapling_small_twig_mask_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "pine_sapling_small_twig_diff_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "pine_sapling_small_twig_alpha_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "pine_sapling_small_bark_rough_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "pine_sapling_small_bark_nor_gl_2k.png",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "pine_sapling_small_bark_disp_2k.png",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "pine_sapling_small_bark_diff_2k.png",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {
+      "pine_sapling_small_2k.fbx": [
+        "pine_sapling_small_bark_nor_gl.png",
+        "pine_sapling_small_bark_nor_gl_2k.png",
+        "pine_sapling_small_bark_rough.png",
+        "pine_sapling_small_bark_rough_2k.png"
+      ],
+      "pine_sapling_small_2k.usdc": [
+        "_2k.png"
+      ]
+    },
+    "sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a"
+  },
+  "rock_07_2k.zip": {
+    "objects": [
+      "rock_07_LOD0",
+      "rock_07_LOD1",
+      "rock_07_LOD2",
+      "rock_07_LOD3"
+    ],
+    "materials": [
+      "rock_07"
+    ],
+    "images": [
+      {
+        "file": "rock_07_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "rock_07_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "rock_07_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {},
+    "sha256": "b17121c16365009033f69446faf9260ce4007179bfe4d2d878b7ec872e0dfd7b"
+  },
+  "rock_moss_set_01_2k.blend.zip": {
+    "objects": [
+      "rock_moss_set_01_rock01",
+      "rock_moss_set_01_rock02",
+      "rock_moss_set_01_rock03",
+      "rock_moss_set_01_rock04",
+      "rock_moss_set_01_rock05",
+      "rock_moss_set_01_rock06"
+    ],
+    "materials": [
+      "rock_moss_set_01"
+    ],
+    "images": [
+      {
+        "file": "rock_moss_set_01_rough_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "rock_moss_set_01_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "rock_moss_set_01_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "monks_forest_1k.hdr",
+        "packed": false,
+        "in_archive": false
+      }
+    ],
+    "auxiliary_texture_strings": {},
+    "sha256": "43c0d123aa154d999a1a3117137f5a6282f50d9410d7e73decc409fd330d216f"
+  },
+  "rock_moss_set_01_2k.zip": {
+    "identical_blend": "rock_moss_set_01_2k.blend.zip",
+    "sha256": "43c0d123aa154d999a1a3117137f5a6282f50d9410d7e73decc409fd330d216f"
+  },
+  "rock_moss_set_02_2k.blend.zip": {
+    "objects": [
+      "rock_moss_set_02_rock07",
+      "rock_moss_set_02_rock08",
+      "rock_moss_set_02_rock09",
+      "rock_moss_set_02_rock10",
+      "rock_moss_set_02_rock11",
+      "rock_moss_set_02_rock12",
+      "rock_moss_set_02_rock13"
+    ],
+    "materials": [
+      "rock_moss_set_02"
+    ],
+    "images": [
+      {
+        "file": "rock_moss_set_02_rough_2k.jpg",
+        "packed": false,
+        "in_archive": false
+      },
+      {
+        "file": "rock_moss_set_02_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "rock_moss_set_02_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "abandoned_factory_canteen_02_4k.exr",
+        "packed": false,
+        "in_archive": false
+      }
+    ],
+    "auxiliary_texture_strings": {},
+    "sha256": "bb52fd5d45a0cad7d27710bca4389528bcba90a25d5045a79c69da34d522d9f4"
+  },
+  "shrub_03_2k.zip": {
+    "objects": [
+      "shrub_03_a_LOD0",
+      "shrub_03_a_LOD1",
+      "shrub_03_a_LOD2",
+      "shrub_03_b_LOD0",
+      "shrub_03_b_LOD1",
+      "shrub_03_b_LOD2",
+      "shrub_03_c_LOD0",
+      "shrub_03_c_LOD1",
+      "shrub_03_c_LOD2",
+      "shrub_03_d_LOD0",
+      "shrub_03_d_LOD1",
+      "shrub_03_d_LOD2"
+    ],
+    "materials": [
+      "shrub_03"
+    ],
+    "images": [
+      {
+        "file": "shrub_03_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "shrub_03_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "shrub_03_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "shrub_03_alpha_2k.png",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {},
+    "sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37"
+  },
+  "weed_plant_02_2k.zip": {
+    "objects": [
+      "weed_plant_02_a_LOD0",
+      "weed_plant_02_a_LOD1",
+      "weed_plant_02_a_LOD2",
+      "weed_plant_02_a_LOD3",
+      "weed_plant_02_b_LOD0",
+      "weed_plant_02_b_LOD1",
+      "weed_plant_02_b_LOD2",
+      "weed_plant_02_b_LOD3",
+      "weed_plant_02_c_LOD0",
+      "weed_plant_02_c_LOD1",
+      "weed_plant_02_c_LOD2",
+      "weed_plant_02_c_LOD3",
+      "weed_plant_02_d_LOD0",
+      "weed_plant_02_d_LOD1",
+      "weed_plant_02_d_LOD2",
+      "weed_plant_02_d_LOD3",
+      "weed_plant_02_e_LOD0",
+      "weed_plant_02_e_LOD1",
+      "weed_plant_02_e_LOD2",
+      "weed_plant_02_e_LOD3"
+    ],
+    "materials": [
+      "weed_plant_02"
+    ],
+    "images": [
+      {
+        "file": "weed_plant_02_rough_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "weed_plant_02_nor_gl_2k.exr",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "weed_plant_02_diff_2k.jpg",
+        "packed": false,
+        "in_archive": true
+      },
+      {
+        "file": "weed_plant_02_alpha_2k.png",
+        "packed": false,
+        "in_archive": true
+      }
+    ],
+    "auxiliary_texture_strings": {},
+    "sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd"
+  }
+}

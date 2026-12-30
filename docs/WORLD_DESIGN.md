@@ -1,3 +1,9 @@
+# Direção visual · 01.7
+
+No Nômade, o campo alterna grama baixa e hastes altas com espigas. O sub-bosque recebe arbustos e coníferas jovens. Árvores antigas se destacam nas encostas. As margens usam pedras com musgo e líquen sobre a hidrografia original. Quatro reservas ficam livres para a narrativa. [Vistas em Forward+](NOMADE_COMPARAR_01_7.html).
+
+---
+
 # Direção visual · 01.6.1
 
 A revisão visual do Nômade usa os cinco canais de aplicação do solo, Bermuda junto ao terreno, dois capins médios e detalhes de sub-bosque. Coníferas ocupam as âncoras arbóreas existentes. As quatro reservas, a hidrografia, o relevo e as demais ilhas conservam a base v001. [Vistas lado a lado](NOMADE_COMPARAR_01_6_1.html).

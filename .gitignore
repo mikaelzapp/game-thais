@@ -21,3 +21,19 @@ Desktop.ini
 # Credenciais
 .env
 .env.local
+
+# Nomade 01.7 - local source archives
+/novos_assets/*
+!/novos_assets/.gdignore
+**/__pycache__/
+*.pyc
+
+# 01.7 - intermediates from lighting and LOD review
+/docs/screenshots/01_7/preview01/
+/docs/01_7/preview01.jsonl
+/docs/screenshots/01_7/preview02/
+/docs/01_7/preview02.jsonl
+/docs/screenshots/01_7/after/
+/docs/01_7/after.jsonl
+/docs/screenshots/01_7/final017/
+/docs/01_7/final017.jsonl

@@ -1,0 +1,20 @@
+{
+  "role": "surface",
+  "maps": {
+    "lichen_rock_color.png": {
+      "sha256": "7357b34a59eb5ab0c69f26e94906b405932827cddc97518a0f7ac06ea7adc469",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "lichen_rock_nra.png": {
+      "sha256": "1f4716d4cd28cc089a21f296ac08eb745601da2b847e16e1911eec12152906fb",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": []
+}

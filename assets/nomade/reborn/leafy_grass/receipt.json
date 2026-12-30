@@ -1,0 +1,20 @@
+{
+  "role": "surface",
+  "maps": {
+    "leafy_grass_color.png": {
+      "sha256": "bfca94b11ace678dc037192f9f95cc84565f11ed1a1f41b019243d8d31233f3e",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "leafy_grass_nra.png": {
+      "sha256": "4681bd7fd4ce9102678bc4581bad5b6ee4013fdf9e1ca0319773f38046e1660e",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": []
+}

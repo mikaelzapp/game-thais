@@ -1,0 +1,188 @@
+{
+  "role": "tree",
+  "maps": {
+    "fir_sapling_medium_branches_color.png": {
+      "sha256": "ad8556694dfcdbf978d225a27636f4ff0a9c8c8691513d0400a90bf3049d64c6",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "fir_sapling_medium_branches_normal.png": {
+      "sha256": "331ea3b488367873d842c7feaf29181e12eb78546b83bb85a1d84ddc2dfb5ff9",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "fir_sapling_medium_branches_orm.png": {
+      "sha256": "b55d8b0cf9bd8dcdf5805599b9fd762ed7bd0d94b386d82a1b1618c78f8edac7",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "fir_sapling_medium_twigs_color.png": {
+      "sha256": "30acdd571e1d5578d1e9e85a3d4d65d2fe92031079e32c3643a9b228559facb1",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "fir_sapling_medium_twigs_normal.png": {
+      "sha256": "3ff14f86e9865031da1ee905c0f93d0e594407d8bbfe61d203f6b36c453a4cde",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "fir_sapling_medium_twigs_orm.png": {
+      "sha256": "0650530a19d87373f86848082029025b8a468c90443e5a9ef09a01a0640f6491",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "fir_sapling_medium_a_LOD0",
+      "height_m": 8.826326370239258,
+      "lods": [
+        {
+          "file": "v0_lod0.glb",
+          "triangles": 4600,
+          "dimensions": [
+            5.377327362018587,
+            8.826326370239258,
+            5.703301231523155
+          ],
+          "sha256": "d3adf8133b3543e2b77ebb627c39d841fd6dac23f6760f358ce9b87eaa400731"
+        },
+        {
+          "file": "v0_lod1.glb",
+          "triangles": 1600,
+          "dimensions": [
+            5.506101886608212,
+            8.826326370239258,
+            5.611011944073385
+          ],
+          "sha256": "7b6bed71df46f6618b6520c51e1307ba56efe6008dd4e9974282677dae58834f"
+        },
+        {
+          "file": "v0_lod2.glb",
+          "triangles": 519,
+          "dimensions": [
+            6.364323574979043,
+            8.826326370239258,
+            6.08292639834021
+          ],
+          "sha256": "94fdc7fd19e0a6c715c9ea345c5d7208c570c370ce5f885f25cbd3d8acb67af5"
+        },
+        {
+          "file": "v0_lod3.glb",
+          "triangles": 164,
+          "dimensions": [
+            7.054760087485033,
+            8.826326370239258,
+            6.715390975910081
+          ],
+          "sha256": "459ea67b256b0c4f2aa9bb702f9ab77c4e2bfa9f11e7082d5f675279882fc1a1"
+        }
+      ]
+    },
+    {
+      "name": "fir_sapling_medium_b_LOD0",
+      "height_m": 7.795253276824951,
+      "lods": [
+        {
+          "file": "v1_lod0.glb",
+          "triangles": 4599,
+          "dimensions": [
+            4.296337958809797,
+            7.795253276824951,
+            4.364674070183929
+          ],
+          "sha256": "42e499b81f51bed1478e98c469e05cf98e949af923ac270229ef78d23381761b"
+        },
+        {
+          "file": "v1_lod1.glb",
+          "triangles": 1600,
+          "dimensions": [
+            4.570175821242673,
+            7.79525327682495,
+            4.566435247563256
+          ],
+          "sha256": "ecd6b2a2e0f89eade65e8da934f3f5b567e87325817f479eec750855d21aa8a0"
+        },
+        {
+          "file": "v1_lod2.glb",
+          "triangles": 520,
+          "dimensions": [
+            4.912467605253414,
+            7.795253276824951,
+            4.698786388305959
+          ],
+          "sha256": "16e98824d7b02f5d78de33e667b3f2423506b1b5fa93ee2050ecfc331341c1fe"
+        },
+        {
+          "file": "v1_lod3.glb",
+          "triangles": 164,
+          "dimensions": [
+            4.810058776851978,
+            7.795253276824951,
+            5.021153969385741
+          ],
+          "sha256": "d72aebcf140d0dba6305abe5c8cb625f102cbacf07e4cb7d8f7bbc180863ee8e"
+        }
+      ]
+    },
+    {
+      "name": "fir_sapling_medium_c_LOD0",
+      "height_m": 5.906752109527588,
+      "lods": [
+        {
+          "file": "v2_lod0.glb",
+          "triangles": 4600,
+          "dimensions": [
+            4.199876664476196,
+            5.906752109527588,
+            4.216181570959931
+          ],
+          "sha256": "ef34e421f9452d831ca821d77d588515f8fe6ebf806a95104b41c22dbc9fa398"
+        },
+        {
+          "file": "v2_lod1.glb",
+          "triangles": 1599,
+          "dimensions": [
+            4.445486728387367,
+            5.906752109527588,
+            4.26442704141237
+          ],
+          "sha256": "2511cccc157a36fc106292e1e32fa4d3123ccc31e3fb73734ca210ebabde91eb"
+        },
+        {
+          "file": "v2_lod2.glb",
+          "triangles": 519,
+          "dimensions": [
+            4.383956780089699,
+            5.906752109527588,
+            4.143538740701878
+          ],
+          "sha256": "193d57d2e7dfa415c5d4bd2c20d323f9852c62b0b04f3a1a9c878bb6843f3f66"
+        },
+        {
+          "file": "v2_lod3.glb",
+          "triangles": 163,
+          "dimensions": [
+            5.014570088453747,
+            5.906752109527588,
+            4.592892402783377
+          ],
+          "sha256": "929b0f7328156dc81c7ea3cb57905f998a8dab1cb8265b2608c52ff41fe100d3"
+        }
+      ]
+    }
+  ],
+  "recipe": 2
+}

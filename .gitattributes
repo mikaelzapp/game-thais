@@ -7,3 +7,11 @@
 *.exr filter=lfs diff=lfs merge=lfs -text
 *.hdr filter=lfs diff=lfs merge=lfs -text
 *.res filter=lfs diff=lfs merge=lfs -text
+
+# 01.7 checks the bytes of these manifests and sidecars on disk
+resources/nomade/allowed_assets.json text eol=crlf
+resources/nomade/reborn/allowed_assets_017.json text eol=lf
+resources/nomade/reborn/manifest_017.json text eol=crlf
+resources/nomade/reborn/landscape_017.json text eol=crlf
+assets/nomade/reborn/objects.json text eol=crlf
+assets/nomade/reborn/*.bin -text

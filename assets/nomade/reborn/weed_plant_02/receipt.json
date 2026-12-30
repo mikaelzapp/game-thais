@@ -1,0 +1,259 @@
+{
+  "role": "plant",
+  "maps": {
+    "weed_plant_02_color.png": {
+      "sha256": "4b2050c7da0698acd29022f2b3f47aefc024bc38cd04131a1abae7f3c839c964",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "weed_plant_02_normal.png": {
+      "sha256": "b0e20fa6568fdb1cc431b4f8dbdbaacc739f090f4761e623793a3daebe14fa37",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "weed_plant_02_orm.png": {
+      "sha256": "00b25a40445e8ad6cd118606f71f5b2bf71643f141344c4a260cbc1e37ca7acf",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "weed_plant_02_a_LOD0",
+      "height_m": 0.07245764136314392,
+      "lods": [
+        {
+          "file": "v0_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.21924494206905365,
+            0.07245764136314392,
+            0.29075995087623596
+          ],
+          "sha256": "00729adecf71b4f16ec91809be32f480c39f80f6a2ef3f3906b1b649dce0d1ae"
+        },
+        {
+          "file": "v0_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.22480274736881256,
+            0.07245764136314392,
+            0.2950311005115509
+          ],
+          "sha256": "b4a5fde40fab1fcfc62fedf114935da2736feda9da4a75cddd08af0691c41d6e"
+        },
+        {
+          "file": "v0_lod2.glb",
+          "triangles": 130,
+          "dimensions": [
+            0.25540345907211304,
+            0.07245764136314392,
+            0.34076303243637085
+          ],
+          "sha256": "b007f1aecb3200394864809ec2bc7c5b6022269e3557a1961dd91d4f38f89253"
+        },
+        {
+          "file": "v0_lod3.glb",
+          "triangles": 16,
+          "dimensions": [
+            0.2415228550277543,
+            0.07245764136314392,
+            0.32025331604832274
+          ],
+          "sha256": "a4b4965bf3d5fed313fbd37bf005ca3fbcd05e076bc239e9f4c9ae2a0120e336"
+        }
+      ]
+    },
+    {
+      "name": "weed_plant_02_b_LOD0",
+      "height_m": 0.0676928460597992,
+      "lods": [
+        {
+          "file": "v1_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.18648289144039154,
+            0.0676928460597992,
+            0.1971406638622284
+          ],
+          "sha256": "eb238d59cce8e77ec296b5e51ba88608075ddd00a3a5d8f3e5ddae24f0cddcff"
+        },
+        {
+          "file": "v1_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.18635235726833344,
+            0.0676928460597992,
+            0.19769352674484253
+          ],
+          "sha256": "cbb4914024c54b2dc5ede5bc0828d58d1924fca98e1c4a1717bf32e8b1adb6da"
+        },
+        {
+          "file": "v1_lod2.glb",
+          "triangles": 130,
+          "dimensions": [
+            0.18944986164569855,
+            0.0676928460597992,
+            0.20447735488414764
+          ],
+          "sha256": "c4dd46091ffc876678e40c0ce16d1e587f503f58bd83590e846f27e1cbf86fb3"
+        },
+        {
+          "file": "v1_lod3.glb",
+          "triangles": 12,
+          "dimensions": [
+            0.22532319814873014,
+            0.0676928460597992,
+            0.2385244998921787
+          ],
+          "sha256": "de2e8b217094555bf5f55af228c4e04f1690fbb58726eff18eabe13ec090fa96"
+        }
+      ]
+    },
+    {
+      "name": "weed_plant_02_c_LOD0",
+      "height_m": 0.05492379888892174,
+      "lods": [
+        {
+          "file": "v2_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.14244788885116577,
+            0.05492379888892174,
+            0.143497496843338
+          ],
+          "sha256": "b33e981d74d86296a28feb35e5eeda9c46f26e62cae6c558908b6d56cba73c74"
+        },
+        {
+          "file": "v2_lod1.glb",
+          "triangles": 249,
+          "dimensions": [
+            0.1425992101430893,
+            0.05492379516363144,
+            0.14321793615818024
+          ],
+          "sha256": "4cc546a37278f726b39ffe1ff1034232fb554ade0548cfa449a9e9ddedbcd32b"
+        },
+        {
+          "file": "v2_lod2.glb",
+          "triangles": 129,
+          "dimensions": [
+            0.14652206003665924,
+            0.05492379888892174,
+            0.14706656336784363
+          ],
+          "sha256": "fbd9ee55649b7fe31f7ffb984354a95b3af9dfdb14e43ae4af10b153ea6e9ddb"
+        },
+        {
+          "file": "v2_lod3.glb",
+          "triangles": 10,
+          "dimensions": [
+            0.1841926021401579,
+            0.05492379888892173,
+            0.18558352449796764
+          ],
+          "sha256": "26725b87abb138f9e5419cf693dfb2b25d78c075a0e915c903c5beda590578c0"
+        }
+      ]
+    },
+    {
+      "name": "weed_plant_02_d_LOD0",
+      "height_m": 0.038946133106946945,
+      "lods": [
+        {
+          "file": "v3_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.15397319197654724,
+            0.038946133106946945,
+            0.10829080641269684
+          ],
+          "sha256": "67cbd8d17526bb8b7cdcc0c486ddc6de85268ce3e8743377d006a06542527d31"
+        },
+        {
+          "file": "v3_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.15549688041210175,
+            0.038946133106946945,
+            0.10839562118053436
+          ],
+          "sha256": "87f522e79cb0306c34b47ba8f1b3514addacd201ff39bce516911819d600b646"
+        },
+        {
+          "file": "v3_lod2.glb",
+          "triangles": 129,
+          "dimensions": [
+            0.1533145159482956,
+            0.038946133106946945,
+            0.10458196699619293
+          ],
+          "sha256": "4745392ff4dd2d197797f361c8db8c788b7b7a9f746d96fa5f75129dfa028b1e"
+        },
+        {
+          "file": "v3_lod3.glb",
+          "triangles": 10,
+          "dimensions": [
+            0.17498652854542515,
+            0.038946133106946945,
+            0.12278914714147961
+          ],
+          "sha256": "6cbca8e59a820cb878e20ff638d6578a358b4de055dbf3bc44131a3614cc9182"
+        }
+      ]
+    },
+    {
+      "name": "weed_plant_02_e_LOD0",
+      "height_m": 0.04007921740412712,
+      "lods": [
+        {
+          "file": "v4_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.11932225525379181,
+            0.04007921740412712,
+            0.06103269010782242
+          ],
+          "sha256": "8dd3ee8bfe810f3238fa2d42ff6bb1f808099f4a3d84184d959b3932b52c94c7"
+        },
+        {
+          "file": "v4_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.12037286162376404,
+            0.04007921740412712,
+            0.0614255890250206
+          ],
+          "sha256": "a4c8e0ddd87d8ba37993a1b9a4e62cd08b72679a5ff441183b9943da31faf749"
+        },
+        {
+          "file": "v4_lod2.glb",
+          "triangles": 130,
+          "dimensions": [
+            0.11649192869663239,
+            0.04007921740412712,
+            0.0596916638314724
+          ],
+          "sha256": "92bbab50878edbab4ed5ea670ab0f308c1229559f829043bd9d228c3c076f3f6"
+        },
+        {
+          "file": "v4_lod3.glb",
+          "triangles": 12,
+          "dimensions": [
+            0.11924986355006695,
+            0.04007921740412712,
+            0.06098637543618679
+          ],
+          "sha256": "84ab42ed73e8cb6c46e534cdf8cec3806b2922c1d4b93bd1baef922d33f3055b"
+        }
+      ]
+    }
+  ],
+  "recipe": 2
+}

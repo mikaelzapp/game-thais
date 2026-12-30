@@ -19,6 +19,7 @@ var quality: int = 1
 var mode: int = 0
 var foliage: bool = true
 var baseline: bool = false
+var reborn_active: bool = false
 # Optional local PBR bundle. A failed or disabled bundle never replaces the 01.6 originals.
 var ambientcg_active: bool = false
 var ambientcg_layers: Dictionary = {}

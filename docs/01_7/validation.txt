@@ -1,0 +1,153 @@
+Nômade Reborn 01.7 · trechos dos registros locais em docs/01_7
+Os logs completos ficam no ambiente local. Os avisos de falhas provocadas são esperados.
+
+[scene_inventory.log]
+PASS fir_sapling_medium_2k.zip 45 objects 9 maps, external missing ['fir_sapling_medium_twigs_rough_2k.png', 'fir_sapling_medium_twigs_mask_2k.png', 'fir_sapling_medium_branches_rough_2k.png', 'fir_sapling_medium_branches_disp_2k.png']
+PASS leafy_grass_2k.zip 11 objects 6 maps, external missing ['graffiti_shelter_1k.hdr']
+PASS lichen_rock_2k.zip 11 objects 4 maps, external missing []
+PASS mossy_rock_2k.zip 5 objects 4 maps, external missing []
+PASS pine_sapling_small_2k.zip 3 objects 9 maps, external missing ['pine_sapling_small_twig_rough_2k.png', 'pine_sapling_small_bark_rough_2k.png', 'pine_sapling_small_bark_disp_2k.png']
+PASS rock_07_2k.zip 4 objects 3 maps, external missing []
+PASS rock_moss_set_01_2k.blend.zip 6 objects 4 maps, external missing ['monks_forest_1k.hdr']
+Same Blend rock_moss_set_01_2k.zip rock_moss_set_01_2k.blend.zip
+PASS rock_moss_set_02_2k.blend.zip 7 objects 4 maps, external missing ['rock_moss_set_02_rough_2k.jpg', 'abandoned_factory_canteen_02_4k.exr']
+PASS shrub_03_2k.zip 12 objects 4 maps, external missing []
+PASS weed_plant_02_2k.zip 20 objects 4 maps, external missing []
+PASS 11 archives 10 unique Blend scenes
+
+[bake02.log]
+Trees 1271 ancient 163
+Rocks 1843
+Understory 13890
+Tufts 896825 cells 1098 max field 1.0
+PASS landscape
+
+[legacy_assets.log]
+PASS perfil local: 5 camadas; enabled= True
+PASS manifesto e hashes; modelos processados: 14
+
+[integrity01.log]
+PASS 11 original ZIPs SHA-256 and CRC
+PASS fir_sapling_medium_a_LOD0 [4600, 1600, 519, 164] m [5.377, 8.826, 5.703]
+PASS fir_sapling_medium_b_LOD0 [4599, 1600, 520, 164] m [4.296, 7.795, 4.365]
+PASS fir_sapling_medium_c_LOD0 [4600, 1599, 519, 163] m [4.2, 5.907, 4.216]
+PASS pine_sapling_small_b [4600, 1600, 520, 163] m [0.566, 1.046, 0.778]
+PASS pine_sapling_small_a [4600, 1600, 520, 163] m [0.847, 1.299, 0.781]
+PASS pine_sapling_small_c [4600, 1599, 520, 164] m [0.549, 0.961, 0.622]
+PASS shrub_03_a [690, 250, 86, 34] m [0.201, 0.403, 0.151]
+PASS shrub_03_b [690, 249, 86, 33] m [0.184, 0.353, 0.123]
+PASS shrub_03_c [690, 250, 86, 34] m [0.096, 0.304, 0.113]
+PASS shrub_03_d [690, 250, 86, 34] m [0.113, 0.256, 0.089]
+PASS weed_plant_02_a_LOD0 [690, 250, 130, 16] m [0.219, 0.072, 0.291]
+PASS weed_plant_02_b_LOD0 [690, 250, 130, 12] m [0.186, 0.068, 0.197]
+PASS weed_plant_02_c_LOD0 [690, 249, 129, 10] m [0.142, 0.055, 0.143]
+PASS weed_plant_02_d_LOD0 [690, 250, 129, 10] m [0.154, 0.039, 0.108]
+PASS weed_plant_02_e_LOD0 [690, 250, 130, 12] m [0.119, 0.04, 0.061]
+PASS rock_07 [2600, 780, 190, 52] m [0.168, 0.144, 0.32]
+PASS rock_moss_set_01_rock01 [2600, 780, 190, 52] m [2.236, 1.473, 3.363]
+PASS rock_moss_set_01_rock02 [2600, 780, 190, 52] m [2.65, 1.262, 3.264]
+PASS rock_moss_set_01_rock03 [2600, 780, 190, 52] m [2.108, 1.1, 2.075]
+PASS rock_moss_set_01_rock04 [2599, 779, 189, 52] m [2.127, 1.768, 1.963]
+PASS rock_moss_set_01_rock05 [2600, 780, 190, 52] m [1.815, 1.205, 2.996]
+PASS rock_moss_set_01_rock06 [2600, 780, 188, 52] m [2.135, 1.262, 2.767]
+PASS rock_moss_set_02_rock08 [2600, 780, 190, 52] m [1.21, 0.529, 0.988]
+PASS rock_moss_set_02_rock09 [2600, 780, 190, 52] m [1.63, 0.61, 1.017]
+PASS rock_moss_set_02_rock12 [2599, 779, 189, 51] m [1.58, 0.736, 1.448]
+PASS rock_moss_set_02_rock13 [2600, 780, 190, 52] m [2.096, 1.256, 1.146]
+PASS rock_moss_set_02_rock10 [2600, 780, 190, 52] m [2.208, 0.768, 1.559]
+PASS rock_moss_set_02_rock11 [2600, 780, 190, 52] m [1.964, 1.311, 1.534]
+PASS rock_moss_set_02_rock07 [2600, 780, 190, 52] m [1.697, 0.745, 1.218]
+PASS 27 IDs, 116 GLBs and 42 optimized maps. UV, normals, materials, pivots, bounds, VRAM settings, mipmaps.
+PASS 177 generated files and project.godot byte-identical
+PASS roots on actual terrain 17004 objects, 896825 tufts. No terrestrial anchors in fresh water, sea or narrative radii. Tall grass upper envelope 1.58 m
+PASS integrity 01.7
+
+[clean_import.log]
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[clean_runtime.log]
+Controls 15 terrain LODs 24 reservations 4 toggles F9 F8 N
+REBORN failures=0
+
+[incomplete_017.log]
+WARNING: Nômade 01.7 indisponível. Biblioteca 01.6.1 preservada.
+Falhas nomade: 0
+
+[runtime_017.log]
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+Ground raycasts 17004 objects and 1288 grass roots, errors=0
+Physics point queries trees 1271 small/medium/large [465, 352, 454] rocks 1573 errors=0
+CharacterBody3D trunk sweep true
+PROFILE 0 { "active": true, "objects": 2630, "object_triangles": 876542, "meadow": 24566, "blade_triangles": 974729, "cells": 180, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 2 { "active": true, "objects": 5056, "object_triangles": 1735379, "meadow": 57383, "blade_triangles": 2056933, "cells": 420, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 3 { "active": true, "objects": 6042, "object_triangles": 2181088, "meadow": 70086, "blade_triangles": 2544263, "cells": 517, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 1 { "active": true, "objects": 3907, "object_triangles": 1381514, "meadow": 44897, "blade_triangles": 1817194, "cells": 324, "pending": 0, "trees": 1271, "rocks": 1573 }
+Controls 15 terrain LODs 24 reservations 4 toggles F9 F8 N
+REBORN failures=0
+
+[runtime_0161.log]
+PASS tree anchors tested=354 active triangles=787547 tree cap=880000.0
+Official instances in test {"dandelion_01":105,"fern_02":653,"fir_tree_01":124,"flower_empodium":66,"flower_heliophila":85,"grass_bermuda_01":18,"grass_medium_01":1364,"grass_medium_02":1028,"moss_01":343,"pine_roots":16,"pine_sapling_medium":56,"pine_tree_01":174,"shrub_01":109,"tree_stump_01":12} samples=381
+Runtime controls=15 terrain LODs=24 markers=4
+Arvores 01.6 instanciadas no teste: 354; grama amostrada: true
+Falhas nomade: 0
+
+[unit.log]
+Ran 25 tests in 5.283s
+
+OK
+
+[legacy_godot.log]
+Falhas físicas: 0
+
+[legacy_vegetation.log]
+Raycasts: 16 / Falhas de vegetacao: 0
+
+[legacy_refinement.log]
+Raycasts sob agua: 43 / Falhas: 0
+
+[legacy_atmosphere.log]
+Falhas estruturais de atmosfera: 0. Shader visual / FPS exigem Forward+.
+
+[legacy_micrograss.log]
+Ilhas de micrograma: 12 / Raycasts: 120 / Falhas micrograma: 0
+
+[legacy_carpet.log]
+Ilhas geometricas: 16 / tapete: 11 / raycasts: 110 / Falhas tapete: 0
+
+[before.log]
+FINISH before failed=false
+
+[reborn.log]
+FINISH reborn failed=false
+
+[gallery_final.log]
+GALLERY PASS 119
+
+[capture_check.log]
+PASS 14 pairs with matching camera, light and profile, empty queues at 1920x1080
+PASS 116 model and 3 material views in 32 additional PNGs
+| Margem | 186.9 | 135.0 | -27.8% | 5.44 / 8.32 | 809 | 4068660 | 628.7 |
+| Panorama | 315.9 | 260.0 | -17.7% | 3.24 / 3.95 | 215 | 849272 | 625.2 |
+| Grama | 191.7 | 135.9 | -29.1% | 5.47 / 8.07 | 1066 | 6848929 | 629.9 |
+| Floresta | 189.7 | 137.5 | -27.5% | 5.40 / 8.23 | 1295 | 6313245 | 629.5 |
+PASS route data
+
+[route.log]
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+{"above_33ms":14,"fps":228.523827213678,"frames":3360,"max_meadow_queue":0,"max_ms":42.278,"p95_ms":7.982,"p99_ms":28.213,"quality":1,"reborn":false,"resolution":"(1920, 1080)","seconds":14.703062}
+{"above_33ms":0,"fps":137.749179763156,"frames":2025,"max_meadow_queue":14,"max_ms":19.503,"p95_ms":12.274,"p99_ms":16.784,"quality":1,"reborn":true,"resolution":"(1920, 1080)","seconds":14.700632}
+ROUTE failed=false
+
+[comparator.log]
+PASS Node VM, simulated DOM. 14 pairs, 32 gallery PNG paths, previous/next wrap, slider input and reset.

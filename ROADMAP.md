@@ -94,3 +94,27 @@ Verificar importação sem cache e fechar o inventário e pacote local.
 ## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
 
 Entrega local em ../Projeto_Thais_01_6_1_Nomade_validado.zip com SHA-256 ao lado. Sem publicação, geração do mundo ou alteração dos snapshots. Os limites das medições e da verificação visual constam de KNOWN_ISSUES.md.
+
+## 01.7 · CP01 · auditoria e processamento · 2026-12-29 22:13
+
+Integrar malhas no Godot e registrar a referência gráfica de 01.6.1 antes das mudanças visuais.
+
+## 01.7 · CP02 · terreno e biblioteca · 2026-12-29 22:19
+
+Conectar carregamento, colisões e controles ao Nômade e testar em Forward+.
+
+## 01.7 · CP03 · integração e inspeção gráfica · 2026-12-29 22:23
+
+Refinar lâminas e custo da vegetação, validar os arquivos individuais e registrar as vistas finais.
+
+## 01.7 · CP04 · revisão de LOD e validação · 2026-12-29 22:55
+
+Concluir regressões e consolidar evidências, painel e reprodução local.
+
+## 01.7 · CP05 · carregamento em movimento · 2026-12-29 23:01
+
+Conferir os testes afetados, rever as 14 vistas finais e registrar a entrega local.
+
+## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
+
+Entrega local verificada. Sessões prolongadas e outras GPUs continuam fora das medições. Conferir cotas LFS e limites vigentes antes de uma eventual publicação autorizada. Nenhum push.

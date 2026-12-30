@@ -1,0 +1,304 @@
+{
+  "role": "rock",
+  "maps": {
+    "rock_moss_set_01_color.png": {
+      "sha256": "fbfd801fe39cea2998ee92fd45443079c3be1c33c35e891a6360246fa9bb7304",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "rock_moss_set_01_normal.png": {
+      "sha256": "47dba3cf926217aa2af3392906eb6659a5ab52808842d223f8da422ec479c2e8",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "rock_moss_set_01_orm.png": {
+      "sha256": "bca2d5ed445c6445814945ae804a9b8e9c4b529d18c6146303045050ba46dfc9",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "rock_moss_set_01_rock01",
+      "height_m": 1.4726980924606323,
+      "lods": [
+        {
+          "file": "v0_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            2.2362775802612305,
+            1.4726980924606323,
+            3.3628523349761963
+          ],
+          "sha256": "d88f0bb6d05fdf03afc107460f23d0a0044b8a577721e17794a2d22bb9193e2c"
+        },
+        {
+          "file": "v0_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            2.2368428707122803,
+            1.4726980924606323,
+            3.3455047607421875
+          ],
+          "sha256": "9b76ca76c0798d9ca9c3a6bd4544c91b498079520ad872341e24e6cc7ac24d0a"
+        },
+        {
+          "file": "v0_lod2.glb",
+          "triangles": 190,
+          "dimensions": [
+            2.214595079421997,
+            1.4726980924606323,
+            3.309346914291382
+          ],
+          "sha256": "5bc1618451d9de738113db54ed1ca8598edd496bfe079dad40b4b5315926566c"
+        },
+        {
+          "file": "v0_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            2.370069742202759,
+            1.4726982116699219,
+            3.4320170879364014
+          ],
+          "sha256": "48b41c956f1b2998c49df25effee120a2ad55c17814dd54afa66e51f0d42f4c8"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01_rock02",
+      "height_m": 1.2619911432266235,
+      "lods": [
+        {
+          "file": "v1_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            2.6496920585632324,
+            1.2619911432266235,
+            3.264322280883789
+          ],
+          "sha256": "3607ef590a01fa991b38093b79a5f86a41ed0921e250a474c820806cfbf88666"
+        },
+        {
+          "file": "v1_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            2.714996099472046,
+            1.261991262435913,
+            3.358614444732666
+          ],
+          "sha256": "4865ddf0e9be1c1eb8593ed1d90dc7dd4e5eb4e3b5e02d2047cd223b8f013c9e"
+        },
+        {
+          "file": "v1_lod2.glb",
+          "triangles": 190,
+          "dimensions": [
+            2.407503604888916,
+            1.2619911432266235,
+            3.295656442642212
+          ],
+          "sha256": "27412de2a3eb8477e75f6531eef14424fcad818563fdfbac5d18147d8853db21"
+        },
+        {
+          "file": "v1_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            2.407503604888916,
+            1.2619911432266235,
+            3.295656442642212
+          ],
+          "sha256": "bbfd1278f89dd0f0358257fe079050accad53c89380996bfc6599f26b354c13e"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01_rock03",
+      "height_m": 1.0996944904327393,
+      "lods": [
+        {
+          "file": "v2_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            2.108402967453003,
+            1.0996944904327393,
+            2.075481653213501
+          ],
+          "sha256": "1bc7a1dbfc93898548171c4c29fe7d9b84abb5cc6abf7d1e6fea2603d2794907"
+        },
+        {
+          "file": "v2_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            2.1158454418182373,
+            1.0996944904327393,
+            2.080430269241333
+          ],
+          "sha256": "147d988bda0a5014301db8ec64373d67283d2b47666982785f90d7a80de08fca"
+        },
+        {
+          "file": "v2_lod2.glb",
+          "triangles": 190,
+          "dimensions": [
+            2.1192424297332764,
+            1.0996944904327393,
+            2.0860366821289062
+          ],
+          "sha256": "d2bc455144919e95ff82a38cad90987276878e185c47763b135be2c7f8e0f399"
+        },
+        {
+          "file": "v2_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            2.0721611976623535,
+            1.0996944904327393,
+            2.014700174331665
+          ],
+          "sha256": "2032f242e2373238ac8513acc2a48b24a0288ea98c101d73cf4df7515e6e27ef"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01_rock04",
+      "height_m": 1.768319845199585,
+      "lods": [
+        {
+          "file": "v3_lod0.glb",
+          "triangles": 2599,
+          "dimensions": [
+            2.127267837524414,
+            1.768319845199585,
+            1.9633970260620117
+          ],
+          "sha256": "b0ef447ff549e5233a70380b7ee8cde48fc5a99b7e004c76f2134c4a69c968cf"
+        },
+        {
+          "file": "v3_lod1.glb",
+          "triangles": 779,
+          "dimensions": [
+            2.144300699234009,
+            1.768319845199585,
+            1.963098168373108
+          ],
+          "sha256": "d4fe6f24f1040399d04a78e09b92431398cd125cdd7f41193b8c5b32b3d6ec92"
+        },
+        {
+          "file": "v3_lod2.glb",
+          "triangles": 189,
+          "dimensions": [
+            2.2060751914978027,
+            1.768319845199585,
+            2.073742151260376
+          ],
+          "sha256": "78c10725841b857de412fac7d0b34ec978f919159fcddde4b7ccf1577966f868"
+        },
+        {
+          "file": "v3_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            2.791548252105713,
+            1.768319845199585,
+            1.9708582162857056
+          ],
+          "sha256": "f7ff38dafcbd8bf7786ccef2d28d3b7e623ba0b4da80fdb42e2bf2ee7782859f"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01_rock05",
+      "height_m": 1.2054507732391357,
+      "lods": [
+        {
+          "file": "v4_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            1.8145993947982788,
+            1.2054507732391357,
+            2.996169328689575
+          ],
+          "sha256": "83550ca2133713fe5263b9d209ffd0fefd86b481554926e69661cf77f51c7ff2"
+        },
+        {
+          "file": "v4_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            1.7856122255325317,
+            1.2054507732391357,
+            2.9690403938293457
+          ],
+          "sha256": "5d3631a37ca4dc5f7ca1b913982e68cc324672e4d8a538862aac0d8591ba7f73"
+        },
+        {
+          "file": "v4_lod2.glb",
+          "triangles": 190,
+          "dimensions": [
+            1.7940725088119507,
+            1.2054507732391357,
+            2.9681236743927
+          ],
+          "sha256": "b64e441ef6bba02ab2e90ae1396c72a677c1d8bcfbb33dc5070b4c23d10b0cb9"
+        },
+        {
+          "file": "v4_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            1.879520297050476,
+            1.2054507732391357,
+            3.0521693229675293
+          ],
+          "sha256": "0e5b081d9e6a45c61c858ccf96400a8d74a66ffe5228f32dc6c782fe09f33e82"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01_rock06",
+      "height_m": 1.261852741241455,
+      "lods": [
+        {
+          "file": "v5_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            2.1345314979553223,
+            1.261852741241455,
+            2.7667717933654785
+          ],
+          "sha256": "7f5d5128b61038b20b69178458394ff31bdac77293fb050a338549c18d20b085"
+        },
+        {
+          "file": "v5_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            2.134471893310547,
+            1.261852741241455,
+            2.7842793464660645
+          ],
+          "sha256": "ce0fc2e302b12c319812f9f663b29decfa23f1e9fe33af0d06f8289e8c1cf425"
+        },
+        {
+          "file": "v5_lod2.glb",
+          "triangles": 188,
+          "dimensions": [
+            2.164273262023926,
+            1.261852741241455,
+            2.7964115142822266
+          ],
+          "sha256": "21b0f544b1ce4ac55fc48bb941307e9f744fbbca9b3ae939bad2d6fdc7abc49d"
+        },
+        {
+          "file": "v5_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            2.1972506046295166,
+            1.261852741241455,
+            2.663673162460327
+          ],
+          "sha256": "7331622d94f7024ae959775b176c0a137324ff21dddb2b5e3ca6ed8cb39a1a25"
+        }
+      ]
+    }
+  ]
+}

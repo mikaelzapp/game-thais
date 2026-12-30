@@ -1,3 +1,11 @@
+# Projeto Thais · Nômade Reborn 01.7
+
+Abra **INICIAR.bat**, selecione o Godot 4.8 local e pressione **F5**. Use **I** para percorrer a ilha, **F2** para caminhar, **F9** para comparar com 01.6.1 e **Y** para ajustar a qualidade local. A extensão usa dez novos IDs e conserva os 17 anteriores. O Godot importa os recursos já preparados. Mantenha o mundo existente.
+
+[Comparador e galeria](docs/NOMADE_COMPARAR_01_7.html) · [Guia](docs/NOMADE_01_7.md) · [Medições](docs/NOMADE_BENCHMARK_01_7.md) · [Resultados](docs/01_7/validation.txt) · [Checkpoints](docs/NOMADE_01_7_PROGRESS.md)
+
+---
+
 # Projeto Thais · Nômade 01.6.1
 
 Abra **INICIAR.bat**, selecione o Godot 4.8, aguarde a importação e pressione **F5**. Use **I** para ir aos pontos da ilha, **F8** para comparar modelos, **N** para o visual 01.5.1 e **Y** para mudar a qualidade local. O projeto inclui os 17 assets aprovados. A execução é local e dispensa geração do mundo e reconstrução da biblioteca.

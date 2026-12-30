@@ -7,6 +7,11 @@ uniform sampler2D ecology : filter_linear, repeat_disable;
 uniform sampler2D tree_shade : filter_linear_mipmap, repeat_disable;
 uniform float sea_level=0.0;
 uniform int quality=1;
+uniform bool reborn=false;
+uniform vec4 clearings_017[4];
+uniform sampler2D zones_017 : filter_linear_mipmap, repeat_disable;
+uniform sampler2D leafy_017 : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform sampler2D leafy_nra_017 : filter_linear_mipmap_anisotropic, repeat_enable;
 varying vec3 wp;
 varying vec3 wn;
 varying vec2 masks;
@@ -85,6 +90,49 @@ void fragment(){
   vec3 rp=vec3(0,rx.g*2.0-1.0,rx.r*2.0-1.0)*weights.x+vec3(ry.r*2.0-1.0,0,ry.g*2.0-1.0)*weights.y+vec3(rz.r*2.0-1.0,rz.g*2.0-1.0,0)*weights.z;perturb=mix(perturb,rp,t);}
  float fine=1.0-smoothstep(25.0,125.0,length(VERTEX));
  if(quality>=1 && fine>.01){fine*=(1.0-rock)*(1.0-coast);vec4 dt=texture(normal_rough_ao,vec3(p/.54,base_layer));perturb+=vec3(dt.r*2.0-1.0,0,dt.g*2.0-1.0)*fine*.28;rgb*=mix(1.0,.89+.22*texture(albedo_height,vec3(p/.54,base_layer)).a,fine*.38);}
+ if(reborn){
+  vec4 zone=texture(zones_017,local);
+  vec2 leaf_uv=rotation*uv*.84+vec2(.13,.75);
+  vec4 leaf=texture(leafy_017,leaf_uv);
+  vec4 leaf_nr=texture(leafy_nra_017,leaf_uv);
+  float growth=clamp(.16+.58*zone.r+.34*zone.g+.24*(leaf.a-.5),0.,.85)*(1.-coast)*(1.-rock);
+  growth=max(growth,.72*smoothstep(.30,.82,patch*.65+broad*.35)*(1.-coast)*(1.-rock));
+  growth*=1.-zone.b*.83;
+  rgb=mix(rgb,leaf.rgb*vec3(.79,1.03,.73),growth);
+  nr=mix(nr,leaf_nr,growth);
+  perturb=mix(perturb,vec3(leaf_nr.r*2.-1.,0.,leaf_nr.g*2.-1.),growth);
+  rgb*=mix(vec3(1.),vec3(.59,.96,.54),zone.r*.67);
+  float edge=zone.b*(.72+.28*patch);
+  float tide=1.-smoothstep(25.24,25.96,wp.y+patch*.34);
+  vec3 bank=mix(texture(albedo_height,vec3(p*.62,6.)).rgb,texture(albedo_height,vec3(p*.85,12.)).rgb,tide*.56);
+  rgb=mix(rgb,bank*vec3(.83,.86,.74),edge*.82);
+  rgb*=1.-.43*zone.a-.25*zone.g-.29*tide*edge;
+  wet=max(wet,edge*tide);
+  nr.b-=edge*tide*.21;
+  // Break up the ground inside the four protected gameplay areas without adding obstacles.
+  vec2 xz=p-vec2(-2500.,-1250.);
+  float worn=0.;
+  for(int i=0;i<4;i++){
+   vec2 d=xz-clearings_017[i].xz;
+   float radius=clearings_017[i].w;
+   float path=abs(dot(d,vec2(.58,.815))+.52*sin(.4*d.x)+(broad-.5)*5.);
+   float traffic=max(1.-smoothstep(.32,1.55,path),1.-smoothstep(.025,.27,length(d)/radius));
+   float rim=1.-smoothstep(.70,1.19,(length(d)+4.*(patch-.5))/radius);
+   worn=max(worn,rim*(.06+.48*traffic+.44*patch));
+  }
+  if(worn>.01){
+   vec2 trail_uv=rot*.83+vec2(patch,broad)*.39;
+   vec4 earth=texture(albedo_height,vec3(trail_uv,0.));
+   vec4 rn=texture(normal_rough_ao,vec3(trail_uv,0.));
+   float paths=smoothstep(.21,.94,worn+earth.a*.40-leaf.a*.32-.12);
+   vec3 crumbs=texture(albedo_height,vec3(uv*.67+vec2(broad,patch)*.47,6.)).rgb;
+   vec3 forest_floor=texture(albedo_height,vec3(rotation*rot*.57+patch*.21,7.)).rgb;
+   vec3 trampled=mix(mix(earth.rgb,forest_floor,.24+.40*broad),crumbs,.13+.27*patch);
+   rgb=mix(rgb,trampled*vec3(.82,.79,.66),paths*(1.-coast*.84)*.85);
+   perturb=mix(perturb,vec3(rn.r*2.-1.,0.,rn.g*2.-1.),paths*.78);
+   nr=mix(nr,rn,paths*.64);
+  }
+ }
  perturb-=n*dot(n,perturb);NORMAL=normalize(mat3(VIEW_MATRIX)*normalize(n+perturb*mix(.53,.87,fine)));
  ALBEDO=rgb*mix(.92,1.10,broad)*mix(1.0,.82,wet*.55);ROUGHNESS=clamp(nr.b-wet*.10,.40,.98);AO=clamp(nr.a,.55,1.0);AO_LIGHT_AFFECT=.32;SPECULAR=.17+wet*.11;
 }

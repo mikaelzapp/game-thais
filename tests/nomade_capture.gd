@@ -17,7 +17,7 @@ func fail(reason: String) -> void:
 	push_error(reason)
 
 func settled() -> bool:
-	return world.queued.is_empty() and world.vegetation_jobs.is_empty() and world.micrograss.jobs.is_empty() and world.carpet.jobs.is_empty() and world.carpet.work.is_empty() and not world.nomade.proxy.visible
+	return world.nomade_grass_phase==0 and world.queued.is_empty() and world.vegetation_jobs.is_empty() and world.micrograss.jobs.is_empty() and world.carpet.jobs.is_empty() and world.carpet.work.is_empty() and not world.nomade.proxy.visible
 
 func stabilize() -> void:
 	world.refresh()
@@ -149,6 +149,7 @@ func run() -> void:
 	stats=FileAccess.open("res://docs/01_6_1/"+name+".jsonl",FileAccess.WRITE)
 	world=load("res://scenes/inspection.tscn").instantiate() as World
 	root.add_child(world)
+	if world.reborn:world.reborn.set_enabled(false)
 	await process_frame
 	if not world.ready_ok or not world.nomade_assets.official.ready or not world.nomade_assets.ambientcg_active or stats==null:
 		fail("Official models and PBR must both be active")

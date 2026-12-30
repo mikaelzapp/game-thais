@@ -86,6 +86,8 @@ func toggle_physics() -> void:
 func _physics_process(delta: float) -> void:
 	if not world.ready_ok:
 		return
+	if physical:
+		collision_mask=5 if world.reborn and world.reborn.active and world.nearest_island(global_position)==world.nomade else 1
 	if grass_brush_pending != 0:
 		paint_grass(grass_brush_pending < 0)
 		grass_brush_pending = 0
@@ -102,7 +104,7 @@ func _physics_process(delta: float) -> void:
 		if not hit.is_empty():
 			pending_drop = false
 			physical = true
-			collision_mask = 1
+			collision_mask = 5 if world.reborn and world.reborn.active and world.nearest_island(global_position)==world.nomade else 1
 			collision_layer = 2
 			status = "Modo físico — gravidade ativa"
 			last_safe = global_position
@@ -178,6 +180,12 @@ func _unhandled_input(event: InputEvent) -> void:
 			KEY_F4: world.show_biomes = not world.show_biomes; world.refresh_debug()
 			KEY_F6: world.show_chunks = not world.show_chunks; world.show_lod = false; world.refresh_debug()
 			KEY_F7: world.show_lod = not world.show_lod; world.show_chunks = false; world.refresh_debug()
+			KEY_F9:
+				if world.reborn:
+					world.nomade_assets.baseline=false
+					world.nomade_assets.official.ready=true
+					world.reborn.set_enabled(not world.reborn.enabled)
+					nomade_notice()
 			KEY_F8:
 				if world.nomade_assets.official.records.size()==14:
 					world.nomade_assets.official.ready=not world.nomade_assets.official.ready
@@ -266,7 +274,7 @@ func paint_grass(erase: bool) -> void:
 
 func benchmark_context() -> Dictionary:
 	var size: Vector2 = get_viewport().get_visible_rect().size
-	return {"revision":"01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
+	return {"reborn":world.reborn.metrics() if world.reborn and world.reborn.active else {},"revision":"01.7" if world.nomade_assets.reborn_active else "01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
 
 func start_benchmark() -> void:
 	if bench_started!=0:
@@ -287,17 +295,18 @@ func benchmark_tick(delta: float) -> void:
 	bench_frames.sort()
 	var total: int=bench_frames.size()
 	var result: Dictionary={"timestamp":Time.get_datetime_string_from_system(),"duration_s":elapsed,"frames":total,"mean_fps":float(total)/elapsed,"median_ms":bench_frames[mini(total-1,floori(total*.5))],"p95_ms":bench_frames[mini(total-1,floori(total*.95))],"start":bench_context,"end":benchmark_context()}
-	var file: FileAccess=FileAccess.open("user://benchmark_nomade_016.jsonl",FileAccess.READ_WRITE)
+	var bench_path:String="user://benchmark_nomade_017.jsonl" if world.nomade_assets.reborn_active else "user://benchmark_nomade_016.jsonl"
+	var file: FileAccess=FileAccess.open(bench_path,FileAccess.READ_WRITE)
 	if file==null:
-		file=FileAccess.open("user://benchmark_nomade_016.jsonl",FileAccess.WRITE)
+		file=FileAccess.open(bench_path,FileAccess.WRITE)
 	if file!=null:
 		file.seek_end()
 		file.store_line(JSON.stringify(result))
 		file.close()
-		grass_notice="Benchmark: %.1f FPS médios | p95 %.2f ms | salvo em user://benchmark_nomade_016.jsonl" % [result["mean_fps"],result["p95_ms"]]
+		grass_notice="Benchmark: %.1f FPS médios | p95 %.2f ms | salvo em %s" % [result["mean_fps"],result["p95_ms"],bench_path]
 	else:
 		grass_notice="Benchmark: %.1f FPS médios | falha ao salvar" % result["mean_fps"]
-	print("THAIS BENCH 01.6: ",JSON.stringify(result))
+	print("THAIS BENCH: ",JSON.stringify(result))
 	grass_notice_time=Time.get_ticks_msec()+8000
 	bench_started=0
 	bench_frames.clear()
@@ -326,7 +335,7 @@ func _process(delta: float) -> void:
 				tile_label = "%d,%d | LOD %d" % [t["x"],t["z"],t["level"]]
 	ambient_hint.text = "%s  ·  P luz  ·  H foto  ·  L tapete  ·  G tufos  ·  F1 ajuda  ·  F3 dados" % world.atmosphere.title()
 	if island==world.nomade and world.nomade_assets.ok:
-		ambient_hint.text+="  ·  N Nômade 01.5.1/01.6"
+		ambient_hint.text+="  ·  F9 Reborn | N original"
 	if Time.get_ticks_msec()<grass_notice_time:
 		ambient_hint.text = grass_notice
 	var fps: float = Engine.get_frames_per_second()
@@ -334,6 +343,10 @@ func _process(delta: float) -> void:
 	hud.text += "\nMicrograma: %d tufos / %d setores / %d tris | fila %d | %s" % [world.micrograss.count,world.micrograss.patch_count,world.micrograss.triangles,world.micrograss.jobs.size(),"ON" if world.micrograss.enabled and world.vegetation_enabled else "OFF"]
 
 	hud.text += "\nTapete: %d lâminas / %d células / %d tris | fila %d | %s\nRefino geométrico: %s (O)" % [world.carpet.count,world.carpet.cell_count,world.carpet.triangles,world.carpet.jobs.size(),"ON" if world.carpet.enabled and world.vegetation_enabled else "OFF","ON" if world.visual_refinement else "OFF"]
+
+	if world.reborn and world.reborn.active and island==world.nomade:
+		var extra:Dictionary=world.reborn.metrics()
+		hud.text+="\nReborn 01.7 · %d objetos / %d tris · %d tufos / %d tris · fila %d" % [extra["objects"],extra["object_triangles"],extra["meadow"],extra["blade_triangles"],extra["pending"]]
 
 func _make_ui() -> void:
 	var layer: CanvasLayer = CanvasLayer.new()
@@ -350,7 +363,7 @@ func _make_ui() -> void:
 	panel.add_child(hud)
 	panel.hide()
 	controls = Label.new()
-	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nNômade: F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
+	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nNômade: F9 Reborn | F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
 	controls.position = Vector2(12,540)
 	controls.add_theme_font_size_override("font_size",14)
 	controls.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -425,7 +438,7 @@ func _toggle_map() -> void:
 
 func nomade_notice() -> void:
 	var bank=world.nomade_assets
-	grass_notice="Nômade: %s | %s | folhas %s" % ["01.5.1 original" if bank.baseline else "01.6 "+bank.mode_title(),bank.cfg["names"][bank.quality],"ON" if bank.foliage else "OFF"]
+	grass_notice="Nômade: %s | %s | folhas %s" % ["01.5.1 original" if bank.baseline else ("01.7 " if bank.reborn_active else ("01.6.1 " if bank.official.ready else "01.6 "))+bank.mode_title(),bank.cfg["names"][bank.quality],"ON" if bank.foliage else "OFF"]
 	grass_notice_time=Time.get_ticks_msec()+4500
 
 func inspect_nomade() -> void:
@@ -459,12 +472,12 @@ func capture_nomade() -> void:
 	ui_layer.hide()
 	await RenderingServer.frame_post_draw
 	var image: Image=get_viewport().get_texture().get_image()
-	var directory: String=ProjectSettings.globalize_path("res://docs/screenshots/01_6_1")
+	var directory: String=ProjectSettings.globalize_path("res://docs/screenshots/01_7")
 	var err: Error=DirAccess.make_dir_recursive_absolute(directory)
 	if err!=OK and err!=ERR_ALREADY_EXISTS:
-		directory=ProjectSettings.globalize_path("user://screenshots/01_6_1")
+		directory=ProjectSettings.globalize_path("user://screenshots/01_7")
 		DirAccess.make_dir_recursive_absolute(directory)
-	var tag: String="antes_0151" if world.nomade_assets.baseline else ("oficial_%d" if world.nomade_assets.official.ready else "base_016_%d") % world.nomade_assets.mode
+	var tag: String="reborn" if world.nomade_assets.reborn_active else "antes_0151" if world.nomade_assets.baseline else ("oficial_%d" if world.nomade_assets.official.ready else "base_016_%d") % world.nomade_assets.mode
 	var path: String=directory+"/p%02d_%s_%d.png" % [nomade_inspection+1,tag,Time.get_ticks_msec()]
 	var result: Error=image.save_png(path) if image!=null and not image.is_empty() else ERR_CANT_CREATE
 	ui_layer.visible=was_visible

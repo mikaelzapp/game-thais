@@ -1,0 +1,213 @@
+{
+  "role": "plant",
+  "maps": {
+    "shrub_03_color.png": {
+      "sha256": "d79722d1925ec3ae63d89b59fe61552857ff057619984cd4481317539fa2690c",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "shrub_03_normal.png": {
+      "sha256": "9abedc85a54c1c3eed4d74cad58f29bdf2c2a30d90c66d94f4641c24c5d07e74",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "shrub_03_orm.png": {
+      "sha256": "fd70149cc0a0cb6d61e54cea86a7a7028a1b41aa6306a117098c21d7fc6d9407",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "shrub_03_a",
+      "height_m": 0.4027838110923767,
+      "lods": [
+        {
+          "file": "v0_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.20062467455863953,
+            0.4027837812900543,
+            0.15119540691375732
+          ],
+          "sha256": "c28ae693717a465d958a237cdf4c7e9d73dc6d4d136da6a5cbad24df58e7becc"
+        },
+        {
+          "file": "v0_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.2062075436115265,
+            0.4027838110923767,
+            0.15533939003944397
+          ],
+          "sha256": "7bfd39adedb23a97093298b43fe908da5e41b780cd2cf5a0121a38dd1fa9f4fc"
+        },
+        {
+          "file": "v0_lod2.glb",
+          "triangles": 86,
+          "dimensions": [
+            0.20805643796042667,
+            0.4027838110923767,
+            0.15680471263177603
+          ],
+          "sha256": "bfcc79cff592af45054be908b569ba5fa7551682737647c8e5383004a95bb200"
+        },
+        {
+          "file": "v0_lod3.glb",
+          "triangles": 34,
+          "dimensions": [
+            0.20796511171075252,
+            0.4027838110923767,
+            0.10538601248894901
+          ],
+          "sha256": "da2fe630842550ab6df7a09bca3de941900cada5dc1f7a80c05edfe18efa02cd"
+        }
+      ]
+    },
+    {
+      "name": "shrub_03_b",
+      "height_m": 0.35250383615493774,
+      "lods": [
+        {
+          "file": "v1_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.18430155515670776,
+            0.35250383615493774,
+            0.12255914509296417
+          ],
+          "sha256": "fce49eb83349e3eaac4feec9db740d46758dda91b0165076187c0a0a2ee9779c"
+        },
+        {
+          "file": "v1_lod1.glb",
+          "triangles": 249,
+          "dimensions": [
+            0.1926974356174469,
+            0.35250386595726013,
+            0.12787960469722748
+          ],
+          "sha256": "3260c1488c173b2dc26569fab2142feb92653c64a24607ff6f4aa502e3f37465"
+        },
+        {
+          "file": "v1_lod2.glb",
+          "triangles": 86,
+          "dimensions": [
+            0.18931457846841132,
+            0.35250383615493774,
+            0.12735490639047192
+          ],
+          "sha256": "089077f209a468353a8e51e4551da18c6988bf6ea023f0af07ff74acdd22dfef"
+        },
+        {
+          "file": "v1_lod3.glb",
+          "triangles": 33,
+          "dimensions": [
+            0.18931457846841132,
+            0.35250383615493774,
+            0.0730467496536882
+          ],
+          "sha256": "49eb4d486fb5fe95ddd3f61950a0899011de602a27b2e3b341c6ce1a585aab14"
+        }
+      ]
+    },
+    {
+      "name": "shrub_03_c",
+      "height_m": 0.30439478158950806,
+      "lods": [
+        {
+          "file": "v2_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.0958423838019371,
+            0.30439478158950806,
+            0.11315912008285522
+          ],
+          "sha256": "ac7ae562e5121a8a60eae6e9ec1132636581f9e982313818cee82ac62a42f5e9"
+        },
+        {
+          "file": "v2_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.09610810875892639,
+            0.30439478158950806,
+            0.10694709420204163
+          ],
+          "sha256": "d3fdd3405ec510998ee63fed352e03204602bb09a221678f69492c2e32fa2135"
+        },
+        {
+          "file": "v2_lod2.glb",
+          "triangles": 86,
+          "dimensions": [
+            0.0963282307839236,
+            0.30439478158950806,
+            0.10861129970228953
+          ],
+          "sha256": "669434554977966f5cfffb95ce2487f8f848d013c1d36935ce81e129bd8ddeef"
+        },
+        {
+          "file": "v2_lod3.glb",
+          "triangles": 34,
+          "dimensions": [
+            0.08791162509383915,
+            0.30439478158950806,
+            0.1012046164328986
+          ],
+          "sha256": "6cc32e50b2c72f1a587d81e89913c51af040f111c8cd4814619704845a4d39db"
+        }
+      ]
+    },
+    {
+      "name": "shrub_03_d",
+      "height_m": 0.25555121898651123,
+      "lods": [
+        {
+          "file": "v3_lod0.glb",
+          "triangles": 690,
+          "dimensions": [
+            0.11277103424072266,
+            0.25555121898651123,
+            0.08927743136882782
+          ],
+          "sha256": "8a55a34c8d503f3f344f3f50a87c52d80715bd5ddedc620d9554ccfd868194c7"
+        },
+        {
+          "file": "v3_lod1.glb",
+          "triangles": 250,
+          "dimensions": [
+            0.11693032085895538,
+            0.25555121898651123,
+            0.09273431450128555
+          ],
+          "sha256": "13cc12953d6bdca77cbd55c5d082ee8b2e7c81a0bf5c986b2ac4e38d4f27d770"
+        },
+        {
+          "file": "v3_lod2.glb",
+          "triangles": 86,
+          "dimensions": [
+            0.11657230432177686,
+            0.25555121898651123,
+            0.09228678560950047
+          ],
+          "sha256": "7a5ce0dde5c642a2567fb92b0c2430d748527909dc592f1c3f3feae9c0a032b2"
+        },
+        {
+          "file": "v3_lod3.glb",
+          "triangles": 34,
+          "dimensions": [
+            0.11657230432177686,
+            0.25555121898651123,
+            0.08919849174630312
+          ],
+          "sha256": "056a14cca15c635dfcc92cc8a44bc20dd7b60e3a3fe6fbc8028bd3f425a24fbe"
+        }
+      ]
+    }
+  ],
+  "recipe": 2
+}

@@ -121,3 +121,7 @@ README, ROADMAP, CHANGELOG, docs/{ARCHITECTURE,DECISIONS,DEVELOPMENT_PROGRESS,KN
 Entrega local em ../Projeto_Thais_01_6_1_Nomade_validado.zip com SHA-256 ao lado. Sem publicação, geração do mundo ou alteração dos snapshots. Os limites das medições e da verificação visual constam de KNOWN_ISSUES.md.
 
 Conferência após o fechamento do ZIP em docs/01_6_1/package.log. Os 1.217 arquivos passaram por CRC e comparação SHA-256 com a origem. Tamanho de 2.044.658.811 bytes. SHA-256 do pacote 47447817017c75429eb436cd46afff66b9da70265a48b25888693c0ccfa6aaff.
+
+## Continuidade em 01.7
+
+A versão 01.6.1 permanece disponível pelo F9. A integração local dos dez novos IDs e seus testes estão nos [checkpoints da 01.7](NOMADE_01_7_PROGRESS.md). O pacote e os resultados históricos da 01.6.1 foram preservados.

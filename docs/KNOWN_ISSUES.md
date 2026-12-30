@@ -1,3 +1,9 @@
+# Limitações verificadas · 01.7
+
+Em 1080p na RTX 4050 Laptop, as médias das quatro câmeras caíram de 17,7% a 29,1%. No voo curto a média caiu de 228,5 para 137,7 FPS, com p99 de 28,21 para 16,78 ms. Cada medição tem uma passagem. Outras GPUs, exportação, sessões longas e custo de partida a frio ficaram fora da avaliação. O LOD muda por distância e pode ser perceptível em movimento. As colisões usam cilindros e envoltórias convexas. O reflexo do céu é aproximado. [Medições e metodologia](NOMADE_BENCHMARK_01_7.md).
+
+---
+
 # Limitações verificáveis · 01.6.1
 
 - As raízes vêm de digitalização aberta e as flores distantes têm malhas muito simples. A troca de LOD pode ser perceptível. A conferência física cobre as 354 âncoras de árvores e 27 amostras de grama.

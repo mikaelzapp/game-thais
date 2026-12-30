@@ -1,0 +1,74 @@
+{
+  "role": "rock",
+  "maps": {
+    "rock_07_color.png": {
+      "sha256": "3d7ccc73dd10a1c4bab56e7414ab6eadb4c852c549c000393b89596d114c1483",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "rock_07_normal.png": {
+      "sha256": "6bc1786c5efb48097d6fd0b529cb0b952c55c766210345840508747837d7f4d4",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "rock_07_orm.png": {
+      "sha256": "685aa287fc785a1fce3b255d732532346cb1eb30a35001ada33e19e007b2aad4",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "rock_07",
+      "height_m": 0.14372014999389648,
+      "lods": [
+        {
+          "file": "v0_lod0.glb",
+          "triangles": 2600,
+          "dimensions": [
+            0.16817331314086914,
+            0.14372014999389648,
+            0.3204400837421417
+          ],
+          "sha256": "85f046dbda54ef55d0bd6625aff17c22c1b6b9bdf1e7faf3d1299d6465092cf1"
+        },
+        {
+          "file": "v0_lod1.glb",
+          "triangles": 780,
+          "dimensions": [
+            0.1669687181711197,
+            0.14372014999389648,
+            0.3238869309425354
+          ],
+          "sha256": "8105b8e8dc644f6567ead5cdc35e0c4db51eceb1ab107bb05835968183c90269"
+        },
+        {
+          "file": "v0_lod2.glb",
+          "triangles": 190,
+          "dimensions": [
+            0.17336522042751312,
+            0.14372014999389648,
+            0.3258512020111084
+          ],
+          "sha256": "114f0aab1d6187a2eeb219597f96a544230ff170fca95ecab98a73205ec70234"
+        },
+        {
+          "file": "v0_lod3.glb",
+          "triangles": 52,
+          "dimensions": [
+            0.17185060679912567,
+            0.14372014999389648,
+            0.33391764760017395
+          ],
+          "sha256": "6c91a5c2af4fe2d50636cdb9e48e7838645006b880cc1a1dece6b030416533e5"
+        }
+      ]
+    }
+  ]
+}

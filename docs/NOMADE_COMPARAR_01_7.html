@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto Thais · Nômade Reborn</title>
+<style>
+*{box-sizing:border-box}
+body{background:#101917;color:#f7f5e9;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{max-width:min(96vw,1540px);margin:auto;padding:2vh 0 26px}
+header,.bar,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:normal clamp(26px,3.2vw,42px) Georgia,serif;margin:0 0 .5rem}
+small,.tag{color:#a8c0af;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+.tag{color:#d7c291}
+button,select,a{font:inherit;border:1px solid #425a4e;padding:8px 12px;border-radius:6px;color:inherit;background:#1b2924;text-decoration:none;cursor:pointer}
+button:hover,a:hover,select:hover{border-color:#ebd098}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e7cb94}
+.bar{margin:8px 0 14px}
+#screen{position:relative;aspect-ratio:16/9;width:100%;isolation:isolate;background:#0c1210;overflow:hidden;--pos:50%}
+#screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#screen span{position:absolute;top:14px;padding:5px 10px;background:#0e1d19de;border-radius:4px;font-size:14px;pointer-events:none}
+#left{left:14px}#right{right:14px}
+#handle{height:100%;position:absolute;left:var(--pos);border-left:2px solid #fff4d4;pointer-events:none;box-shadow:1px 0 5px #0007}
+#handle:after{content:"↔";display:grid;place-items:center;position:absolute;width:38px;aspect-ratio:1;border-radius:50%;background:#fff4d4;color:#193328;left:-20px;top:calc(50% - 19px);font-size:23px}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#screen:focus-within{outline:2px solid #e7cb94}
+footer{margin-top:12px;color:#c9d2c8;font-size:14px}
+#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:20px}
+#strip button{text-align:left;padding:0 0 6px;overflow:hidden;font-size:13px}
+#strip img{width:100%;aspect-ratio:16/9;display:block;margin-bottom:6px}
+#strip span{padding:0 7px;display:block}
+[aria-pressed="true"]{border-color:#e7cb94;background:#344638}
+@media(max-width:850px){#strip{grid-template-columns:repeat(3,minmax(0,1fr))}#screen span{font-size:11px}}
+
+#galeria{margin-top:30px;padding-top:18px;border-top:1px solid #536f64}
+h2{font:normal 30px Georgia,serif;margin:8px 0}
+p{font-size:15px;color:#c0cec4;max-width:900px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:30px}
+.metrics section{padding:18px;background:#192b26;border:1px solid #2b4439;border-radius:9px}
+.metrics strong{display:block;font-size:1.6rem;color:#e4c895}
+details{border-bottom:1px solid #354b40}
+summary{padding:14px 6px;cursor:pointer}
+summary:hover{color:#e4c895}
+details a{padding:0;display:block;border:none;background:none}
+details img{display:block;max-width:100%;width:auto;margin:0 auto 12px}
+#galeria .art{margin-bottom:16px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><small>Projeto Thais &nbsp; / &nbsp; Fase 01.7</small><h1>Nômade Reborn</h1></div>
+<div class="tag">Godot 4.8 &nbsp;·&nbsp; Forward+ &nbsp;·&nbsp; 1920 × 1080</div>
+</header>
+<div class="bar">
+<div class="tools">
+<button id="prev" aria-label="Vista anterior">←</button>
+<select id="view" aria-label="Posição da câmera"></select>
+<button id="next" aria-label="Vista seguinte">→</button>
+</div>
+<div class="tools"><button id="reset">Dividir ao meio</button><a href="#galeria">Galeria de LODs</a></div>
+</div>
+<div id="screen">
+<img id="after" alt="Nômade Reborn em 01.7">
+<img id="before" alt="Mesmo local na versão de comparação">
+<span id="left">01.6.1</span><span id="right">01.7</span>
+<div id="handle"></div>
+<input type="range" min="0" max="100" value="50" aria-label="Divisor entre as capturas">
+</div>
+<footer>
+<div>Arraste a divisória ou use as setas com o controle selecionado. A câmera e a luz são iguais. O vento varia entre capturas.</div>
+<div class="tools"><a id="source" target="_blank" rel="noopener">Abrir referência</a><a id="official" target="_blank" rel="noopener">Abrir 01.7</a></div>
+</footer>
+<div id="strip" aria-label="Todas as vistas"></div>
+<div class="metrics">
+<section><small>Margem do lago</small><strong>135,0 FPS</strong><span>01.6.1 · 186,9 FPS</span></section>
+<section><small>Panorama</small><strong>260,0 FPS</strong><span>01.6.1 · 315,9 FPS</span></section>
+<section><small>Grama</small><strong>135,9 FPS</strong><span>01.6.1 · 191,7 FPS</span></section>
+<section><small>Coníferas</small><strong>137,5 FPS</strong><span>01.6.1 · 189,7 FPS</span></section>
+</div><p>RTX 4050 Laptop em qualidade média. Cada medida cobre cinco segundos com a câmera parada, após o carregamento. As duas versões foram executadas em momentos diferentes.</p>
+<section id="galeria"><small>Biblioteca local · 119 vistas</small><h2>Malhas e materiais</h2><p>Abra uma variante para ver os níveis 0 a 3 da esquerda para a direita. Os números indicam os triângulos de uma instância. Clique na imagem para ampliar.</p>
+<details><summary>fir_sapling_medium_a_LOD0 &nbsp; · &nbsp; 4600 · 1600 · 519 · 164</summary><a href="screenshots/01_7/gallery/fir_sapling_medium_a_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/fir_sapling_medium_a_LOD0.png" alt="fir_sapling_medium_a_LOD0" loading="lazy"></a></details>
+<details><summary>fir_sapling_medium_b_LOD0 &nbsp; · &nbsp; 4599 · 1600 · 520 · 164</summary><a href="screenshots/01_7/gallery/fir_sapling_medium_b_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/fir_sapling_medium_b_LOD0.png" alt="fir_sapling_medium_b_LOD0" loading="lazy"></a></details>
+<details><summary>fir_sapling_medium_c_LOD0 &nbsp; · &nbsp; 4600 · 1599 · 519 · 163</summary><a href="screenshots/01_7/gallery/fir_sapling_medium_c_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/fir_sapling_medium_c_LOD0.png" alt="fir_sapling_medium_c_LOD0" loading="lazy"></a></details>
+<details><summary>pine_sapling_small_b &nbsp; · &nbsp; 4600 · 1600 · 520 · 163</summary><a href="screenshots/01_7/gallery/pine_sapling_small_b.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/pine_sapling_small_b.png" alt="pine_sapling_small_b" loading="lazy"></a></details>
+<details><summary>pine_sapling_small_a &nbsp; · &nbsp; 4600 · 1600 · 520 · 163</summary><a href="screenshots/01_7/gallery/pine_sapling_small_a.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/pine_sapling_small_a.png" alt="pine_sapling_small_a" loading="lazy"></a></details>
+<details><summary>pine_sapling_small_c &nbsp; · &nbsp; 4600 · 1599 · 520 · 164</summary><a href="screenshots/01_7/gallery/pine_sapling_small_c.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/pine_sapling_small_c.png" alt="pine_sapling_small_c" loading="lazy"></a></details>
+<details><summary>shrub_03_a &nbsp; · &nbsp; 690 · 250 · 86 · 34</summary><a href="screenshots/01_7/gallery/shrub_03_a.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/shrub_03_a.png" alt="shrub_03_a" loading="lazy"></a></details>
+<details><summary>shrub_03_b &nbsp; · &nbsp; 690 · 249 · 86 · 33</summary><a href="screenshots/01_7/gallery/shrub_03_b.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/shrub_03_b.png" alt="shrub_03_b" loading="lazy"></a></details>
+<details><summary>shrub_03_c &nbsp; · &nbsp; 690 · 250 · 86 · 34</summary><a href="screenshots/01_7/gallery/shrub_03_c.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/shrub_03_c.png" alt="shrub_03_c" loading="lazy"></a></details>
+<details><summary>shrub_03_d &nbsp; · &nbsp; 690 · 250 · 86 · 34</summary><a href="screenshots/01_7/gallery/shrub_03_d.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/shrub_03_d.png" alt="shrub_03_d" loading="lazy"></a></details>
+<details><summary>weed_plant_02_a_LOD0 &nbsp; · &nbsp; 690 · 250 · 130 · 16</summary><a href="screenshots/01_7/gallery/weed_plant_02_a_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/weed_plant_02_a_LOD0.png" alt="weed_plant_02_a_LOD0" loading="lazy"></a></details>
+<details><summary>weed_plant_02_b_LOD0 &nbsp; · &nbsp; 690 · 250 · 130 · 12</summary><a href="screenshots/01_7/gallery/weed_plant_02_b_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/weed_plant_02_b_LOD0.png" alt="weed_plant_02_b_LOD0" loading="lazy"></a></details>
+<details><summary>weed_plant_02_c_LOD0 &nbsp; · &nbsp; 690 · 249 · 129 · 10</summary><a href="screenshots/01_7/gallery/weed_plant_02_c_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/weed_plant_02_c_LOD0.png" alt="weed_plant_02_c_LOD0" loading="lazy"></a></details>
+<details><summary>weed_plant_02_d_LOD0 &nbsp; · &nbsp; 690 · 250 · 129 · 10</summary><a href="screenshots/01_7/gallery/weed_plant_02_d_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/weed_plant_02_d_LOD0.png" alt="weed_plant_02_d_LOD0" loading="lazy"></a></details>
+<details><summary>weed_plant_02_e_LOD0 &nbsp; · &nbsp; 690 · 250 · 130 · 12</summary><a href="screenshots/01_7/gallery/weed_plant_02_e_LOD0.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/weed_plant_02_e_LOD0.png" alt="weed_plant_02_e_LOD0" loading="lazy"></a></details>
+<details><summary>rock_07 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_07.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_07.png" alt="rock_07" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock01 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock01.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock01.png" alt="rock_moss_set_01_rock01" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock02 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock02.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock02.png" alt="rock_moss_set_01_rock02" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock03 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock03.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock03.png" alt="rock_moss_set_01_rock03" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock04 &nbsp; · &nbsp; 2599 · 779 · 189 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock04.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock04.png" alt="rock_moss_set_01_rock04" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock05 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock05.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock05.png" alt="rock_moss_set_01_rock05" loading="lazy"></a></details>
+<details><summary>rock_moss_set_01_rock06 &nbsp; · &nbsp; 2600 · 780 · 188 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_01_rock06.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_01_rock06.png" alt="rock_moss_set_01_rock06" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock08 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock08.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock08.png" alt="rock_moss_set_02_rock08" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock09 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock09.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock09.png" alt="rock_moss_set_02_rock09" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock12 &nbsp; · &nbsp; 2599 · 779 · 189 · 51</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock12.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock12.png" alt="rock_moss_set_02_rock12" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock13 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock13.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock13.png" alt="rock_moss_set_02_rock13" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock10 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock10.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock10.png" alt="rock_moss_set_02_rock10" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock11 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock11.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock11.png" alt="rock_moss_set_02_rock11" loading="lazy"></a></details>
+<details><summary>rock_moss_set_02_rock07 &nbsp; · &nbsp; 2600 · 780 · 190 · 52</summary><a href="screenshots/01_7/gallery/rock_moss_set_02_rock07.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/rock_moss_set_02_rock07.png" alt="rock_moss_set_02_rock07" loading="lazy"></a></details>
+<details><summary>leafy_grass &nbsp; · &nbsp; Material 2K</summary><a href="screenshots/01_7/gallery/leafy_grass.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/leafy_grass.png" alt="leafy_grass" loading="lazy"></a></details>
+<details><summary>lichen_rock &nbsp; · &nbsp; Material 2K</summary><a href="screenshots/01_7/gallery/lichen_rock.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/lichen_rock.png" alt="lichen_rock" loading="lazy"></a></details>
+<details><summary>mossy_rock &nbsp; · &nbsp; Material 2K</summary><a href="screenshots/01_7/gallery/mossy_rock.png" target="_blank" rel="noopener"><img src="screenshots/01_7/gallery/mossy_rock.png" alt="mossy_rock" loading="lazy"></a></details>
+</section><footer><span>Capturas reais do projeto · Powered by Poly Haven</span><a href="#screen">Voltar à comparação</a></footer>
+</main>
+<script>
+const names=['Praia inicial','Clareira','Costa da floresta','Colina aberta','Margem do lago','Área da caverna','Área da jangada','Panorama','Solo','Grama','Coníferas','Ao nível da grama','Lago e afloramentos','Bosque']
+const get=id=>document.getElementById(id)
+const folder='screenshots/01_7/'
+const file=(id,version)=>folder+version+'/'+String(id).padStart(2,'0')+'.png'
+const view=get('view'),strip=get('strip')
+function select(i){
+ i=(i+names.length)%names.length
+ view.selectedIndex=i
+ get('source').href=get('before').src=file(i,'before')
+ get('official').href=get('after').src=file(i,'reborn')
+ Array.from(strip.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
+}
+names.forEach((name,i)=>{
+ const label=String(i).padStart(2,'0')+' · '+name
+ view.add(new Option(label,i))
+ const b=document.createElement('button')
+ const img=new Image()
+ img.loading='lazy'
+ img.alt=''
+ img.src=file(i,'reborn')
+ const text=document.createElement('span')
+ text.textContent=label
+ b.append(img,text)
+ b.onclick=()=>select(i)
+ strip.appendChild(b)
+})
+view.onchange=()=>select(view.selectedIndex)
+get('next').onclick=()=>select(view.selectedIndex+1)
+get('prev').onclick=()=>select(view.selectedIndex-1)
+document.querySelector('input').oninput=e=>get('screen').style.setProperty('--pos',e.target.value+'%')
+get('reset').onclick=()=>{
+ const divider=document.querySelector('input')
+ divider.value=50
+ get('screen').style.setProperty('--pos','50%')
+}
+select(12)
+</script>
+</body>
+</html>

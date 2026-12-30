@@ -42,6 +42,12 @@ const NomadeAssets = preload("res://scripts/nomade/assets.gd")
 var nomade_assets: NomadeAssets = NomadeAssets.new()
 var nomade: Island
 var nomade_tree_extra: int = 0
+const Reborn=preload("res://scripts/nomade/reborn.gd")
+var reborn:Reborn
+# Spread the two legacy grass planners over separate frames on the Reborn island.
+# Synchronous refreshes and teleports replace the whole pending plan.
+var nomade_grass_phase:int=0
+var nomade_grass_eye:Vector3
 
 func _ready() -> void:
 	var active: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://generated/active.json"))
@@ -104,6 +110,16 @@ func _ready() -> void:
 	_make_ocean()
 	micrograss.setup(active_path,int(manifest["seed"]))
 	carpet.setup(micrograss)
+	if nomade!=null and nomade_assets.official.ready:
+		var extension:=Reborn.new()
+		if extension.setup(self):
+			extension.name="Reborn"
+			nomade.add_child(extension)
+			reborn=extension
+			reborn.configure()
+		else:
+			extension.free()
+			push_warning("Nômade 01.7 indisponível. Biblioteca 01.6.1 preservada.")
 	ready_ok = true
 	var player: CharacterBody3D = $Explorer
 	player.call("teleport", 0)
@@ -140,11 +156,19 @@ func _make_ocean() -> void:
 func _process(delta: float) -> void:
 	if not ready_ok:
 		return
+	var started: int = Time.get_ticks_usec()
+	var forced:=time_left<=0.
 	time_left -= delta
 	if time_left <= 0:
-		refresh()
+		refresh(not forced and nomade_grass_phase==0)
+		if nomade_grass_phase==0:started=Time.get_ticks_usec()
 		time_left = .22
-	var started: int = Time.get_ticks_usec()
+	elif nomade_grass_phase==2:
+		micrograss.refresh(islands,nomade_grass_eye,quality,vegetation_enabled)
+		nomade_grass_phase=1
+	elif nomade_grass_phase==1:
+		carpet.refresh(islands,nomade_grass_eye,quality,vegetation_enabled)
+		nomade_grass_phase=0
 	for i in range(budget):
 		if queued.is_empty() or (i>0 and Time.get_ticks_usec()-started>8500):
 			break
@@ -155,7 +179,7 @@ func _process(delta: float) -> void:
 		var mesh_node: MeshInstance3D = tile["node"]
 		mesh_node.visible = not island.proxy.visible
 		apply_debug(mesh_node,tile)
-	carpet.process_jobs(started)
+	if nomade_grass_phase==0:carpet.process_jobs(started)
 	# Independent low-priority decoration queue. Terrain and collision jobs always run first.
 	var veg_budget: int = clampi(int(vegetation_library.settings.get("builds_per_frame",1)),1,2)
 	for j in range(veg_budget):
@@ -167,9 +191,10 @@ func _process(delta: float) -> void:
 		if not is_instance_valid(veg_tile["node"]) or int(veg_tile["level"])!=int(veg_job["level"]) or veg_island.proxy.visible:
 			continue
 		veg_island.build_vegetation(veg_tile,bool(veg_job["detail"]))
-	micrograss.process_jobs(started)
+	if nomade_grass_phase<2:micrograss.process_jobs(started)
 
-func refresh() -> void:
+func refresh(stagger_nomade:bool=false) -> void:
+	nomade_grass_phase=0
 	var player: Node3D = $Explorer
 	var p: Vector3 = player.global_position
 	queued.clear()
@@ -216,7 +241,12 @@ func refresh() -> void:
 				var mi: MeshInstance3D = t["node"]
 				mi.visible = complete
 	queued.sort_custom(func(a: Dictionary,b: Dictionary) -> bool: return float(a["priority"])>float(b["priority"]))
+	if reborn:reborn.refresh(nomade.to_local(p))
 	refresh_vegetation()
+	if stagger_nomade and reborn and reborn.grass.visible and nomade.distance_to_box(nomade.to_local(p),nomade.bounds)<100.:
+		nomade_grass_eye=p
+		nomade_grass_phase=2
+		return
 	micrograss.refresh(islands,p,quality,vegetation_enabled)
 	carpet.refresh(islands,p,quality,vegetation_enabled)
 
@@ -232,7 +262,7 @@ func refresh_vegetation() -> void:
 				if str(tile["decor_key"])!="":
 					island.clear_vegetation(tile)
 		return
-	if nomade!=null and nomade_assets.official.ready and nomade_assets.uses("trees") and not nomade.proxy.visible:
+	if nomade!=null and not nomade_assets.reborn_active and nomade_assets.official.ready and nomade_assets.uses("trees") and not nomade.proxy.visible:
 		nomade_tree_extra=nomade_assets.plan_forest(nomade.tiles,nomade.vegetation_index,nomade.vegetation_data,nomade.to_local($Explorer.global_position))
 	var cfg: Dictionary = vegetation_library.settings
 	var mul: float = [0.65,1.0,1.18,1.35,0.7][quality]
@@ -372,6 +402,9 @@ func refresh_nomade_visual() -> bool:
 	if nomade==null or not nomade_assets.ok:
 		return false
 	nomade_assets.update_quality()
+	if reborn:
+		reborn.version_key=""
+		reborn.refresh(nomade.to_local($Explorer.global_position))
 	nomade.surface_material=nomade_assets.terrain_mat if nomade_assets.uses("soil") else nomade.original_surface
 	nomade.proxy.material_override=nomade.surface_material
 	for tile: Dictionary in nomade.tiles:

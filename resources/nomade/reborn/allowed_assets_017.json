@@ -1,0 +1,49 @@
+{
+  "version": "01.7",
+  "island": "nomade",
+  "base_sha256": "a7d3ac531aad1b72cfaa4c97ea9b4f9f82e1d0a116e1d897045ac7fba16d51bd",
+  "inherited": [
+    "Grass004",
+    "Ground078",
+    "Ground110",
+    "pine_tree_01",
+    "fir_tree_01",
+    "pine_sapling_medium",
+    "grass_bermuda_01",
+    "grass_medium_01",
+    "grass_medium_02",
+    "moss_01",
+    "dandelion_01",
+    "flower_heliophila",
+    "flower_empodium",
+    "fern_02",
+    "shrub_01",
+    "pine_roots",
+    "tree_stump_01"
+  ],
+  "additional": {
+    "fir_sapling_medium": "tree",
+    "pine_sapling_small": "tree",
+    "shrub_03": "plant",
+    "weed_plant_02": "plant",
+    "rock_07": "rock",
+    "rock_moss_set_01": "rock",
+    "rock_moss_set_02": "rock",
+    "leafy_grass": "surface",
+    "lichen_rock": "surface",
+    "mossy_rock": "surface"
+  },
+  "sources": {
+    "fir_sapling_medium_2k.zip": "c3aadd0d717a5222b54c835003d56b203272212c3723d3792c14f25314bf44d4",
+    "leafy_grass_2k.zip": "926a6fbed811c1fbff6c8ef30fc3ae16d785dee6f8b8e16e8f23108527d28233",
+    "lichen_rock_2k.zip": "88550d4fa82c7c62c8a7e79d5d1287d38a801d2f0dcc7af7a7388eb67f8e7314",
+    "mossy_rock_2k.zip": "7b625ee2df51f1850596f760b088042071d49484638270c6fed8981f4be7e53d",
+    "pine_sapling_small_2k.zip": "63ece23fe04ba19561f8a8a3343dbd61b7aac5dfd0b9a8b6cfa8c151cb4c6463",
+    "rock_07_2k.zip": "382d7c9990cc99d0ce054e9ed9cee4fe44388a555d718a487a679d1697ae904e",
+    "rock_moss_set_01_2k.blend.zip": "0cf91213da16f406236562a5ab69a1c9072a6c7a52829f240abbdca500e85f44",
+    "rock_moss_set_01_2k.zip": "b17976bc380b00e993d651e335d943769227f7dfd161c3526484d9048ea743df",
+    "rock_moss_set_02_2k.blend.zip": "874cf5967ace60b260b50614e98233fe8e2d488704631929cd40ea6d5373ed7d",
+    "shrub_03_2k.zip": "e6dcf3e8eeb1b2ce00aedb3fe2de4ed4e0371e400367bcc3a90655e306862868",
+    "weed_plant_02_2k.zip": "d6d05a9f3e3bb6ca83c0e782aaa8ce0802d846cded5cc2e7da7924ada8443ae5"
+  }
+}

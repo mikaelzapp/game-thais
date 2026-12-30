@@ -109,3 +109,27 @@ benchmark.log e benchmark.jsonl passaram no verificador de matriz, duração, c�
 A cópia sem .godot importou e passou em Forward+ com os 14 modelos, 381 contatos e controles nas 15 ilhas. Um teste isolado de hash divergente desativou o banco 3D e manteve o PBR e os modelos 01.6. Manifesto da cópia restaurado. Logs clean_import.log, clean_runtime.log e fallback.log. Links internos e contagens do inventário conferidos.
 
 Conferência após o fechamento do ZIP em docs/01_6_1/package.log. Os 1.217 arquivos passaram por CRC e comparação SHA-256 com a origem. Tamanho de 2.044.658.811 bytes. SHA-256 do pacote 47447817017c75429eb436cd46afff66b9da70265a48b25888693c0ccfa6aaff.
+
+## 01.7 · CP01 · auditoria e processamento · 2026-12-29 22:13
+
+docs/01_7/inventory.json registra 1.366.454.012 bytes, dependências, CRC, SHA-256, materiais e variantes. blender01.log confirma os quatro LODs. Teste gráfico pendente. Git não rastreava os ZIPs. Nenhuma aquisição externa.
+
+## 01.7 · CP02 · terreno e biblioteca · 2026-12-29 22:19
+
+before.log e before.jsonl registram câmeras e FPS da referência. bake01.log inclui a contagem de 163 árvores de 18 a 28 m. import01.log e import02.log registram a importação dos recursos. Ainda falta a avaliação visual da variante.
+
+## 01.7 · CP03 · integração e inspeção gráfica · 2026-12-29 22:23
+
+runtime01.log registrou 17.004 contatos, 1.346 amostras adicionais de grama, consultas físicas nas 1.271 árvores e 1.573 pedras e varredura real do personagem contra o tronco. 15 ilhas de controle e 24 combinações de terreno. Zero falhas. preview02.log tem sete vistas gráficas após os ajustes.
+
+## 01.7 · CP04 · revisão de LOD e validação · 2026-12-29 22:55
+
+Importação limpa e sessão gráfica sem cache passaram. Falha provocada no hash em cópia isolada desativou a extensão e preservou a biblioteca 01.6.1. Mantidos os 177 arquivos de generated e project.godot. A física testou as 17.004 âncoras de objetos, 1.288 raízes de grama e todas as 2.844 colisões da extensão. A verificação offline conferiu os 896.825 tufos. 14 pares de vistas e 119 vistas de galeria confirmados.
+
+## 01.7 · CP05 · carregamento em movimento · 2026-12-29 23:01
+
+Na segunda passagem com 01.7, p99 de 16,78 ms, média de 137,7 FPS e máximo de 19,50 ms. O primeiro p99 foi de 33,76 ms. Uma amostra por configuração. Registros em docs/01_7/route_pre.jsonl e route.jsonl, com filas drenadas ao final.
+
+## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
+
+Godot 4.8 Forward+ sem falhas nas duas bibliotecas após o ajuste. Passaram 25 testes unitários, seis suítes headless, 15 controles de isolamento, 24 combinações de terreno e o teste Node do painel. Em 1080p médio, 135,0 a 260,0 FPS em quatro câmeras e 137,7 FPS no percurso de 14,7 s. A média caiu de 17,7% a 29,1% nas vistas estáticas e de 228,5 para 137,7 FPS em voo. Registros em docs/01_7/validation.txt, route.jsonl, before.jsonl e reborn.jsonl.

@@ -1,0 +1,1413 @@
+{
+  "archives": [
+    {
+      "id": "fir_sapling_medium",
+      "archive": "fir_sapling_medium_2k.zip",
+      "bytes": 382749423,
+      "sha256": "c3aadd0d717a5222b54c835003d56b203272212c3723d3792c14f25314bf44d4",
+      "files": {
+        "fir_sapling_medium_2k.blend": {
+          "size": 41801517,
+          "crc": "bcc1842a"
+        },
+        "fir_sapling_medium_2k.gltf": {
+          "size": 17059,
+          "crc": "20d24251"
+        },
+        "fir_sapling_medium.bin": {
+          "size": 74159400,
+          "crc": "474dce83"
+        },
+        "fir_sapling_medium_2k.fbx": {
+          "size": 51632572,
+          "crc": "948cf5de"
+        },
+        "fir_sapling_medium_2k.usdc": {
+          "size": 94603223,
+          "crc": "de6064df"
+        },
+        "textures/fir_sapling_medium_branches_arm_2k.exr": {
+          "size": 4850655,
+          "crc": "ad559d32"
+        },
+        "textures/fir_sapling_medium_branches_arm_2k.jpg": {
+          "size": 2783615,
+          "crc": "03e01fe7"
+        },
+        "textures/fir_sapling_medium_branches_arm_2k.png": {
+          "size": 16848020,
+          "crc": "f1c34f9c"
+        },
+        "textures/fir_sapling_medium_twigs_arm_2k.exr": {
+          "size": 2307204,
+          "crc": "e0494f18"
+        },
+        "textures/fir_sapling_medium_twigs_arm_2k.jpg": {
+          "size": 1271524,
+          "crc": "c94f49d8"
+        },
+        "textures/fir_sapling_medium_twigs_arm_2k.png": {
+          "size": 6371083,
+          "crc": "e3003655"
+        },
+        "textures/fir_sapling_medium_branches_diff_2k.exr": {
+          "size": 4378043,
+          "crc": "90c4a85a"
+        },
+        "textures/fir_sapling_medium_branches_diff_2k.jpg": {
+          "size": 2839282,
+          "crc": "27528bb0"
+        },
+        "textures/fir_sapling_medium_branches_diff_2k.png": {
+          "size": 22203773,
+          "crc": "135462ea"
+        },
+        "textures/fir_sapling_medium_branches_nor_gl_2k.exr": {
+          "size": 7831210,
+          "crc": "4a68f99e"
+        },
+        "textures/fir_sapling_medium_branches_nor_gl_2k.jpg": {
+          "size": 3920997,
+          "crc": "4b54b3e6"
+        },
+        "textures/fir_sapling_medium_branches_nor_gl_2k.png": {
+          "size": 22422527,
+          "crc": "fdf31bba"
+        },
+        "textures/fir_sapling_medium_twigs_alpha_2k.exr": {
+          "size": 985187,
+          "crc": "65cd151b"
+        },
+        "textures/fir_sapling_medium_twigs_alpha_2k.jpg": {
+          "size": 798315,
+          "crc": "3531aba3"
+        },
+        "textures/fir_sapling_medium_twigs_alpha_2k.png": {
+          "size": 996187,
+          "crc": "55859cd4"
+        },
+        "textures/fir_sapling_medium_twigs_diff_2k.exr": {
+          "size": 2567346,
+          "crc": "93733130"
+        },
+        "textures/fir_sapling_medium_twigs_diff_2k.jpg": {
+          "size": 908300,
+          "crc": "6d0ae07d"
+        },
+        "textures/fir_sapling_medium_twigs_diff_2k.png": {
+          "size": 5625379,
+          "crc": "ccfe44dc"
+        },
+        "textures/fir_sapling_medium_twigs_nor_gl_2k.exr": {
+          "size": 3360839,
+          "crc": "b3226fe5"
+        },
+        "textures/fir_sapling_medium_twigs_nor_gl_2k.jpg": {
+          "size": 1611490,
+          "crc": "a284e83f"
+        },
+        "textures/fir_sapling_medium_twigs_nor_gl_2k.png": {
+          "size": 5650048,
+          "crc": "3d0bbf20"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/fir_sapling_medium_branches_diff_2k.exr",
+          "textures/fir_sapling_medium_branches_diff_2k.jpg",
+          "textures/fir_sapling_medium_branches_diff_2k.png",
+          "textures/fir_sapling_medium_twigs_diff_2k.exr",
+          "textures/fir_sapling_medium_twigs_diff_2k.jpg",
+          "textures/fir_sapling_medium_twigs_diff_2k.png"
+        ],
+        "normal OpenGL": [
+          "textures/fir_sapling_medium_branches_nor_gl_2k.exr",
+          "textures/fir_sapling_medium_branches_nor_gl_2k.jpg",
+          "textures/fir_sapling_medium_branches_nor_gl_2k.png",
+          "textures/fir_sapling_medium_twigs_nor_gl_2k.exr",
+          "textures/fir_sapling_medium_twigs_nor_gl_2k.jpg",
+          "textures/fir_sapling_medium_twigs_nor_gl_2k.png"
+        ],
+        "normal DirectX": [],
+        "roughness": [],
+        "opacity": [
+          "textures/fir_sapling_medium_twigs_alpha_2k.exr",
+          "textures/fir_sapling_medium_twigs_alpha_2k.jpg",
+          "textures/fir_sapling_medium_twigs_alpha_2k.png"
+        ],
+        "mask": [],
+        "ambient occlusion": [],
+        "AO + roughness + metallic": [
+          "textures/fir_sapling_medium_branches_arm_2k.exr",
+          "textures/fir_sapling_medium_branches_arm_2k.jpg",
+          "textures/fir_sapling_medium_branches_arm_2k.png",
+          "textures/fir_sapling_medium_twigs_arm_2k.exr",
+          "textures/fir_sapling_medium_twigs_arm_2k.jpg",
+          "textures/fir_sapling_medium_twigs_arm_2k.png"
+        ],
+        "displacement": []
+      },
+      "variants": [
+        "fir_sapling_medium_a_LOD0",
+        "fir_sapling_medium_b_LOD0",
+        "fir_sapling_medium_c_LOD0"
+      ],
+      "materials": [
+        "fir_sapling_medium_branches",
+        "fir_sapling_medium_twigs",
+        "fir_sapling_medium_branches_dead"
+      ],
+      "gltf_dependencies": [
+        "fir_sapling_medium.bin",
+        "textures/fir_sapling_medium_branches_nor_gl_2k.jpg",
+        "textures/fir_sapling_medium_branches_diff_2k.jpg",
+        "textures/fir_sapling_medium_branches_arm_2k.jpg",
+        "textures/fir_sapling_medium_twigs_nor_gl_2k.jpg",
+        "textures/fir_sapling_medium_twigs_diff_2k.jpg",
+        "textures/fir_sapling_medium_twigs_arm_2k.jpg"
+      ],
+      "replace_with_png": [],
+      "selected": true
+    },
+    {
+      "id": "leafy_grass",
+      "archive": "leafy_grass_2k.zip",
+      "bytes": 210310442,
+      "sha256": "926a6fbed811c1fbff6c8ef30fc3ae16d785dee6f8b8e16e8f23108527d28233",
+      "files": {
+        "leafy_grass_2k.blend": {
+          "size": 236490,
+          "crc": "cba73bc0"
+        },
+        "leafy_grass_2k.gltf": {
+          "size": 2773,
+          "crc": "efa61b6f"
+        },
+        "leafy_grass.bin": {
+          "size": 2370420,
+          "crc": "4fdee161"
+        },
+        "leafy_grass_2k.mtlx": {
+          "size": 4690,
+          "crc": "3b1b0d2a"
+        },
+        "textures/leafy_grass_ao_2k.exr": {
+          "size": 5599397,
+          "crc": "fcdb7ad7"
+        },
+        "textures/leafy_grass_ao_2k.jpg": {
+          "size": 4175463,
+          "crc": "a503e8b7"
+        },
+        "textures/leafy_grass_ao_2k.png": {
+          "size": 8021143,
+          "crc": "9d5f15ae"
+        },
+        "textures/leafy_grass_arm_2k.exr": {
+          "size": 7992359,
+          "crc": "4c8b528b"
+        },
+        "textures/leafy_grass_arm_2k.jpg": {
+          "size": 4116600,
+          "crc": "b3faabc5"
+        },
+        "textures/leafy_grass_arm_2k.png": {
+          "size": 18216000,
+          "crc": "98af0148"
+        },
+        "textures/leafy_grass_diff_2k.exr": {
+          "size": 8650098,
+          "crc": "4018076f"
+        },
+        "textures/leafy_grass_diff_2k.jpg": {
+          "size": 4766204,
+          "crc": "5dcf092c"
+        },
+        "textures/leafy_grass_diff_2k.png": {
+          "size": 23606854,
+          "crc": "d87438a0"
+        },
+        "textures/leafy_grass_disp_2k.exr": {
+          "size": 5144853,
+          "crc": "a5e5950b"
+        },
+        "textures/leafy_grass_disp_2k.jpg": {
+          "size": 2545281,
+          "crc": "b2eb6f42"
+        },
+        "textures/leafy_grass_disp_2k.png": {
+          "size": 7311977,
+          "crc": "835dd230"
+        },
+        "textures/leafy_grass_mask_2k.png": {
+          "size": 9464431,
+          "crc": "e6aa7127"
+        },
+        "textures/leafy_grass_nor_dx_2k.exr": {
+          "size": 11226074,
+          "crc": "bbb91614"
+        },
+        "textures/leafy_grass_nor_dx_2k.jpg": {
+          "size": 6049495,
+          "crc": "53df9e0b"
+        },
+        "textures/leafy_grass_nor_dx_2k.png": {
+          "size": 24429834,
+          "crc": "79623248"
+        },
+        "textures/leafy_grass_nor_gl_2k.exr": {
+          "size": 11223879,
+          "crc": "6c719a82"
+        },
+        "textures/leafy_grass_nor_gl_2k.jpg": {
+          "size": 6047262,
+          "crc": "82ba46df"
+        },
+        "textures/leafy_grass_nor_gl_2k.png": {
+          "size": 24430051,
+          "crc": "92ee4a27"
+        },
+        "textures/leafy_grass_rough_2k.exr": {
+          "size": 2436837,
+          "crc": "7e402690"
+        },
+        "textures/leafy_grass_rough_2k.jpg": {
+          "size": 2274652,
+          "crc": "ee0af6d3"
+        },
+        "textures/leafy_grass_rough_2k.png": {
+          "size": 9963345,
+          "crc": "ad34575d"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/leafy_grass_diff_2k.exr",
+          "textures/leafy_grass_diff_2k.jpg",
+          "textures/leafy_grass_diff_2k.png"
+        ],
+        "normal OpenGL": [
+          "textures/leafy_grass_nor_gl_2k.exr",
+          "textures/leafy_grass_nor_gl_2k.jpg",
+          "textures/leafy_grass_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/leafy_grass_nor_dx_2k.exr",
+          "textures/leafy_grass_nor_dx_2k.jpg",
+          "textures/leafy_grass_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/leafy_grass_rough_2k.exr",
+          "textures/leafy_grass_rough_2k.jpg",
+          "textures/leafy_grass_rough_2k.png"
+        ],
+        "opacity": [],
+        "mask": [
+          "textures/leafy_grass_mask_2k.png"
+        ],
+        "ambient occlusion": [
+          "textures/leafy_grass_ao_2k.exr",
+          "textures/leafy_grass_ao_2k.jpg",
+          "textures/leafy_grass_ao_2k.png"
+        ],
+        "AO + roughness + metallic": [
+          "textures/leafy_grass_arm_2k.exr",
+          "textures/leafy_grass_arm_2k.jpg",
+          "textures/leafy_grass_arm_2k.png"
+        ],
+        "displacement": [
+          "textures/leafy_grass_disp_2k.exr",
+          "textures/leafy_grass_disp_2k.jpg",
+          "textures/leafy_grass_disp_2k.png"
+        ]
+      },
+      "variants": [
+        "sphere_gltf"
+      ],
+      "materials": [
+        "leafy_grass"
+      ],
+      "gltf_dependencies": [
+        "leafy_grass.bin",
+        "textures/leafy_grass_nor_gl_2k.jpg",
+        "textures/leafy_grass_diff_2k.jpg",
+        "textures/leafy_grass_arm_2k.jpg"
+      ],
+      "replace_with_png": [],
+      "selected": true
+    },
+    {
+      "id": "lichen_rock",
+      "archive": "lichen_rock_2k.zip",
+      "bytes": 178688268,
+      "sha256": "88550d4fa82c7c62c8a7e79d5d1287d38a801d2f0dcc7af7a7388eb67f8e7314",
+      "files": {
+        "lichen_rock_2k.blend": {
+          "size": 216289,
+          "crc": "d681136a"
+        },
+        "lichen_rock_2k.gltf": {
+          "size": 2773,
+          "crc": "bc963204"
+        },
+        "lichen_rock.bin": {
+          "size": 2369460,
+          "crc": "5b8d0cbd"
+        },
+        "lichen_rock_2k.mtlx": {
+          "size": 4690,
+          "crc": "64529298"
+        },
+        "textures/lichen_rock_ao_2k.exr": {
+          "size": 2600939,
+          "crc": "7d3b141e"
+        },
+        "textures/lichen_rock_ao_2k.jpg": {
+          "size": 2565114,
+          "crc": "3d919ca2"
+        },
+        "textures/lichen_rock_ao_2k.png": {
+          "size": 10047863,
+          "crc": "be5d8a80"
+        },
+        "textures/lichen_rock_arm_2k.exr": {
+          "size": 5428507,
+          "crc": "d1119714"
+        },
+        "textures/lichen_rock_arm_2k.jpg": {
+          "size": 2978561,
+          "crc": "0ebfe287"
+        },
+        "textures/lichen_rock_arm_2k.png": {
+          "size": 16927942,
+          "crc": "5671b6fd"
+        },
+        "textures/lichen_rock_diff_2k.exr": {
+          "size": 8034670,
+          "crc": "a6ec1ebf"
+        },
+        "textures/lichen_rock_diff_2k.jpg": {
+          "size": 4010129,
+          "crc": "8efa8648"
+        },
+        "textures/lichen_rock_diff_2k.png": {
+          "size": 23043877,
+          "crc": "cc31f9eb"
+        },
+        "textures/lichen_rock_disp_2k.exr": {
+          "size": 1087453,
+          "crc": "60f969bd"
+        },
+        "textures/lichen_rock_disp_2k.jpg": {
+          "size": 961417,
+          "crc": "c5b2a476"
+        },
+        "textures/lichen_rock_disp_2k.png": {
+          "size": 8270841,
+          "crc": "ad9f9fad"
+        },
+        "textures/lichen_rock_nor_dx_2k.exr": {
+          "size": 9738453,
+          "crc": "a944aef8"
+        },
+        "textures/lichen_rock_nor_dx_2k.jpg": {
+          "size": 4858346,
+          "crc": "187e5eb4"
+        },
+        "textures/lichen_rock_nor_dx_2k.png": {
+          "size": 23458769,
+          "crc": "cec094d4"
+        },
+        "textures/lichen_rock_nor_gl_2k.exr": {
+          "size": 9707780,
+          "crc": "31447704"
+        },
+        "textures/lichen_rock_nor_gl_2k.jpg": {
+          "size": 4844348,
+          "crc": "1f7e027e"
+        },
+        "textures/lichen_rock_nor_gl_2k.png": {
+          "size": 23459775,
+          "crc": "cab889ff"
+        },
+        "textures/lichen_rock_rough_2k.exr": {
+          "size": 2152625,
+          "crc": "8152a18c"
+        },
+        "textures/lichen_rock_rough_2k.jpg": {
+          "size": 2108970,
+          "crc": "58733073"
+        },
+        "textures/lichen_rock_rough_2k.png": {
+          "size": 9804853,
+          "crc": "d191dd61"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/lichen_rock_diff_2k.exr",
+          "textures/lichen_rock_diff_2k.jpg",
+          "textures/lichen_rock_diff_2k.png"
+        ],
+        "normal OpenGL": [
+          "textures/lichen_rock_nor_gl_2k.exr",
+          "textures/lichen_rock_nor_gl_2k.jpg",
+          "textures/lichen_rock_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/lichen_rock_nor_dx_2k.exr",
+          "textures/lichen_rock_nor_dx_2k.jpg",
+          "textures/lichen_rock_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/lichen_rock_rough_2k.exr",
+          "textures/lichen_rock_rough_2k.jpg",
+          "textures/lichen_rock_rough_2k.png"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/lichen_rock_ao_2k.exr",
+          "textures/lichen_rock_ao_2k.jpg",
+          "textures/lichen_rock_ao_2k.png"
+        ],
+        "AO + roughness + metallic": [
+          "textures/lichen_rock_arm_2k.exr",
+          "textures/lichen_rock_arm_2k.jpg",
+          "textures/lichen_rock_arm_2k.png"
+        ],
+        "displacement": [
+          "textures/lichen_rock_disp_2k.exr",
+          "textures/lichen_rock_disp_2k.jpg",
+          "textures/lichen_rock_disp_2k.png"
+        ]
+      },
+      "variants": [
+        "sphere_gltf"
+      ],
+      "materials": [
+        "lichen_rock"
+      ],
+      "gltf_dependencies": [
+        "lichen_rock.bin",
+        "textures/lichen_rock_nor_gl_2k.jpg",
+        "textures/lichen_rock_diff_2k.jpg",
+        "textures/lichen_rock_arm_2k.jpg"
+      ],
+      "replace_with_png": [],
+      "selected": true
+    },
+    {
+      "id": "mossy_rock",
+      "archive": "mossy_rock_2k.zip",
+      "bytes": 111271425,
+      "sha256": "7b625ee2df51f1850596f760b088042071d49484638270c6fed8981f4be7e53d",
+      "files": {
+        "mossy_rock_2k.blend": {
+          "size": 216378,
+          "crc": "c0ec7a5f"
+        },
+        "mossy_rock_2k.gltf": {
+          "size": 2680,
+          "crc": "5d7a3273"
+        },
+        "mossy_rock.bin": {
+          "size": 2369268,
+          "crc": "c9224f07"
+        },
+        "textures/mossy_rock_diff_2k.jpg": {
+          "size": 4535360,
+          "crc": "ad63918f"
+        },
+        "textures/mossy_rock_disp_2k.png": {
+          "size": 6906485,
+          "crc": "e26b89e3"
+        },
+        "textures/mossy_rock_nor_dx_2k.png": {
+          "size": 8715119,
+          "crc": "dce750cb"
+        },
+        "textures/mossy_rock_nor_gl_2k.png": {
+          "size": 8716359,
+          "crc": "e14b5eda"
+        },
+        "textures/mossy_rock_rough_2k.png": {
+          "size": 3022971,
+          "crc": "7d7ce1d5"
+        },
+        "textures/mossy_rock_disp_2k.exr": {
+          "size": 594714,
+          "crc": "81b98155"
+        },
+        "textures/mossy_rock_disp_2k.jpg": {
+          "size": 644550,
+          "crc": "2acbeac5"
+        },
+        "textures/mossy_rock_nor_dx_2k.exr": {
+          "size": 8480449,
+          "crc": "d2602c1c"
+        },
+        "textures/mossy_rock_nor_dx_2k.jpg": {
+          "size": 4030316,
+          "crc": "0d7cd0df"
+        },
+        "textures/mossy_rock_nor_gl_2k.exr": {
+          "size": 8438817,
+          "crc": "d8fed753"
+        },
+        "textures/mossy_rock_nor_gl_2k.jpg": {
+          "size": 4033031,
+          "crc": "77d2351d"
+        },
+        "textures/mossy_rock_rough_2k.exr": {
+          "size": 4296199,
+          "crc": "9ba7ded1"
+        },
+        "textures/mossy_rock_rough_2k.jpg": {
+          "size": 3205806,
+          "crc": "aa7cb4ef"
+        },
+        "textures/mossy_rock_ao_2k.exr": {
+          "size": 2359351,
+          "crc": "cd4dfe46"
+        },
+        "textures/mossy_rock_ao_2k.jpg": {
+          "size": 2253517,
+          "crc": "a17cedaf"
+        },
+        "textures/mossy_rock_ao_2k.png": {
+          "size": 3561661,
+          "crc": "e21412e7"
+        },
+        "textures/mossy_rock_arm_2k.exr": {
+          "size": 7550021,
+          "crc": "976a340e"
+        },
+        "textures/mossy_rock_arm_2k.png": {
+          "size": 6584312,
+          "crc": "10aefdc3"
+        },
+        "textures/mossy_rock_arm_2k.jpg": {
+          "size": 3799947,
+          "crc": "2a6fb659"
+        },
+        "textures/mossy_rock_diff_2k.png": {
+          "size": 9204163,
+          "crc": "6bc2bf74"
+        },
+        "textures/mossy_rock_diff_2k.exr": {
+          "size": 7741500,
+          "crc": "82a95595"
+        },
+        "mossy_rock_2k.mtlx": {
+          "size": 4677,
+          "crc": "3195dcec"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/mossy_rock_diff_2k.jpg",
+          "textures/mossy_rock_diff_2k.png",
+          "textures/mossy_rock_diff_2k.exr"
+        ],
+        "normal OpenGL": [
+          "textures/mossy_rock_nor_gl_2k.png",
+          "textures/mossy_rock_nor_gl_2k.exr",
+          "textures/mossy_rock_nor_gl_2k.jpg"
+        ],
+        "normal DirectX": [
+          "textures/mossy_rock_nor_dx_2k.png",
+          "textures/mossy_rock_nor_dx_2k.exr",
+          "textures/mossy_rock_nor_dx_2k.jpg"
+        ],
+        "roughness": [
+          "textures/mossy_rock_rough_2k.png",
+          "textures/mossy_rock_rough_2k.exr",
+          "textures/mossy_rock_rough_2k.jpg"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/mossy_rock_ao_2k.exr",
+          "textures/mossy_rock_ao_2k.jpg",
+          "textures/mossy_rock_ao_2k.png"
+        ],
+        "AO + roughness + metallic": [
+          "textures/mossy_rock_arm_2k.exr",
+          "textures/mossy_rock_arm_2k.png",
+          "textures/mossy_rock_arm_2k.jpg"
+        ],
+        "displacement": [
+          "textures/mossy_rock_disp_2k.png",
+          "textures/mossy_rock_disp_2k.exr",
+          "textures/mossy_rock_disp_2k.jpg"
+        ]
+      },
+      "variants": [
+        "sphere_gltf"
+      ],
+      "materials": [
+        "mossy_rock"
+      ],
+      "gltf_dependencies": [
+        "mossy_rock.bin",
+        "textures/mossy_rock_nor_gl_2k.jpg",
+        "textures/mossy_rock_diff_2k.jpg",
+        "textures/mossy_rock_rough_2k.jpg"
+      ],
+      "replace_with_png": [],
+      "selected": true
+    },
+    {
+      "id": "pine_sapling_small",
+      "archive": "pine_sapling_small_2k.zip",
+      "bytes": 194535379,
+      "sha256": "63ece23fe04ba19561f8a8a3343dbd61b7aac5dfd0b9a8b6cfa8c151cb4c6463",
+      "files": {
+        "pine_sapling_small_2k.blend": {
+          "size": 11966664,
+          "crc": "9568fe49"
+        },
+        "pine_sapling_small_2k.gltf": {
+          "size": 11442,
+          "crc": "b6e598dc"
+        },
+        "pine_sapling_small.bin": {
+          "size": 17771796,
+          "crc": "690ef78d"
+        },
+        "pine_sapling_small_2k.fbx": {
+          "size": 16125980,
+          "crc": "45ca64d7"
+        },
+        "pine_sapling_small_2k.usdc": {
+          "size": 26001708,
+          "crc": "c24600e9"
+        },
+        "textures/pine_sapling_small_bark_arm_2k.exr": {
+          "size": 5478635,
+          "crc": "dc19b669"
+        },
+        "textures/pine_sapling_small_bark_arm_2k.jpg": {
+          "size": 2941366,
+          "crc": "506cfe2c"
+        },
+        "textures/pine_sapling_small_bark_arm_2k.png": {
+          "size": 17056826,
+          "crc": "3001c90d"
+        },
+        "textures/pine_sapling_small_bark_diff_2k.exr": {
+          "size": 4141347,
+          "crc": "62e44b40"
+        },
+        "textures/pine_sapling_small_bark_diff_2k.jpg": {
+          "size": 2700448,
+          "crc": "dee67daf"
+        },
+        "textures/pine_sapling_small_bark_diff_2k.png": {
+          "size": 21914708,
+          "crc": "ab3a6f87"
+        },
+        "textures/pine_sapling_small_bark_nor_gl_2k.exr": {
+          "size": 6715493,
+          "crc": "c4c9dd05"
+        },
+        "textures/pine_sapling_small_bark_nor_gl_2k.jpg": {
+          "size": 3373886,
+          "crc": "f79d1a3a"
+        },
+        "textures/pine_sapling_small_bark_nor_gl_2k.png": {
+          "size": 21747048,
+          "crc": "d79964ac"
+        },
+        "textures/pine_sapling_small_twig_alpha_2k.exr": {
+          "size": 340291,
+          "crc": "7e6f4f3a"
+        },
+        "textures/pine_sapling_small_twig_alpha_2k.jpg": {
+          "size": 309956,
+          "crc": "6dba8fb3"
+        },
+        "textures/pine_sapling_small_twig_alpha_2k.png": {
+          "size": 334535,
+          "crc": "129731da"
+        },
+        "textures/pine_sapling_small_twig_arm_2k.exr": {
+          "size": 2607389,
+          "crc": "76e408c4"
+        },
+        "textures/pine_sapling_small_twig_arm_2k.jpg": {
+          "size": 1251644,
+          "crc": "e0a0f23f"
+        },
+        "textures/pine_sapling_small_twig_arm_2k.png": {
+          "size": 3391132,
+          "crc": "377083e2"
+        },
+        "textures/pine_sapling_small_twig_diff_2k.exr": {
+          "size": 2562004,
+          "crc": "c9981201"
+        },
+        "textures/pine_sapling_small_twig_diff_2k.jpg": {
+          "size": 1542464,
+          "crc": "fe57491b"
+        },
+        "textures/pine_sapling_small_twig_diff_2k.png": {
+          "size": 7495830,
+          "crc": "c501eea9"
+        },
+        "textures/pine_sapling_small_twig_mask_2k.exr": {
+          "size": 323580,
+          "crc": "9935dec7"
+        },
+        "textures/pine_sapling_small_twig_mask_2k.jpg": {
+          "size": 286093,
+          "crc": "11f854d5"
+        },
+        "textures/pine_sapling_small_twig_mask_2k.png": {
+          "size": 318955,
+          "crc": "14d1b4bb"
+        },
+        "textures/pine_sapling_small_twig_nor_gl_2k.exr": {
+          "size": 5268108,
+          "crc": "2c29eda2"
+        },
+        "textures/pine_sapling_small_twig_nor_gl_2k.jpg": {
+          "size": 2557993,
+          "crc": "264ceec3"
+        },
+        "textures/pine_sapling_small_twig_nor_gl_2k.png": {
+          "size": 7992986,
+          "crc": "f7bcaf1a"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/pine_sapling_small_bark_diff_2k.exr",
+          "textures/pine_sapling_small_bark_diff_2k.jpg",
+          "textures/pine_sapling_small_bark_diff_2k.png",
+          "textures/pine_sapling_small_twig_diff_2k.exr",
+          "textures/pine_sapling_small_twig_diff_2k.jpg",
+          "textures/pine_sapling_small_twig_diff_2k.png"
+        ],
+        "normal OpenGL": [
+          "textures/pine_sapling_small_bark_nor_gl_2k.exr",
+          "textures/pine_sapling_small_bark_nor_gl_2k.jpg",
+          "textures/pine_sapling_small_bark_nor_gl_2k.png",
+          "textures/pine_sapling_small_twig_nor_gl_2k.exr",
+          "textures/pine_sapling_small_twig_nor_gl_2k.jpg",
+          "textures/pine_sapling_small_twig_nor_gl_2k.png"
+        ],
+        "normal DirectX": [],
+        "roughness": [],
+        "opacity": [
+          "textures/pine_sapling_small_twig_alpha_2k.exr",
+          "textures/pine_sapling_small_twig_alpha_2k.jpg",
+          "textures/pine_sapling_small_twig_alpha_2k.png"
+        ],
+        "mask": [
+          "textures/pine_sapling_small_twig_mask_2k.exr",
+          "textures/pine_sapling_small_twig_mask_2k.jpg",
+          "textures/pine_sapling_small_twig_mask_2k.png"
+        ],
+        "ambient occlusion": [],
+        "AO + roughness + metallic": [
+          "textures/pine_sapling_small_bark_arm_2k.exr",
+          "textures/pine_sapling_small_bark_arm_2k.jpg",
+          "textures/pine_sapling_small_bark_arm_2k.png",
+          "textures/pine_sapling_small_twig_arm_2k.exr",
+          "textures/pine_sapling_small_twig_arm_2k.jpg",
+          "textures/pine_sapling_small_twig_arm_2k.png"
+        ],
+        "displacement": []
+      },
+      "variants": [
+        "pine_sapling_small_b",
+        "pine_sapling_small_a",
+        "pine_sapling_small_c"
+      ],
+      "materials": [
+        "pine_sapling_small_bark",
+        "pine_sapling_small_twig"
+      ],
+      "gltf_dependencies": [
+        "pine_sapling_small.bin",
+        "textures/pine_sapling_small_bark_nor_gl_2k.jpg",
+        "textures/pine_sapling_small_bark_diff_2k.jpg",
+        "textures/pine_sapling_small_bark_arm_2k.jpg",
+        "textures/pine_sapling_small_twig_nor_gl_2k.jpg",
+        "textures/pine_sapling_small_twig_diff_2k.jpg",
+        "textures/pine_sapling_small_twig_arm_2k.jpg"
+      ],
+      "replace_with_png": [],
+      "selected": true
+    },
+    {
+      "id": "rock_07",
+      "archive": "rock_07_2k.zip",
+      "bytes": 52283819,
+      "sha256": "382d7c9990cc99d0ce054e9ed9cee4fe44388a555d718a487a679d1697ae904e",
+      "files": {
+        "rock_07_2k.blend": {
+          "size": 1061603,
+          "crc": "43461812"
+        },
+        "rock_07_2k.gltf": {
+          "size": 2979,
+          "crc": "ae4d1523"
+        },
+        "rock_07.bin": {
+          "size": 468936,
+          "crc": "631f39bd"
+        },
+        "textures/rock_07_ao_2k.jpg": {
+          "size": 814791,
+          "crc": "c442d2a7"
+        },
+        "textures/rock_07_arm_2k.jpg": {
+          "size": 829879,
+          "crc": "d1a85b19"
+        },
+        "textures/rock_07_diff_2k.jpg": {
+          "size": 2227207,
+          "crc": "fbc719b0"
+        },
+        "textures/rock_07_disp_2k.png": {
+          "size": 4321403,
+          "crc": "3b787dfe"
+        },
+        "textures/rock_07_nor_dx_2k.png": {
+          "size": 14246408,
+          "crc": "ecef91c2"
+        },
+        "textures/rock_07_nor_gl_2k.exr": {
+          "size": 5923150,
+          "crc": "1993f6ed"
+        },
+        "textures/rock_07_nor_gl_2k.png": {
+          "size": 14247247,
+          "crc": "1218b7f0"
+        },
+        "textures/rock_07_rough_2k.exr": {
+          "size": 1365298,
+          "crc": "317b0fe7"
+        },
+        "textures/rock_07_rough_2k.png": {
+          "size": 6773194,
+          "crc": "df42777d"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/rock_07_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/rock_07_nor_gl_2k.exr",
+          "textures/rock_07_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/rock_07_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/rock_07_rough_2k.exr",
+          "textures/rock_07_rough_2k.png"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/rock_07_ao_2k.jpg"
+        ],
+        "AO + roughness + metallic": [
+          "textures/rock_07_arm_2k.jpg"
+        ],
+        "displacement": [
+          "textures/rock_07_disp_2k.png"
+        ]
+      },
+      "variants": [
+        "rock_07"
+      ],
+      "materials": [
+        "rock_07"
+      ],
+      "gltf_dependencies": [
+        "rock_07.bin",
+        "textures/rock_07_nor_gl_2k.jpg",
+        "textures/rock_07_diff_2k.jpg",
+        "textures/rock_07_arm_2k.jpg"
+      ],
+      "replace_with_png": [
+        "textures/rock_07_nor_gl_2k.jpg"
+      ],
+      "selected": true
+    },
+    {
+      "id": "rock_moss_set_01",
+      "archive": "rock_moss_set_01_2k.blend.zip",
+      "bytes": 10524357,
+      "sha256": "0cf91213da16f406236562a5ab69a1c9072a6c7a52829f240abbdca500e85f44",
+      "files": {
+        "rock_moss_set_01_2k.blend": {
+          "size": 2698020,
+          "crc": "38e7440c"
+        },
+        "textures/rock_moss_set_01_nor_gl_2k.exr": {
+          "size": 6882427,
+          "crc": "de490512"
+        },
+        "textures/rock_moss_set_01_diff_2k.jpg": {
+          "size": 649415,
+          "crc": "eb1db05f"
+        },
+        "textures/rock_moss_set_01_rough_2k.jpg": {
+          "size": 293827,
+          "crc": "b149bebd"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/rock_moss_set_01_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/rock_moss_set_01_nor_gl_2k.exr"
+        ],
+        "normal DirectX": [],
+        "roughness": [
+          "textures/rock_moss_set_01_rough_2k.jpg"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [],
+        "AO + roughness + metallic": [],
+        "displacement": []
+      },
+      "variants": [],
+      "materials": [],
+      "gltf_dependencies": [],
+      "replace_with_png": [],
+      "selected": false
+    },
+    {
+      "id": "rock_moss_set_01",
+      "archive": "rock_moss_set_01_2k.zip",
+      "bytes": 64360939,
+      "sha256": "b17976bc380b00e993d651e335d943769227f7dfd161c3526484d9048ea743df",
+      "files": {
+        "rock_moss_set_01_2k.blend": {
+          "size": 2698020,
+          "crc": "38e7440c"
+        },
+        "rock_moss_set_01_2k.gltf": {
+          "size": 9987,
+          "crc": "944cda84"
+        },
+        "rock_moss_set_01.bin": {
+          "size": 1466380,
+          "crc": "fcc196e5"
+        },
+        "textures/rock_moss_set_01_ao_2k.jpg": {
+          "size": 282220,
+          "crc": "8cf031a9"
+        },
+        "textures/rock_moss_set_01_arm_2k.jpg": {
+          "size": 380871,
+          "crc": "37e51f35"
+        },
+        "textures/rock_moss_set_01_diff_2k.jpg": {
+          "size": 649415,
+          "crc": "eb1db05f"
+        },
+        "textures/rock_moss_set_01_nor_dx_2k.png": {
+          "size": 24701557,
+          "crc": "d56e052c"
+        },
+        "textures/rock_moss_set_01_nor_gl_2k.exr": {
+          "size": 6882427,
+          "crc": "de490512"
+        },
+        "textures/rock_moss_set_01_nor_gl_2k.png": {
+          "size": 24703035,
+          "crc": "5cff1197"
+        },
+        "textures/rock_moss_set_01_rough_2k.exr": {
+          "size": 1018070,
+          "crc": "0e8d4419"
+        },
+        "textures/rock_moss_set_01_rough_2k.png": {
+          "size": 1567183,
+          "crc": "ce246c3a"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/rock_moss_set_01_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/rock_moss_set_01_nor_gl_2k.exr",
+          "textures/rock_moss_set_01_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/rock_moss_set_01_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/rock_moss_set_01_rough_2k.exr",
+          "textures/rock_moss_set_01_rough_2k.png"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/rock_moss_set_01_ao_2k.jpg"
+        ],
+        "AO + roughness + metallic": [
+          "textures/rock_moss_set_01_arm_2k.jpg"
+        ],
+        "displacement": []
+      },
+      "variants": [
+        "rock_moss_set_01_rock01",
+        "rock_moss_set_01_rock02",
+        "rock_moss_set_01_rock03",
+        "rock_moss_set_01_rock04",
+        "rock_moss_set_01_rock05",
+        "rock_moss_set_01_rock06"
+      ],
+      "materials": [
+        "rock_moss_set_01"
+      ],
+      "gltf_dependencies": [
+        "rock_moss_set_01.bin",
+        "textures/rock_moss_set_01_nor_gl_2k.jpg",
+        "textures/rock_moss_set_01_diff_2k.jpg",
+        "textures/rock_moss_set_01_rough_2k.jpg"
+      ],
+      "replace_with_png": [
+        "textures/rock_moss_set_01_nor_gl_2k.jpg",
+        "textures/rock_moss_set_01_rough_2k.jpg"
+      ],
+      "selected": true
+    },
+    {
+      "id": "rock_moss_set_02",
+      "archive": "rock_moss_set_02_2k.blend.zip",
+      "bytes": 69071230,
+      "sha256": "874cf5967ace60b260b50614e98233fe8e2d488704631929cd40ea6d5373ed7d",
+      "files": {
+        "rock_moss_set_02_2k.blend": {
+          "size": 2470587,
+          "crc": "84eb5533"
+        },
+        "rock_moss_set_02_2k.gltf": {
+          "size": 11608,
+          "crc": "394c7629"
+        },
+        "rock_moss_set_02.bin": {
+          "size": 1316572,
+          "crc": "4422cb45"
+        },
+        "textures/rock_moss_set_02_ao_2k.jpg": {
+          "size": 291569,
+          "crc": "0a6b7983"
+        },
+        "textures/rock_moss_set_02_arm_2k.jpg": {
+          "size": 546361,
+          "crc": "1618472a"
+        },
+        "textures/rock_moss_set_02_diff_2k.jpg": {
+          "size": 750955,
+          "crc": "064f7036"
+        },
+        "textures/rock_moss_set_02_disp_2k.png": {
+          "size": 1211665,
+          "crc": "ae142a4d"
+        },
+        "textures/rock_moss_set_02_nor_gl_2k.exr": {
+          "size": 7647846,
+          "crc": "fad56b34"
+        },
+        "textures/rock_moss_set_02_rough_2k.exr": {
+          "size": 2118619,
+          "crc": "a422126d"
+        },
+        "textures/rock_moss_set_02_nor_dx_2k.png": {
+          "size": 25590241,
+          "crc": "93ea09e8"
+        },
+        "textures/rock_moss_set_02_nor_gl_2k.png": {
+          "size": 25590101,
+          "crc": "1b77c763"
+        },
+        "textures/rock_moss_set_02_rough_2k.png": {
+          "size": 1523166,
+          "crc": "d041defe"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/rock_moss_set_02_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/rock_moss_set_02_nor_gl_2k.exr",
+          "textures/rock_moss_set_02_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/rock_moss_set_02_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/rock_moss_set_02_rough_2k.exr",
+          "textures/rock_moss_set_02_rough_2k.png"
+        ],
+        "opacity": [],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/rock_moss_set_02_ao_2k.jpg"
+        ],
+        "AO + roughness + metallic": [
+          "textures/rock_moss_set_02_arm_2k.jpg"
+        ],
+        "displacement": [
+          "textures/rock_moss_set_02_disp_2k.png"
+        ]
+      },
+      "variants": [
+        "rock_moss_set_02_rock08",
+        "rock_moss_set_02_rock09",
+        "rock_moss_set_02_rock12",
+        "rock_moss_set_02_rock13",
+        "rock_moss_set_02_rock10",
+        "rock_moss_set_02_rock11",
+        "rock_moss_set_02_rock07"
+      ],
+      "materials": [
+        "rock_moss_set_02"
+      ],
+      "gltf_dependencies": [
+        "rock_moss_set_02.bin",
+        "textures/rock_moss_set_02_nor_gl_2k.jpg",
+        "textures/rock_moss_set_02_diff_2k.jpg",
+        "textures/rock_moss_set_02_rough_2k.jpg"
+      ],
+      "replace_with_png": [
+        "textures/rock_moss_set_02_nor_gl_2k.jpg",
+        "textures/rock_moss_set_02_rough_2k.jpg"
+      ],
+      "selected": true
+    },
+    {
+      "id": "shrub_03",
+      "archive": "shrub_03_2k.zip",
+      "bytes": 35474265,
+      "sha256": "e6dcf3e8eeb1b2ce00aedb3fe2de4ed4e0371e400367bcc3a90655e306862868",
+      "files": {
+        "shrub_03_2k.blend": {
+          "size": 346512,
+          "crc": "5ab5ae68"
+        },
+        "shrub_03_2k.gltf": {
+          "size": 7296,
+          "crc": "988cdab7"
+        },
+        "shrub_03.bin": {
+          "size": 238684,
+          "crc": "d383362e"
+        },
+        "textures/shrub_03_alpha_2k.png": {
+          "size": 183836,
+          "crc": "e7ad5c9a"
+        },
+        "textures/shrub_03_ao_2k.jpg": {
+          "size": 821736,
+          "crc": "5dbcb507"
+        },
+        "textures/shrub_03_arm_2k.jpg": {
+          "size": 1205240,
+          "crc": "739e8ae7"
+        },
+        "textures/shrub_03_diff_2k.jpg": {
+          "size": 1520137,
+          "crc": "69f5a81c"
+        },
+        "textures/shrub_03_nor_dx_2k.png": {
+          "size": 12747831,
+          "crc": "38bfda03"
+        },
+        "textures/shrub_03_nor_gl_2k.exr": {
+          "size": 2885663,
+          "crc": "0b30b3ca"
+        },
+        "textures/shrub_03_nor_gl_2k.png": {
+          "size": 12744305,
+          "crc": "c83e0450"
+        },
+        "textures/shrub_03_rough_2k.exr": {
+          "size": 931451,
+          "crc": "82b6f6c7"
+        },
+        "textures/shrub_03_rough_2k.png": {
+          "size": 1839824,
+          "crc": "398f1de1"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/shrub_03_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/shrub_03_nor_gl_2k.exr",
+          "textures/shrub_03_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/shrub_03_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/shrub_03_rough_2k.exr",
+          "textures/shrub_03_rough_2k.png"
+        ],
+        "opacity": [
+          "textures/shrub_03_alpha_2k.png"
+        ],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/shrub_03_ao_2k.jpg"
+        ],
+        "AO + roughness + metallic": [
+          "textures/shrub_03_arm_2k.jpg"
+        ],
+        "displacement": []
+      },
+      "variants": [
+        "shrub_03_a",
+        "shrub_03_b",
+        "shrub_03_c",
+        "shrub_03_d"
+      ],
+      "materials": [
+        "shrub_03"
+      ],
+      "gltf_dependencies": [
+        "shrub_03.bin",
+        "textures/shrub_03_nor_gl_2k.jpg",
+        "textures/shrub_03_diff_2k.jpg",
+        "textures/shrub_03_arm_2k.jpg"
+      ],
+      "replace_with_png": [
+        "textures/shrub_03_nor_gl_2k.jpg"
+      ],
+      "selected": true
+    },
+    {
+      "id": "weed_plant_02",
+      "archive": "weed_plant_02_2k.zip",
+      "bytes": 57184465,
+      "sha256": "d6d05a9f3e3bb6ca83c0e782aaa8ce0802d846cded5cc2e7da7924ada8443ae5",
+      "files": {
+        "weed_plant_02_2k.blend": {
+          "size": 464684,
+          "crc": "f4d7dbbb"
+        },
+        "weed_plant_02_2k.gltf": {
+          "size": 9128,
+          "crc": "bb4e570e"
+        },
+        "weed_plant_02.bin": {
+          "size": 330884,
+          "crc": "dada737c"
+        },
+        "textures/weed_plant_02_alpha_2k.png": {
+          "size": 420666,
+          "crc": "37b92ba5"
+        },
+        "textures/weed_plant_02_ao_2k.jpg": {
+          "size": 837105,
+          "crc": "65f1c34b"
+        },
+        "textures/weed_plant_02_arm_2k.jpg": {
+          "size": 2042103,
+          "crc": "ca3bc9b0"
+        },
+        "textures/weed_plant_02_diff_2k.jpg": {
+          "size": 1566453,
+          "crc": "cbc9340b"
+        },
+        "textures/weed_plant_02_disp_2k.png": {
+          "size": 4376258,
+          "crc": "547458a0"
+        },
+        "textures/weed_plant_02_nor_dx_2k.png": {
+          "size": 17278411,
+          "crc": "1400ac95"
+        },
+        "textures/weed_plant_02_nor_gl_2k.exr": {
+          "size": 5631811,
+          "crc": "63b2e311"
+        },
+        "textures/weed_plant_02_nor_gl_2k.png": {
+          "size": 17272627,
+          "crc": "fe6b9d66"
+        },
+        "textures/weed_plant_02_rough_2k.exr": {
+          "size": 1980037,
+          "crc": "ec1238e3"
+        },
+        "textures/weed_plant_02_rough_2k.png": {
+          "size": 4972268,
+          "crc": "073c1054"
+        }
+      },
+      "maps": {
+        "albedo": [
+          "textures/weed_plant_02_diff_2k.jpg"
+        ],
+        "normal OpenGL": [
+          "textures/weed_plant_02_nor_gl_2k.exr",
+          "textures/weed_plant_02_nor_gl_2k.png"
+        ],
+        "normal DirectX": [
+          "textures/weed_plant_02_nor_dx_2k.png"
+        ],
+        "roughness": [
+          "textures/weed_plant_02_rough_2k.exr",
+          "textures/weed_plant_02_rough_2k.png"
+        ],
+        "opacity": [
+          "textures/weed_plant_02_alpha_2k.png"
+        ],
+        "mask": [],
+        "ambient occlusion": [
+          "textures/weed_plant_02_ao_2k.jpg"
+        ],
+        "AO + roughness + metallic": [
+          "textures/weed_plant_02_arm_2k.jpg"
+        ],
+        "displacement": [
+          "textures/weed_plant_02_disp_2k.png"
+        ]
+      },
+      "variants": [
+        "weed_plant_02_a_LOD0",
+        "weed_plant_02_b_LOD0",
+        "weed_plant_02_c_LOD0",
+        "weed_plant_02_d_LOD0",
+        "weed_plant_02_e_LOD0"
+      ],
+      "materials": [
+        "weed_plant_02"
+      ],
+      "gltf_dependencies": [
+        "weed_plant_02.bin",
+        "textures/weed_plant_02_nor_gl_2k.jpg",
+        "textures/weed_plant_02_diff_2k.jpg",
+        "textures/weed_plant_02_arm_2k.jpg"
+      ],
+      "replace_with_png": [
+        "textures/weed_plant_02_nor_gl_2k.jpg"
+      ],
+      "selected": true
+    }
+  ],
+  "same_size_and_crc": {
+    "rock_moss_set_01_2k.blend": true,
+    "textures/rock_moss_set_01_diff_2k.jpg": true,
+    "textures/rock_moss_set_01_nor_gl_2k.exr": true
+  },
+  "choice": "rock_moss_set_01_2k.zip contains six meshes and the full map set. Use PNG normals and ARM."
+}

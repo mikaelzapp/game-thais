@@ -85,3 +85,27 @@ Concluídas 33 medições de 10 s em quatro vistas, totalizando 42.084 quadros. 
 ## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
 
 Integração técnica concluída para os 17 IDs autorizados do Nômade. O projeto editável abre no Godot 4.8 com os materiais, 14 modelos e quatro LODs por modelo. Comparador local, créditos, relatórios e guia de reprodução atualizados.
+
+## 01.7 · CP01 · auditoria e processamento · 2026-12-29 22:13
+
+Inspecionados todos os 11 ZIPs antes de extrair. Selecionados dez IDs locais, três materiais PBR e sete conjuntos de modelos. Os 17 anteriores continuam na lista original. O Blender 4.5.9 em segundo plano produziu 29 variantes com 116 malhas e 33 mapas compartilhados.
+
+## 01.7 · CP02 · terreno e biblioteca · 2026-12-29 22:19
+
+Capturadas as 14 câmeras da referência 01.6.1 e quatro intervalos de cinco segundos em 1080p. Distribuição nova gerada em arquivos separados, com 896.900 candidatos de grama em 1.098 células, 1.271 árvores, 1.670 rochas e 13.892 plantas menores.
+
+## 01.7 · CP03 · integração e inspeção gráfica · 2026-12-29 22:23
+
+Reborn ligado em Forward+ somente no Nômade. A troca F9 volta à biblioteca 01.6.1. Cobertura por células, copas e arbustos, rochas com PBR, água local com profundidade e colisões dos troncos e pedras grandes em camada física separada.
+
+## 01.7 · CP04 · revisão de LOD e validação · 2026-12-29 22:55
+
+Revisada a galeria das 29 variantes. As mudas de pinheiro agora usam o atlas de agulhas do pinheiro adulto. Folhas e caules dos arbustos têm simplificação independente. Hastes com sementes, pontas triangulares e distâncias revisadas reduziram a geometria do prado na vista 09 de 2.636.408 para 1.817.194 triângulos.
+
+## 01.7 · CP05 · carregamento em movimento · 2026-12-29 23:01
+
+Teste de voo entre a margem, o bosque e a grama. O primeiro percurso de 14,7 s registrou 26 quadros acima de 33,33 ms na 01.7. O perfil local apontou cerca de 7 ms em cada uma das duas camadas anteriores de grama durante uma atualização.
+
+## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
+
+Integração 01.7 ativa exclusivamente no Nômade. Conferidos 14 pares finais em 1080p, 116 vistas de modelos e três de materiais. O comparador offline abre pela margem do lago. Guia em [NOMADE_01_7.md](NOMADE_01_7.md).
