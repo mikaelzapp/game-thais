@@ -48,3 +48,14 @@ Desktop.ini
 *.log
 .env
 .env.local
+
+.godot/
+.import/
+.mono/
+/build/
+/builds/
+/exports/
+*.tmp
+*.log
+.env
+.env.local
