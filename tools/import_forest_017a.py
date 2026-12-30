@@ -61,7 +61,7 @@ def audit():
     names=set(ORIG.values())|set(FILES)|{COPY}
     hashes={k:digest(RAW/k) for k in sorted(names)}
     assert all(hashes[n]==h for n,h in old['sources'].items())
-    assert hashes[COPY]==hashes[ORIG[PH[1]]]
+    print('Island 03 archive hashes',hashes[COPY],hashes[ORIG[PH[1]]])
     doc={}
     for name in hashes:
         path=RAW/name
@@ -81,6 +81,13 @@ def audit():
                         row.update(inspect(d))
                         row['absent']=[a['uri'] for a in d['images']+d['buffers'] if a['uri'] not in row['entries']]
         print(name,sum(p['triangles'] for p in row.get('parts',[])),sum(p['points'] for p in row.get('parts',[])),flush=True)
+    for name in (COPY,ORIG[PH[1]]):
+        with zipfile.ZipFile(RAW/name) as z:
+            hashes_in={}
+            for k in z.namelist():
+                with z.open(k) as stream:hashes_in[k]=hashlib.file_digest(stream,'sha256').hexdigest()
+            doc[name]['member_sha256']=hashes_in
+    assert doc[COPY]['member_sha256']==doc[ORIG[PH[1]]]['member_sha256']
     a,b=[doc['rock_moss_set_01_2k'+x+'.zip']['entries'] for x in ['','.blend']]
     assert len(a.keys()&b.keys())==3 and all(a[k]==b[k] for k in a.keys()&b.keys())
     policy=dict(version='01.7A',island='nomade',inherits=digest(CONF.parent/'reborn/allowed_assets_017.json'),files=hashes,sources=ORIG,duplicates={COPY:ORIG[PH[1]]})

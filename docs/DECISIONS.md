@@ -109,3 +109,39 @@ Distribuir os cálculos periódicos do Nômade próximo em três quadros, preser
 ## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
 
 Manter as quatro reservas abertas, geografia, pinturas e biblioteca anterior. Guardar os ZIPs locais fora do Git, os derivados otimizados e as evidências em versão separada. Confirmada a política de fim de linha dos JSONs com hash.
+
+## 01.7A · CP01 · Inventário · 2026-12-30 09:06
+
+Os dois ZIPs island_tree_03 têm SHA-256 diferentes por metadados de empacotamento. Os hashes de todos os membros coincidem. Processar somente o nome sem sufixo. Manter a escolha anterior de rock_moss_set_01.
+
+## 01.7A · CP02 · Separação e processamento · 2026-12-30 09:08
+
+Preservar troncos e atlas originais. Excluir os pisos de exposição, exemplos de estação, referências humanas e rochas do pacote misto. Reservar a nuvem de pontos para referência sem fabricar faces.
+
+## 01.7A · CP03 · Biblioteca e níveis de detalhe · 2026-12-30 09:11
+
+Usar níveis separados nos pacotes e redução por componente nas copas. Atlas de retratos único com recorte alfa, mipmaps e compressão VRAM. O primeiro Mighty Oak tem um segundo contato deslocado e fica fora da população. As duas bétulas de outono ficam como referências de estação.
+
+## 01.7A · CP04 · Reconstrução · 2026-12-30 09:11
+
+Preservar as UVs da casca, aparar o chão do escaneamento e sobrepor a junção da copa. Manter a cavidade como detalhe visual fechado para o personagem.
+
+## 01.7A · CP05 · Raízes · 2026-12-30 09:14
+
+Amostrar terreno real ao longo de cada bifurcação. Usar as envoltórias das rochas locais e enterrar as pontas. Comprimir por setor para leitura incremental.
+
+## 01.7A · CP06 · Centenárias · 2026-12-30 09:14
+
+Espaçamento baseado nas dimensões da copa e do tronco, com exclusão dos marcadores e corredores.
+
+## 01.7A · CP07 · Marcos · 2026-12-30 09:14
+
+Usar clareiras naturais selecionadas antes do povoamento. A cavidade é cenográfica.
+
+## 01.7A · CP08 · Árvore Ancestral do Nômade · 2026-12-30 09:14
+
+Preservar a silhueta do tronco envelhecido. A base com cavidade foi usada como um marco distinto no leste.
+
+## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
+
+Seed 12001701. Os 1.271 troncos anteriores, gramíneas, lago e pedras mantêm suas posições.

@@ -91,6 +91,7 @@ func run() -> void:
 	explorer.set_process_unhandled_input(false)
 	explorer.set_physics_process(false)
 	reborn=world.nomade.get_node_or_null("Reborn")
+	if reborn and world.reborn.forest:world.reborn.forest.enabled=false
 	if series=="before" and reborn:
 		reborn.call("set_enabled",false)
 		reborn=null

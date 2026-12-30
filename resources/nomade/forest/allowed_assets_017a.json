@@ -1,0 +1,50 @@
+{
+  "version": "01.7A",
+  "island": "nomade",
+  "inherits": "8d53553f4951ff7532303cef5040c54f92216678b6993784e2baa93d6a57aef1",
+  "files": {
+    "200_year_old_oak_tree.glb": "d6fc4186d2ae517ecfaacaa58ae3696641b08d3297ede0ad3d3654cb38b8d714",
+    "ancient_tree.glb": "a67e8b1e383bec446237f78d9e3dc20ff4dc7d96be793e92895cdbd7a1c2b1e0",
+    "big_old_tree_3d_model_free.glb": "96e7de75f2c894579cc435d7c84a6f05458fbf0a5a8042bcccb18acb0effaedc",
+    "fir_sapling_medium_2k.zip": "c3aadd0d717a5222b54c835003d56b203272212c3723d3792c14f25314bf44d4",
+    "five_birch_trees_pack_lowpoly_lods.glb": "aa36f8f7ec9c0ef67fa9194c66757b4c11490d26e4cfbe9f3bf7300defc2c46a",
+    "island_tree_01_2k.zip": "4d0fece8a83dcf6eebe10a43ea7de0c4c7ceea7567ca96b42fafa45eecb78052",
+    "island_tree_03_2k (1).zip": "b323514d7bf1e3307c59828b7360cdcdec8b9d822efe1cc889ae92fcc5ea21cf",
+    "island_tree_03_2k.zip": "4ad67b3c1c0c9d929b2438188b290fc984a66f360271eb523b324d4422a1327d",
+    "leafy_grass_2k.zip": "926a6fbed811c1fbff6c8ef30fc3ae16d785dee6f8b8e16e8f23108527d28233",
+    "lichen_rock_2k.zip": "88550d4fa82c7c62c8a7e79d5d1287d38a801d2f0dcc7af7a7388eb67f8e7314",
+    "mighty_oak_trees.glb": "14e36f70753e14f4ee86954cb9a73ea79ed2351d24c94ef35adbb5c8682183fd",
+    "mossy_rock_2k.zip": "7b625ee2df51f1850596f760b088042071d49484638270c6fed8981f4be7e53d",
+    "oak_trees_pack_17var_lods_seasons_gameready.glb": "b24755bc42d54361d7af0e9096c74e4a65c6d695e12e55dd97ee10d0c8682ec7",
+    "old_oak.glb": "fdbe6847b8ee237237811896d4d47921575af893d73dce0e5061aa9e9d24b478",
+    "pine_sapling_small_2k.zip": "63ece23fe04ba19561f8a8a3343dbd61b7aac5dfd0b9a8b6cfa8c151cb4c6463",
+    "realistic_fir_trees_pack_lods_gameready.glb": "9cef248f2f8c7f3609887d36a455ba6036e48c2ab7c17888b7ccb4e6df673927",
+    "rock_07_2k.zip": "382d7c9990cc99d0ce054e9ed9cee4fe44388a555d718a487a679d1697ae904e",
+    "rock_moss_set_01_2k.blend.zip": "0cf91213da16f406236562a5ab69a1c9072a6c7a52829f240abbdca500e85f44",
+    "rock_moss_set_01_2k.zip": "b17976bc380b00e993d651e335d943769227f7dfd161c3526484d9048ea743df",
+    "rock_moss_set_02_2k.blend.zip": "874cf5967ace60b260b50614e98233fe8e2d488704631929cd40ea6d5373ed7d",
+    "shrub_03_2k.zip": "e6dcf3e8eeb1b2ce00aedb3fe2de4ed4e0371e400367bcc3a90655e306862868",
+    "tree_small_02_2k.zip": "da771243944168117e9fc76ad499876416409a9bfd9f9ad12667e3c82e726729",
+    "tree_with_roots_and_cave.glb": "5b772860938b0656d9e90e2532efef1047e165276f363c7854ac1854d065424d",
+    "various_forest_assets_pack.glb": "eca122f6277a22ae61f906ac2fa1c8cd230f371d514daca3e0d42dffb0a1323c",
+    "weed_plant_02_2k.zip": "d6d05a9f3e3bb6ca83c0e782aaa8ce0802d846cded5cc2e7da7924ada8443ae5"
+  },
+  "sources": {
+    "cloud": "200_year_old_oak_tree.glb",
+    "ancient": "ancient_tree.glb",
+    "big": "big_old_tree_3d_model_free.glb",
+    "oakscan": "old_oak.glb",
+    "cave": "tree_with_roots_and_cave.glb",
+    "mighty": "mighty_oak_trees.glb",
+    "birch": "five_birch_trees_pack_lowpoly_lods.glb",
+    "oak": "oak_trees_pack_17var_lods_seasons_gameready.glb",
+    "fir": "realistic_fir_trees_pack_lods_gameready.glb",
+    "mixed": "various_forest_assets_pack.glb",
+    "island_tree_01": "island_tree_01_2k.zip",
+    "island_tree_03": "island_tree_03_2k.zip",
+    "tree_small_02": "tree_small_02_2k.zip"
+  },
+  "duplicates": {
+    "island_tree_03_2k (1).zip": "island_tree_03_2k.zip"
+  }
+}

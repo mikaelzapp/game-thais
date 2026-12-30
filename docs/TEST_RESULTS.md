@@ -133,3 +133,39 @@ Na segunda passagem com 01.7, p99 de 16,78 ms, média de 137,7 FPS e máximo de 
 ## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
 
 Godot 4.8 Forward+ sem falhas nas duas bibliotecas após o ajuste. Passaram 25 testes unitários, seis suítes headless, 15 controles de isolamento, 24 combinações de terreno e o teste Node do painel. Em 1080p médio, 135,0 a 260,0 FPS em quatro câmeras e 137,7 FPS no percurso de 14,7 s. A média caiu de 17,7% a 29,1% nas vistas estáticas e de 228,5 para 137,7 FPS em voo. Registros em docs/01_7/validation.txt, route.jsonl, before.jsonl e reborn.jsonl.
+
+## 01.7A · CP01 · Inventário · 2026-12-30 09:06
+
+audit.log registra dependências, 10 GLBs com CC BY 4.0 e 15 ZIPs. Contados 4.635.119 pontos no carvalho de 200 anos, sem faces. Validação offline.
+
+## 01.7A · CP02 · Separação e processamento · 2026-12-30 09:08
+
+stage.log e stage_ph.log registram a separação e a correção da opacidade de 16 bits. Blender 4.5.9 processou em segundo plano 999.926 faces de old_oak e 314.615 faces recortadas da base com cavidade, conforme decimate.log e decimate_ph.log.
+
+## 01.7A · CP03 · Biblioteca e níveis de detalhe · 2026-12-30 09:11
+
+library.log registra 62 mapas referenciados. portraits.log registrou 69 retratos no Forward+. A inspeção visual inclui o atlas de cada silhueta.
+
+## 01.7A · CP04 · Reconstrução · 2026-12-30 09:11
+
+Primeiro nível com 69.945 e 72.308 triângulos nos dois enxertos. O recorte e a silhueta passaram pela inspeção de atlas. Verificação em jogo pendente.
+
+## 01.7A · CP05 · Raízes · 2026-12-30 09:14
+
+roots.log confirma 13.672.762 bytes, 18.900 folhas e 6.321 segmentos físicos candidatos. A validação de contato no motor fica no CP13.
+
+## 01.7A · CP06 · Centenárias · 2026-12-30 09:14
+
+distribution.log confirma 122/122 no grupo superior e 295/295 no grupo adulto. Conferência offline.
+
+## 01.7A · CP07 · Marcos · 2026-12-30 09:14
+
+Posições individuais registradas sob landmarks. Os cinco locais passaram pelas máscaras de água, marcadores e espaço.
+
+## 01.7A · CP08 · Árvore Ancestral do Nômade · 2026-12-30 09:14
+
+Altura de referência 56 m, diâmetro estimado 9,13 m. Alcance máximo de raiz de 14,90 m na base offline.
+
+## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
+
+distribution.log registra a seleção das 65 variantes aprovadas. Validação de exclusões e desempenho pendente.

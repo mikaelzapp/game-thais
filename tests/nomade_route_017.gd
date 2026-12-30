@@ -70,6 +70,7 @@ func run() -> void:
 	if not world.ready_ok or not reborn or root.get_texture().get_size()!=Vector2(1920,1080):
 		quit(1)
 		return
+	if world.reborn.forest:world.reborn.forest.enabled=false
 	results=FileAccess.open(OUT+"route.jsonl",FileAccess.WRITE)
 	await travel(false)
 	await travel(true)

@@ -11,6 +11,8 @@ const DISTANCES=[
 	[9.,22.,43.,78.], # Smaller stones
 	[9.,21.,42.,71.] # Understory
 ]
+const Forest=preload("res://scripts/nomade/forest.gd")
+var forest:Forest
 var lib:=Library.new()
 var grass:=Meadow.new()
 var enabled:=true
@@ -118,6 +120,14 @@ func setup(owner_world) -> bool:
 	terrain.set_shader_parameter("zones_017",lib.zones)
 	terrain.set_shader_parameter("leafy_017",lib.surfaces["leafy_grass_color"])
 	terrain.set_shader_parameter("leafy_nra_017",lib.surfaces["leafy_grass_nra"])
+	var extension:=Forest.new()
+	if extension.setup(self):
+		forest=extension
+		forest.name="FlorestaAncestral"
+		add_child(forest)
+	else:
+		extension.free()
+		push_warning("Floresta 01.7A indisponível, mantendo 01.7")
 	ready_ok=true
 	print("REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=",tree_count," rocks=",rock_count)
 	return true
@@ -153,6 +163,7 @@ func refresh(pos:Vector3) -> void:
 	trees=near and base.uses("trees")
 	rocks=near and base.uses("details")
 	plants=near and (base.uses("grass") or rocks)
+	if forest:forest.refresh(pos)
 	var layer:int=4 if trees else 0
 	if trunk_body.collision_layer!=layer:trunk_body.collision_layer=layer
 	layer=4 if rocks else 0
@@ -219,7 +230,7 @@ func submit() -> void:
 		triangles+=tris[i]*group.size()
 
 func stable() -> bool:
-	return ready_ok and cursor<0 and grass.jobs.is_empty()
+	return ready_ok and cursor<0 and grass.jobs.is_empty() and (not forest or forest.stable())
 
 func metrics() -> Dictionary:
 	return {"active":active,"objects":count,"object_triangles":triangles,"meadow":grass.total,"blade_triangles":grass.triangles,"cells":grass.active.size(),"pending":grass.jobs.size(),"trees":tree_count,"rocks":rock_count}

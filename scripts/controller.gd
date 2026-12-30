@@ -180,6 +180,19 @@ func _unhandled_input(event: InputEvent) -> void:
 			KEY_F4: world.show_biomes = not world.show_biomes; world.refresh_debug()
 			KEY_F6: world.show_chunks = not world.show_chunks; world.show_lod = false; world.refresh_debug()
 			KEY_F7: world.show_lod = not world.show_lod; world.show_chunks = false; world.refresh_debug()
+			KEY_F10:
+				if world.reborn and world.reborn.forest:
+					world.nomade_assets.baseline=false
+					world.nomade_assets.official.ready=true
+					world.nomade_assets.mode=0
+					world.reborn.set_enabled(true)
+					world.reborn.forest.inspect(self)
+			KEY_F11:
+				if world.reborn and world.reborn.forest:
+					world.reborn.forest.enabled=not world.reborn.forest.enabled
+					world.time_left=0.
+					grass_notice="Floresta 01.7A" if world.reborn.forest.enabled else "Nômade 01.7"
+					grass_notice_time=Time.get_ticks_msec()+3000
 			KEY_F9:
 				if world.reborn:
 					world.nomade_assets.baseline=false
@@ -274,7 +287,7 @@ func paint_grass(erase: bool) -> void:
 
 func benchmark_context() -> Dictionary:
 	var size: Vector2 = get_viewport().get_visible_rect().size
-	return {"reborn":world.reborn.metrics() if world.reborn and world.reborn.active else {},"revision":"01.7" if world.nomade_assets.reborn_active else "01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
+	return {"forest":world.reborn.forest.metrics() if world.reborn and world.reborn.forest and world.reborn.forest.live else {},"reborn":world.reborn.metrics() if world.reborn and world.reborn.active else {},"revision":"01.7A" if world.reborn and world.reborn.forest and world.reborn.forest.live else "01.7" if world.nomade_assets.reborn_active else "01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
 
 func start_benchmark() -> void:
 	if bench_started!=0:
@@ -295,7 +308,7 @@ func benchmark_tick(delta: float) -> void:
 	bench_frames.sort()
 	var total: int=bench_frames.size()
 	var result: Dictionary={"timestamp":Time.get_datetime_string_from_system(),"duration_s":elapsed,"frames":total,"mean_fps":float(total)/elapsed,"median_ms":bench_frames[mini(total-1,floori(total*.5))],"p95_ms":bench_frames[mini(total-1,floori(total*.95))],"start":bench_context,"end":benchmark_context()}
-	var bench_path:String="user://benchmark_nomade_017.jsonl" if world.nomade_assets.reborn_active else "user://benchmark_nomade_016.jsonl"
+	var bench_path:String="user://benchmark_nomade_017a.jsonl" if world.reborn and world.reborn.forest and world.reborn.forest.live else "user://benchmark_nomade_017.jsonl" if world.nomade_assets.reborn_active else "user://benchmark_nomade_016.jsonl"
 	var file: FileAccess=FileAccess.open(bench_path,FileAccess.READ_WRITE)
 	if file==null:
 		file=FileAccess.open(bench_path,FileAccess.WRITE)
@@ -335,7 +348,7 @@ func _process(delta: float) -> void:
 				tile_label = "%d,%d | LOD %d" % [t["x"],t["z"],t["level"]]
 	ambient_hint.text = "%s  ·  P luz  ·  H foto  ·  L tapete  ·  G tufos  ·  F1 ajuda  ·  F3 dados" % world.atmosphere.title()
 	if island==world.nomade and world.nomade_assets.ok:
-		ambient_hint.text+="  ·  F9 Reborn | N original"
+		ambient_hint.text+="  ·  F10 floresta | F11 comparar | F9 Reborn | N original"
 	if Time.get_ticks_msec()<grass_notice_time:
 		ambient_hint.text = grass_notice
 	var fps: float = Engine.get_frames_per_second()
@@ -363,7 +376,7 @@ func _make_ui() -> void:
 	panel.add_child(hud)
 	panel.hide()
 	controls = Label.new()
-	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nNômade: F9 Reborn | F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
+	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nFloresta 01.7A: F10 visitar | F11 comparar\nNômade: F9 Reborn | F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
 	controls.position = Vector2(12,540)
 	controls.add_theme_font_size_override("font_size",14)
 	controls.mouse_filter = Control.MOUSE_FILTER_IGNORE

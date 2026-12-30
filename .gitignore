@@ -37,3 +37,14 @@ Desktop.ini
 /docs/01_7/after.jsonl
 /docs/screenshots/01_7/final017/
 /docs/01_7/final017.jsonl
+
+.godot/
+.import/
+.mono/
+/build/
+/builds/
+/exports/
+*.tmp
+*.log
+.env
+.env.local

@@ -122,3 +122,39 @@ Teste de voo entre a margem, o bosque e a grama. O primeiro percurso de 14,7 s r
 ## 01.7 · CP06 · entrega local e evidências · 2026-12-29 23:04
 
 Integração 01.7 ativa exclusivamente no Nômade. Conferidos 14 pares finais em 1080p, 116 vistas de modelos e três de materiais. O comparador offline abre pela margem do lago. Guia em [NOMADE_01_7.md](docs/NOMADE_01_7.md).
+
+## 01.7A · CP01 · Inventário · 2026-12-30 09:06
+
+Base local efetiva CP06 01.7, 1.271 árvores, quatro IDs arbóreos. Auditados 25 arquivos de 4.227.521.927 bytes. As 14 fotos em docs/screenshots/01_7/reborn e os JSONL em docs/01_7 são as referências reais.
+
+## 01.7A · CP02 · Separação e processamento · 2026-12-30 09:08
+
+Separados os exemplares de cada pacote pelas hierarquias de nós. Identificados 17 carvalhos, nove abetos, cinco bétulas e três exemplares Mighty Oak. O pacote misto tem macieira, cerejeira, ameixeira e framboeseira com frutos nos atlas.
+
+## 01.7A · CP03 · Biblioteca e níveis de detalhe · 2026-12-30 09:11
+
+Construída biblioteca candidata de 69 modelos com três malhas alternativas e quarto nível por retrato do motor.
+
+## 01.7A · CP04 · Reconstrução · 2026-12-30 09:11
+
+Tronco antigo e bifurcação com cavidade receberam enxertos de carvalhos compatíveis. Ramos retorcidos e folhagem adicional receberam grupos de folhas orientados sobre a geometria original.
+
+## 01.7A · CP05 · Raízes · 2026-12-30 09:14
+
+6.430 trajetórias conectadas em 873 árvores, incluindo dez sobre rochas. Malha de raízes e folhas secas dividida em 153 setores.
+
+## 01.7A · CP06 · Centenárias · 2026-12-30 09:14
+
+Plantados 122 carvalhos de grande porte por estágio, com exemplares adicionais de referência.
+
+## 01.7A · CP07 · Marcos · 2026-12-30 09:14
+
+Três árvores monumentais com 56, 52 e 50,5 m, mais duas silhuetas especiais de 44 e 34 m.
+
+## 01.7A · CP08 · Árvore Ancestral do Nômade · 2026-12-30 09:14
+
+Posicionada na encosta em (-86,5, 36,0, -73,5) com copa reforçada, raízes, musgo e flores.
+
+## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
+
+2.798 árvores individuais após expansão, 2,20 vezes a referência. 1.527 árvores, 315 arbustos e 62 troncos caídos adicionais.
