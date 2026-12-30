@@ -129,7 +129,9 @@ def extract(zpath, target):
         if len(entries)>4096 or total>MAX_EXPANDED: raise ValueError('ZIP acima do limite')
         seen=set()
         for info in entries:
-            n=info.filename; path=PurePosixPath(n)
+            n=info.orig_filename
+            if n!=info.filename: raise ValueError('Nome ZIP normalizado pelo sistema')
+            path=PurePosixPath(n)
             if any(x in ('.','..','') for x in n.rstrip('/').split('/')): raise ValueError('Caminho ZIP inseguro: '+n)
             if '\\' in n or path.is_absolute() or not path.parts or any(x in ('.','..') or ':' in x or x.rstrip(' .')!=x or re.fullmatch(r'(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?',x,re.I) or any(ord(c)<32 for c in x) for x in path.parts): raise ValueError('Caminho ZIP inseguro: '+n)
             if stat.S_ISLNK(info.external_attr>>16) or info.flag_bits&1: raise ValueError('Link ou ZIP criptografado')

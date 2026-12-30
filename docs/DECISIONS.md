@@ -1,3 +1,11 @@
+# Decisões em vigor · 01.6.1
+
+A biblioteca reutiliza posições, reservas, máscaras e colisões. As árvores têm orçamento próprio e prioridade por distância. O teste gráfico aguarda o streaming, trava a câmera e confere o tamanho real do quadro. A comparação F8 mantém o solo PBR. O [registro](NOMADE_01_6_1_PROGRESS.md) reúne as decisões de cada etapa.
+
+---
+
+## Histórico de desenvolvimento
+
 # Decisões 01.5.1
 Separar falha de geometria da estética. Subdividir dados CPU sem roundtrip de mesh; nunca substituir malha válida por vazia. Manter nomes de projeto e pinturas user://. Configuração média 320k candidatos, 900k triângulos; valores são tetos, não desempenho medido.
 
@@ -35,7 +43,7 @@ Separar falha de geometria da estética. Subdividir dados CPU sem roundtrip de m
 Escolhidos 13 assets únicos de ambientCG, Grass007 priorizado sobre Grass005 por musgo/ervas. Fonte 2K e runtime 2K, opção 1K, 4K somente fonte; modelos externos em revisão manual. Sem deslocamento físico.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: aquisição restrita aos 14 IDs Poly Haven e três ZIPs; sem alternativa automática. Preservar cache antigo, manter visual anterior como fallback até biblioteca completa. LOD3 por decimação, não impostor; 1K/2K conforme categoria. Sem novos recursos coletáveis.
 
 ## 01.6.1 · Retomada · CP01, 02 e 04 · 2026-12-29 09:03
@@ -57,3 +65,23 @@ Excluir a documentação da importação de traduções CSV do Godot. Desligar s
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 A distância de cada árvore determina o LOD. Toda âncora ativa recebe antes uma reserva para LOD3. Filas de terreno e cotas compartilhadas continuam com seleção legada. Mipmaps e compressão de VRAM para 57 mapas compartilhados.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Travar entradas apenas no executor de testes. Exigir textura real de 1920×1080, câmera imóvel, mesma luz e filas vazias. Preservar as sessões interativas abertas.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+Verificar as 354 âncoras de árvores e amostras de tufo e tapete diretamente na física. Conferir a mesma instância de vegetação e o mesmo material antes e depois em um chunk de cada ilha de controle.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+Rejeitar nomes de arquivo normalizados pelo Windows antes da extração e corrigir a fixture que trocava a barra antes do teste. A extração local usa pasta temporária, limites e lista de nomes por ID.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+Manter o mesmo solo PBR nas comparações com a vegetação 01.6 e informar a carga compartilhada da GPU. As cenas fixas não estimam a pior travessia. O p95 de 19,26 ms em Ultra nas coníferas indica variação mesmo com mediana de 87,7 FPS.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+Incluir fontes, recibos, configurações de importação e logs da validação no ZIP. Excluir caches, metadados Git, capturas preliminares e a medição rejeitada. Preservar os originais e manter a entrega local. O arquivo SHA-256 externo e o log de empacotamento são gerados após fechar o ZIP.

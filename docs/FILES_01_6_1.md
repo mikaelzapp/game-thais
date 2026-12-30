@@ -1,3 +1,11 @@
+# Inventário da entrega 01.6.1
+
+O [inventário de arquivos](01_6_1/files.txt) identifica os novos e alterados no pacote em relação aos 508 registros anteriores à retomada. Inclui os parâmetros de importação da biblioteca. Exclui o próprio índice, metadados do editor e do Git, caches e ensaios rejeitados. Os recibos individuais e o [manifesto](../resources/nomade/allowed_assets.json) registram os arquivos de cada modelo. A relação inicial abaixo corresponde ao checkpoint parcial recuperado.
+
+---
+
+## Histórico de desenvolvimento
+
 # Arquivos novos e modificados
 
 - `AGENTS.md`
@@ -63,3 +71,23 @@ docs/.gdignore, tests/nomade_gallery.gd, scripts/nomade/gallery.gd, scripts/noma
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 scripts/{island,world,carpet_grass,micrograss,controller}.gd, scripts/nomade/{assets,official_assets}.gd, resources/nomade/{terrain,official_foliage}.gdshader, perfis visual_profile e quality_profiles, importações PNG, tests/nomade_capture.gd e tools/validate_nomade_suite.py.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+tests/nomade_capture.gd, tools/validate_nomade_suite.py e docs/01_6_1/legacy_*.log.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+tests/validate_nomade.gd, docs/01_6_1/runtime_final.log.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+tests/{nomade_integrity,check_nomade_evidence,test_nomade_assets,test_import_ambientcg}.py, tools/import_{nomade_assets,ambientcg}.py, docs/screenshots/01_6_1/{gallery,captures} e docs/01_6_1/.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+tools/report_nomade_benchmark.py, tools/validate_nomade_suite.py, VALIDAR_NOMADE_ASSETS.bat, docs/NOMADE_ASSET_BENCHMARK.md, docs/NOMADE_COMPARAR_01_6_1.html, docs/01_6_1/{benchmark.log,benchmark.jsonl,working_set.log,comparador.log}.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+README, ROADMAP, CHANGELOG, docs/{ARCHITECTURE,DECISIONS,DEVELOPMENT_PROGRESS,KNOWN_ISSUES,NEXT_STEPS,TEST_RESULTS,WORLD_DESIGN,FILES_01_6_1}, guias NOMADE_ASSET*, docs/screenshots/01_6_1/README.md, docs/01_6_1/credits.json, docs/01_6_1/files.txt, tools/process_nomade_assets.py.

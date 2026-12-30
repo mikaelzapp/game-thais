@@ -1,3 +1,15 @@
+# Projeto Thais · Nômade 01.6.1
+
+Abra **INICIAR.bat**, selecione o Godot 4.8, aguarde a importação e pressione **F5**. Use **I** para ir aos pontos da ilha, **F8** para comparar modelos, **N** para o visual 01.5.1 e **Y** para mudar a qualidade local. O projeto inclui os 17 assets aprovados. A execução é local e dispensa geração do mundo e reconstrução da biblioteca.
+
+[Comparar 42 capturas](docs/NOMADE_COMPARAR_01_6_1.html) · [Controles e implementação](docs/NOMADE_ASSETS_01_6_1.md) · [Desempenho](docs/NOMADE_ASSET_BENCHMARK.md) · [Testes](docs/TEST_RESULTS.md) · [Progresso](docs/NOMADE_01_6_1_PROGRESS.md)
+
+A importação em uma cópia sem cache e o teste gráfico em Vulkan Forward+ passaram no Godot 4.8. A verificação incluiu os seis chunks do Nômade e uma amostra em cada uma das outras 15 ilhas. Consulte o [guia de reprodução](docs/NOMADE_ASSET_IMPORT.md) antes de alterar os modelos ou as evidências.
+
+---
+
+## Histórico de desenvolvimento
+
 # Atualização 01.5.1
 Aplicar patch sobre cópia de 01.5 na pasta project.godot. F5, T Planícies, F2, F3, L/G/O para comparar, U para benchmark. VALIDAR_TAPETE e VALIDAR_MUNDO após fechar editor. Não executar GERAR_MUNDO. Leia docs/TAPETE_01_5_1.md.
 
@@ -53,5 +65,5 @@ Complemento 01.6: IMPORTAR_AMBIENTCG.bat prepara materiais CC0 locais; VALIDAR_A
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: projeto inclui três texturas oficiais e ferramentas de aquisição/processamento dos 14 modelos ainda pendentes. Use IMPORTAR_NOMADE_ASSETS.bat, PROCESSAR_NOMADE_ASSETS.bat, GALERIA_NOMADE.bat, VALIDAR_NOMADE_ASSETS.bat. F8 compara biblioteca 3D; nenhum download necessário para a base anterior.

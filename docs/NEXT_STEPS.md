@@ -1,3 +1,11 @@
+# Situação após 01.6.1
+
+A versão local está pronta para inspeção no [comparador](NOMADE_COMPARAR_01_6_1.html) e no editor com F5. Uma eventual revisão artística pode usar as vistas 09, 10, 11 e 13 para comparar cobertura, troncos, copas e grama ao nível do solo. Preserve o snapshot v001, o nome interno e a lista de 17 IDs em qualquer continuidade. A expansão a outras ilhas e a publicação dependem de escopo próprio.
+
+---
+
+## Histórico de desenvolvimento
+
 # Próxima operação 01.5.1
 1. Fechar editor, backup, aplicar patch na raiz de 01.5. F5 e conferir solo. O alterna refino, L tapete, G tufos; F3 para filas e U (10s) após estabilizar. 2. Fechar editor e executar VALIDAR_TAPETE e VALIDAR_MUNDO; enviar logs. 3. Capturar mesma posição em 01.5 e 01.5.1. Se houver fallback, coletar primeiro erro completo do motor. Não regenerar v001.
 
@@ -44,5 +52,5 @@ Executar IMPORTAR_AMBIENTCG.bat no Windows, confirmar perfil ativo, VALIDAR_AMBI
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: executar importação local dos 14 modelos e Blender, revisar galeria, testar GLBs e máscaras, medir FPS/VRAM e capturar antes/depois. Não expandir a outras ilhas até aprovação visual.

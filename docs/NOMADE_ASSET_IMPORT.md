@@ -1,13 +1,25 @@
-# Importação da biblioteca 01.6.1
+# Uso e reprodução · Nômade 01.6.1
 
-Abra o projeto completo extraído ou aplique o patch sobre uma cópia do projeto completo 01.6 AmbientCG. Os três ZIPs e mapas já estão incluídos. Não regenere o mundo. Para apenas jogar o visual existente, INICIAR.bat e F5.
+A cópia completa já inclui fontes, recibos, texturas, GLBs e configurações de importação. Extraia para uma pasta nova. Abra `phase01/project.godot` no Godot 4.8 e aguarde a importação antes de usar F5. O jogo funciona localmente sem Blender, Python ou conexão de rede. Mantenha o nome interno do projeto para conservar as pinturas existentes. Não execute o gerador do mundo.
 
-Para obter os modelos autorizados, com Godot fechado e internet disponível:
+## Conferência sem reconstruir
 
-1. Instale Python 3.11+ e Blender (gratuito) se necessário. Execute `py -3 -m pip install Pillow numpy`.
-2. `IMPORTAR_NOMADE_ASSETS.bat` — consulta somente os 14 IDs do Poly Haven, baixa glTF/GLB ou Blend e dependências 1K/2K com MD5/tamanho do fornecedor e SHA-256 local. Exibe crédito Powered by Poly Haven. Nenhum 4K/8K solicitado. Cache com retomada por arquivo completo, não por byte; arquivo parcial incompleto reinicia. `--asset pine_tree_01` permite executar um ID autorizado; `--verify` verifica manifesto, fontes, mapas e resultados já existentes; não significa 14 modelos importados. `--terrain-only` atualiza os cinco slots locais.
-3. `PROCESSAR_NOMADE_ASSETS.bat` — selecione Blender.exe, se pedido. O script processa os originais localmente, sem autoexec, triangula, ajusta pivô/escala, propõe quatro malhas LOD e exporta GLBs independentes. Original em `assets/nomade/source/polyhaven` com `.gdignore`; processado em `assets/nomade/processed/models`. O cache é validado em novas execuções. Após falha, preserve/mova a pasta danificada antes de repetir, nunca remova originais sem backup. Um lock comum evita concorrência entre importador e processador. Se o processo encerrar abruptamente, confirme que não está em execução antes de remover `.nomade_import.lock`.
-4. `GALERIA_NOMADE.bat` — importa no Godot e abre a galeria; setas para asset e LOD. Se falta algum modelo, o banco não é ativado. Nenhum modelo genérico é produzido como substituto.
-5. `VALIDAR_NOMADE_ASSETS.bat` — exige explicitamente os modelos e PBR em execução; salva capturas reais dos pontos de inspeção se bem-sucedido. Depois `INICIAR.bat`, F5, I, F8, Y, U e R.
+Na raiz de uma cópia de trabalho, com o editor fechado e o executável de console do Godot 4.8 disponível, use Python 3.11 ou superior. Nesta entrega foi usado Python 3.12. A suíte grava logs e atualiza capturas na própria cópia. Preserve uma cópia das evidências antes de repetir.
 
-Em caso de falha de rede, use o importador novamente; não há download no runtime. F8 permite desligar os modelos novos sem apagar dados. N retorna ao visual 01.5.1. A versão anterior permanece disponível no ZIP original. A API requer User-Agent identificável e crédito visível no aplicativo de aquisição: https://polyhaven.com/our-api e https://github.com/Poly-Haven/Public-API/blob/master/ToS.md. O uso de arquivos CC0 não exige assinatura paga. A fase não foi executada com Blender/Godot neste ambiente; os scripts e a integração são um checkpoint experimental, não uma instalação garantida.
+```powershell
+py -3 -m pip install -r tools/requirements.txt
+py -3 -B tools/import_nomade_assets.py --verify
+py -3 -B tools/validate_nomade_suite.py "C:\Godot\Godot_console.exe" --benchmark
+```
+
+Troque o caminho do exemplo pelo executável local. A suíte roda testes Python, importação, seis validadores headless, galeria, verificação em Forward+, capturas e auditoria das imagens. O argumento opcional `--benchmark` adiciona 33 medições e verifica os dados. Para uma etapa isolada use `--only` com `offline`, `import`, `legacy`, `gallery`, `runtime`, `captures` ou `benchmark`. A auditoria de capturas pode ser executada por `py -3 -B tests/check_nomade_evidence.py` quando os logs gráficos estiverem disponíveis. O relatório de uma nova coleta pode ser salvo em um arquivo novo com `py -3 -B tools/report_nomade_benchmark.py --out docs/medicao_nova.md`. O monitor de memória do Windows foi uma coleta complementar da máquina da entrega.
+
+Sem Python, `GALERIA_NOMADE.bat` permite navegar entre materiais e modelos com as setas horizontais e escolher os LODs com as verticais. `VALIDAR_NOMADE_ASSETS.bat` importa, exige PBR e modelos ativos em Forward+ e executa as capturas em 1920×1080. Os dois atalhos aceitam o caminho do Godot como primeiro argumento.
+
+## Manutenção das fontes
+
+1. Verifique o [manifesto](../resources/nomade/allowed_assets.json), a [origem](NOMADE_ASSETS_LICENSES.md) e os recibos. O comando `--verify` confere o estado existente. A biblioteca completa deve registrar 14 processados e três materiais importados.
+2. Apenas para recuperar fontes ausentes numa cópia, `IMPORTAR_NOMADE_ASSETS.bat` usa o importador limitado aos IDs autorizados. Para uma fonte, use `py -3 tools/import_nomade_assets.py --asset pine_tree_01`. Um ZIP Blend local pode ser fornecido com `--local-zip "fern_02=C:\fontes\fern_02_1k.blend.zip"`. O importador confere nomes, limites e caminhos antes de extrair. `--terrain-only` remapeia os cinco slots a partir dos três materiais existentes.
+3. `PROCESSAR_NOMADE_ASSETS.bat` usa Blender sem interface. A versão testada foi 4.5.9 LTS. Para um único objeto, execute `blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python tools/process_nomade_assets.py -- --asset fern_02`. A receita atual seleciona objetos dos arquivos Blend. Os resultados válidos são reutilizados e os originais ficam sob `.gdignore`.
+4. O importador e o processador compartilham `.nomade_import.lock`. Em caso de interrupção, confira se nenhum processo ainda o usa. Em caso de hash divergente, preserve a pasta afetada e recupere uma cópia confiável. Um hash local detecta mudança em relação ao recibo. Evite pacotes de procedência desconhecida.
+5. Preserve os arquivos `.import` dos GLBs e PNGs para manter os parâmetros de simplificação e compressão. Após mudar uma fonte, valide as quatro malhas e as vistas da galeria antes de comparar as câmeras na ilha.

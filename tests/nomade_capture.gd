@@ -56,6 +56,7 @@ func point(i: int) -> void:
 		explorer.nomade_inspection=2
 		explorer.inspect_nomade()
 		await stabilize()
+		explorer.set_physics_process(true)
 		explorer.toggle_physics()
 		for frame in range(180):
 			await physics_frame
@@ -73,7 +74,6 @@ func point(i: int) -> void:
 			fail("Walk lost contact")
 		print("PASS walk position=",explorer.global_position)
 		explorer.leave_physics()
-		explorer.set_physics_process(true)
 	await stabilize()
 
 func snapshot(tag: String) -> void:
@@ -104,6 +104,7 @@ func measure(i: int,profile: int) -> void:
 	await stabilize()
 	await create_timer(1.0).timeout
 	for trial in range(3):
+		var camera_before: Transform3D=explorer.camera.global_transform
 		var start: Dictionary=explorer.benchmark_context()
 		var samples: PackedFloat64Array=[]
 		var t0: int=Time.get_ticks_usec()
@@ -117,9 +118,9 @@ func measure(i: int,profile: int) -> void:
 		samples.sort()
 		var n: int=samples.size()
 		var end: Dictionary=explorer.benchmark_context()
-		if not settled() or start["position"]!=end["position"] or start["light"]!=end["light"]:
+		if not explorer.camera.global_transform.is_equal_approx(camera_before) or not settled() or start["position"]!=end["position"] or start["light"]!=end["light"]:
 			fail("Unstable measurement")
-		var row: Dictionary={"point":i,"profile":profile,"trial":trial,"duration_s":elapsed,"frames":n,"mean_fps":n/elapsed,"median_ms":samples[n/2],"p95_ms":samples[ceili(n*.95)-1],"start":start,"end":end,"tufts":world.micrograss.count,"decor":world.vegetation_count,"decor_triangles":world.vegetation_triangles,"tuft_triangles":world.micrograss.triangles,"carpet_triangles":world.carpet.triangles}
+		var row: Dictionary={"camera":str(camera_before),"point":i,"profile":profile,"trial":trial,"duration_s":elapsed,"frames":n,"mean_fps":n/elapsed,"median_ms":samples[n/2],"p95_ms":samples[ceili(n*.95)-1],"start":start,"end":end,"tufts":world.micrograss.count,"decor":world.vegetation_count,"decor_triangles":world.vegetation_triangles,"tuft_triangles":world.micrograss.triangles,"carpet_triangles":world.carpet.triangles}
 		stats.store_line(JSON.stringify(row))
 		stats.flush()
 		print("BENCH point=",i," profile=",profile," trial=",trial," fps=",snappedf(n/elapsed,.1)," p95=",snappedf(row["p95_ms"],.01))
@@ -130,7 +131,16 @@ func run() -> void:
 		fail("Requires real Forward+")
 		quit(1)
 		return
-	print("PID ",OS.get_process_id()," size ",root.size)
+	root.content_scale_mode=Window.CONTENT_SCALE_MODE_DISABLED
+	root.borderless=true
+	root.size=Vector2i(1920,1080)
+	await process_frame
+	await RenderingServer.frame_post_draw
+	print("PID ",OS.get_process_id()," size ",root.size," texture ",root.get_texture().get_size())
+	if root.get_texture().get_size()!=Vector2(1920,1080):
+		fail("1080p unavailable")
+		quit(1)
+		return
 	var preview: bool="--preview" in args
 	var bench: bool="--bench" in args
 	var name: String="preview" if preview else ("benchmark" if bench else "captures")
@@ -146,6 +156,8 @@ func run() -> void:
 		return
 	explorer=world.get_node("Explorer") as Controller
 	explorer.ui_layer.hide()
+	explorer.set_process_unhandled_input(false)
+	explorer.set_physics_process(false)
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
 	var points: Array=[9,11,10,8,4] if preview else ([11,1,4,7] if bench else range(14))
 	for i: int in points:

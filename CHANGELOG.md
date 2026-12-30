@@ -1,3 +1,11 @@
+# 01.6.1 · Projeto Thais
+
+A ilha do Nômade recebeu solo PBR, grama Bermuda, dois capins, três tipos de conífera e oito detalhes de vegetação, com quatro níveis por modelo. F8 permite comparar a biblioteca preservando o solo. Veja o [comparador](docs/NOMADE_COMPARAR_01_6_1.html) e os [resultados](docs/TEST_RESULTS.md).
+
+---
+
+## Histórico de desenvolvimento
+
 # 01.5.1 — Densificação e recuperação de terreno
 Grade 120/60/30, lâminas 1,8–4,5 cm e largura base 18 mm, vento reduzido, solo subjacente mais legível. Refino visual a partir dos arrays CPU com validação e fallback; contagem segura de superfícies. Teste de regressão de malha vazia e benchmark separado.
 
@@ -48,7 +56,7 @@ Complemento ambientCG: perfil exclusivo do Nômade com 14 slots, cache ZIP e PBR
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: whitelist de 17 assets, remapeamento de Ground078/Ground110/Grass004 para 5 slots, importador Poly Haven, processamento Blender, galeria, shader de folhagem, integração condicional MultiMesh, comparação F8, validadores e documentação. Sem modelos baixados ou aprovação gráfica.
 
 ## 01.6.1 · Retomada · CP01, 02 e 04 · 2026-12-29 09:03
@@ -70,3 +78,23 @@ Executadas as 59 vistas da galeria em Vulkan Forward+ na RTX 4050. O primeiro te
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 Solo com transição contínua, sombra na base dos troncos e PBR conferido. Distribuição com Bermuda, dois capins, coníferas, flores, musgo, raízes, tocos, arbustos e samambaias. F8 alterna a biblioteca e Shift+C controla também as copas externas.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Seis validadores legados passaram no Godot headless. A primeira série de benchmark foi descartada porque recebeu entrada da câmera e o Windows limitou a altura da janela.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+Os 14 modelos oficiais foram instanciados em teste real com todos os chunks do Nômade em LOD0. A contagem agora identifica as malhas por referência.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+Concluídas 42 capturas a 1920×1080 em 14 posições, cada uma nos modos 01.5.1, biblioteca 01.6 com PBR e 01.6.1. Galeria definitiva com 59 vistas. A caminhada executou 20 passos físicos.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+Concluídas 33 medições de 10 s em quatro vistas, totalizando 42.084 quadros. Medianas em qualidade média de 111,4 FPS nas coníferas, 152,8 na clareira, 119,6 no lago e 175,3 no panorama. A meta de 60 FPS foi superada nessas vistas.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+Integração técnica concluída para os 17 IDs autorizados do Nômade. O projeto editável abre no Godot 4.8 com os materiais, 14 modelos e quatro LODs por modelo. Comparador local, créditos, relatórios e guia de reprodução atualizados.

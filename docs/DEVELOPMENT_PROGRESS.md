@@ -1,3 +1,11 @@
+# Estado local · 01.6.1
+
+Integração e validação técnica da biblioteca concluídas no Nômade. [Checkpoints completos](NOMADE_01_6_1_PROGRESS.md) · [Evidências](TEST_RESULTS.md) · [Medições](NOMADE_ASSET_BENCHMARK.md).
+
+---
+
+## Histórico de desenvolvimento
+
 # Checkpoint 01.5.1
 Base 01.5 intacta nos dados. Log do usuário: surface_get_array_index_len(0), surfaces.size()=0 em world.gd:189. Refino refeito a partir de arrays CPU; validação de índices e canais; fallback à base com colisão preservada; contagem de superfícies segura. Nova densidade 900/225/56,25 candidatos/m² e altura 1,8–4,5 cm. Offline: 2.252 chunks, 74.414 raízes em 11 células, 277 arquivos protegidos idênticos. Falta execução Godot. Próximo: abrir F5, verificar terreno com O ligado/desligado e executar VALIDAR_TAPETE/VALIDAR_MUNDO.
 
@@ -35,7 +43,7 @@ Complemento 01.6: código e perfil adicionados, 11 testes sintéticos Python apr
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: checkpoints 1,2,4 concluídos; implementação preparatória 3,5–13; DNS, Blender e Godot indisponíveis. 14–15 pendentes. Entrega parcial documentada.
 
 ## 01.6.1 · Retomada · CP01, 02 e 04 · 2026-12-29 09:03
@@ -57,3 +65,23 @@ Executadas as 59 vistas da galeria em Vulkan Forward+ na RTX 4050. O primeiro te
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 Solo com transição contínua, sombra na base dos troncos e PBR conferido. Distribuição com Bermuda, dois capins, coníferas, flores, musgo, raízes, tocos, arbustos e samambaias. F8 alterna a biblioteca e Shift+C controla também as copas externas.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Seis validadores legados passaram no Godot headless. A primeira série de benchmark foi descartada porque recebeu entrada da câmera e o Windows limitou a altura da janela.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+Os 14 modelos oficiais foram instanciados em teste real com todos os chunks do Nômade em LOD0. A contagem agora identifica as malhas por referência.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+Concluídas 42 capturas a 1920×1080 em 14 posições, cada uma nos modos 01.5.1, biblioteca 01.6 com PBR e 01.6.1. Galeria definitiva com 59 vistas. A caminhada executou 20 passos físicos.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+Concluídas 33 medições de 10 s em quatro vistas, totalizando 42.084 quadros. Medianas em qualidade média de 111,4 FPS nas coníferas, 152,8 na clareira, 119,6 no lago e 175,3 no panorama. A meta de 60 FPS foi superada nessas vistas.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+Integração técnica concluída para os 17 IDs autorizados do Nômade. O projeto editável abre no Godot 4.8 com os materiais, 14 modelos e quatro LODs por modelo. Comparador local, créditos, relatórios e guia de reprodução atualizados.

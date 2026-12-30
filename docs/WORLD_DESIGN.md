@@ -1,3 +1,11 @@
+# Direção visual · 01.6.1
+
+A revisão visual do Nômade usa os cinco canais de aplicação do solo, Bermuda junto ao terreno, dois capins médios e detalhes de sub-bosque. Coníferas ocupam as âncoras arbóreas existentes. As quatro reservas, a hidrografia, o relevo e as demais ilhas conservam a base v001. [Vistas lado a lado](NOMADE_COMPARAR_01_6_1.html).
+
+---
+
+## Histórico de desenvolvimento
+
 # Cobertura 01.5.1
 11 ilhas elegíveis continuam iguais. Grama 1,8–4,5 cm, grade mais fechada, pequenas aberturas naturais, material base visível. Sem mudanças de geografia, hidrografia, reservas ou altitude.
 
@@ -51,5 +59,5 @@ Nômade: materiais fotogramétricos candidatos de solo florestal, gramado com mu
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: Nômade exclusivamente, Ground078 em solo florestal, Ground110 em solo pedregoso, Grass004 em áreas verdes. Modelos autorizados mapeados a posições anteriores, incluindo coníferas em vez de carvalhos apenas quando o banco estiver completo. Sem mudanças topográficas ou narrativas.

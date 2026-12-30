@@ -1,5 +1,5 @@
 """Execute: blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python tools/process_nomade_assets.py -- [--asset ID].
-Preserves source; single mesh GLB per LOD, original PBR materials, no fabricated geometry.
+Keep sources intact. Export one mesh per LOD, sharing packed maps and sampling the source canopy for foliage cards.
 """
 import sys, argparse, json, shutil, tempfile, math, os
 from pathlib import Path

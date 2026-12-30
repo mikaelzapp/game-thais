@@ -59,3 +59,65 @@ Importação final desta etapa sem erros em import03.log. Em preview02.log, cinc
 scripts/{island,world,carpet_grass,micrograss,controller}.gd, scripts/nomade/{assets,official_assets}.gd, resources/nomade/{terrain,official_foliage}.gdshader, perfis visual_profile e quality_profiles, importações PNG, tests/nomade_capture.gd e tools/validate_nomade_suite.py.
 
 Medir em 1080p, conferir contato físico, integridade das fontes, controles e isolamento das 15 ilhas.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Seis validadores legados passaram no Godot headless. A primeira série de benchmark foi descartada porque recebeu entrada da câmera e o Windows limitou a altura da janela.
+
+Travar entradas apenas no executor de testes. Exigir textura real de 1920×1080, câmera imóvel, mesma luz e filas vazias. Preservar as sessões interativas abertas.
+
+Logs legacy_*.log mostram física nas 16 ilhas, 43 raycasts sob água, 16 de vegetação, 120 de micrograma, 110 de tapete e zero falhas. Os avisos no tapete correspondem à injeção de malha vazia no teste. benchmark_rejected.* não é evidência de desempenho.
+
+tests/nomade_capture.gd, tools/validate_nomade_suite.py e docs/01_6_1/legacy_*.log.
+
+Conferir pares de capturas e medir novamente apenas com a câmera e a resolução corretas.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+Os 14 modelos oficiais foram instanciados em teste real com todos os chunks do Nômade em LOD0. A contagem agora identifica as malhas por referência.
+
+Verificar as 354 âncoras de árvores e amostras de tufo e tapete diretamente na física. Conferir a mesma instância de vegetação e o mesmo material antes e depois em um chunk de cada ilha de controle.
+
+runtime_final.log passou sem erros. 381 testes de contato, 24 combinações de chunk e LOD, quatro reservas, controles em 15 ilhas, F8, copas e retorno à base. Foram 787.547 triângulos nas árvores ativas do ensaio médio, com limite local de 880.000.
+
+tests/validate_nomade.gd, docs/01_6_1/runtime_final.log.
+
+Completar auditoria offline, galeria após compressão e séries 1080p.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+Concluídas 42 capturas a 1920×1080 em 14 posições, cada uma nos modos 01.5.1, biblioteca 01.6 com PBR e 01.6.1. Galeria definitiva com 59 vistas. A caminhada executou 20 passos físicos.
+
+Rejeitar nomes de arquivo normalizados pelo Windows antes da extração e corrigir a fixture que trocava a barra antes do teste. A extração local usa pasta temporária, limites e lista de nomes por ID.
+
+25 testes passaram em unit_final.log. integrity.log verificou os 56 GLBs e 391 arquivos preservados, incluindo os 177 arquivos gerados. evidence.log verificou câmera, luz, filas e resolução. Digests em images.sha256.
+
+tests/{nomade_integrity,check_nomade_evidence,test_nomade_assets,test_import_ambientcg}.py, tools/import_{nomade_assets,ambientcg}.py, docs/screenshots/01_6_1/{gallery,captures} e docs/01_6_1/.
+
+Terminar o protocolo de benchmark e consolidar a documentação de entrega.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+Concluídas 33 medições de 10 s em quatro vistas, totalizando 42.084 quadros. Medianas em qualidade média de 111,4 FPS nas coníferas, 152,8 na clareira, 119,6 no lago e 175,3 no panorama. A meta de 60 FPS foi superada nessas vistas.
+
+Manter o mesmo solo PBR nas comparações com a vegetação 01.6 e informar a carga compartilhada da GPU. As cenas fixas não estimam a pior travessia. O p95 de 19,26 ms em Ultra nas coníferas indica variação mesmo com mediana de 87,7 FPS.
+
+benchmark.log e benchmark.jsonl passaram no verificador de matriz, duração, câmera, luz, resolução e filas em Forward+ 1080p. Pico residente de 1.055,6 MiB no Windows. comparador.log confirmou os 42 caminhos e controles via DOM simulado.
+
+tools/report_nomade_benchmark.py, tools/validate_nomade_suite.py, VALIDAR_NOMADE_ASSETS.bat, docs/NOMADE_ASSET_BENCHMARK.md, docs/NOMADE_COMPARAR_01_6_1.html, docs/01_6_1/{benchmark.log,benchmark.jsonl,working_set.log,comparador.log}.
+
+Verificar importação sem cache e fechar o inventário e pacote local.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+Integração técnica concluída para os 17 IDs autorizados do Nômade. O projeto editável abre no Godot 4.8 com os materiais, 14 modelos e quatro LODs por modelo. Comparador local, créditos, relatórios e guia de reprodução atualizados.
+
+Incluir fontes, recibos, configurações de importação e logs da validação no ZIP. Excluir caches, metadados Git, capturas preliminares e a medição rejeitada. Preservar os originais e manter a entrega local. O arquivo SHA-256 externo e o log de empacotamento são gerados após fechar o ZIP.
+
+A cópia sem .godot importou e passou em Forward+ com os 14 modelos, 381 contatos e controles nas 15 ilhas. Um teste isolado de hash divergente desativou o banco 3D e manteve o PBR e os modelos 01.6. Manifesto da cópia restaurado. Logs clean_import.log, clean_runtime.log e fallback.log. Links internos e contagens do inventário conferidos.
+
+README, ROADMAP, CHANGELOG, docs/{ARCHITECTURE,DECISIONS,DEVELOPMENT_PROGRESS,KNOWN_ISSUES,NEXT_STEPS,TEST_RESULTS,WORLD_DESIGN,FILES_01_6_1}, guias NOMADE_ASSET*, docs/screenshots/01_6_1/README.md, docs/01_6_1/credits.json, docs/01_6_1/files.txt, tools/process_nomade_assets.py.
+
+Entrega local em ../Projeto_Thais_01_6_1_Nomade_validado.zip com SHA-256 ao lado. Sem publicação, geração do mundo ou alteração dos snapshots. Os limites das medições e da verificação visual constam de KNOWN_ISSUES.md.
+
+Conferência após o fechamento do ZIP em docs/01_6_1/package.log. Os 1.217 arquivos passaram por CRC e comparação SHA-256 com a origem. Tamanho de 2.044.658.811 bytes. SHA-256 do pacote 47447817017c75429eb436cd46afff66b9da70265a48b25888693c0ccfa6aaff.

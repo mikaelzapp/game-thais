@@ -43,8 +43,12 @@ class TestImporter(unittest.TestCase):
     def test_zip_traversal_and_windows_names(self):
         for name in ('../evil.png','a/../../evil.png','C:/evil.png','a\\evil.png','CON.png','a//b.png','/evil.png'):
             z=self.root/'bad.zip'
-            with zipfile.ZipFile(z,'w') as f:f.writestr(name,b'bad')
-            with self.assertRaises(ValueError):acg.extract(z,self.root/'bad')
+            # zipfile on Windows converts a backslash on write. Keep the original
+            # member spelling in both the local header and central directory.
+            spelling=name.replace('\\','~')
+            with zipfile.ZipFile(z,'w') as f:f.writestr(spelling,b'bad')
+            if spelling!=name:z.write_bytes(z.read_bytes().replace(spelling.encode(),name.encode()))
+            with self.subTest(name=name),self.assertRaises(ValueError):acg.extract(z,self.root/'bad')
     def test_zip_symlink(self):
         z=self.root/'bad.zip';info=zipfile.ZipInfo('a.png');info.create_system=3;info.external_attr=0o120777<<16
         with zipfile.ZipFile(z,'w') as f:f.writestr(info,'../bad')

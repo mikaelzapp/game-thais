@@ -1,0 +1,107 @@
+{
+  "pine_tree_01": {
+    "authors": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "url": "https://polyhaven.com/a/pine_tree_01",
+    "source": "https://api.polyhaven.com/info/pine_tree_01"
+  },
+  "fir_tree_01": {
+    "authors": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "url": "https://polyhaven.com/a/fir_tree_01",
+    "source": "https://api.polyhaven.com/info/fir_tree_01"
+  },
+  "pine_sapling_medium": {
+    "authors": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "url": "https://polyhaven.com/a/pine_sapling_medium",
+    "source": "https://api.polyhaven.com/info/pine_sapling_medium"
+  },
+  "grass_bermuda_01": {
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "url": "https://polyhaven.com/a/grass_bermuda_01",
+    "source": "https://api.polyhaven.com/info/grass_bermuda_01"
+  },
+  "grass_medium_01": {
+    "authors": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "Modeling"
+    },
+    "url": "https://polyhaven.com/a/grass_medium_01",
+    "source": "https://api.polyhaven.com/info/grass_medium_01"
+  },
+  "grass_medium_02": {
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "url": "https://polyhaven.com/a/grass_medium_02",
+    "source": "https://api.polyhaven.com/info/grass_medium_02"
+  },
+  "moss_01": {
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://polyhaven.com/a/moss_01",
+    "source": "https://api.polyhaven.com/info/moss_01"
+  },
+  "dandelion_01": {
+    "authors": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "Modeling"
+    },
+    "url": "https://polyhaven.com/a/dandelion_01",
+    "source": "https://api.polyhaven.com/info/dandelion_01"
+  },
+  "flower_heliophila": {
+    "authors": {
+      "Jenelle van Heerden": "All"
+    },
+    "url": "https://polyhaven.com/a/flower_heliophila",
+    "source": "https://api.polyhaven.com/info/flower_heliophila"
+  },
+  "flower_empodium": {
+    "authors": {
+      "Jenelle van Heerden": "Photography",
+      "Rico Cilliers": "modeling"
+    },
+    "url": "https://polyhaven.com/a/flower_empodium",
+    "source": "https://api.polyhaven.com/info/flower_empodium"
+  },
+  "fern_02": {
+    "authors": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "url": "https://polyhaven.com/a/fern_02",
+    "source": "https://api.polyhaven.com/info/fern_02"
+  },
+  "shrub_01": {
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "url": "https://polyhaven.com/a/shrub_01",
+    "source": "https://api.polyhaven.com/info/shrub_01"
+  },
+  "pine_roots": {
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://polyhaven.com/a/pine_roots",
+    "source": "https://api.polyhaven.com/info/pine_roots"
+  },
+  "tree_stump_01": {
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://polyhaven.com/a/tree_stump_01",
+    "source": "https://api.polyhaven.com/info/tree_stump_01"
+  }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto Thais · Ilha do Nômade</title>
+<style>
+*{box-sizing:border-box}
+body{background:#101917;color:#f7f5e9;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{max-width:min(96vw,1540px);margin:auto;padding:2vh 0 26px}
+header,.bar,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:normal clamp(26px,3.2vw,42px) Georgia,serif;margin:0 0 .5rem}
+small,.tag{color:#a8c0af;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+.tag{color:#d7c291}
+button,select,a{font:inherit;border:1px solid #425a4e;padding:8px 12px;border-radius:6px;color:inherit;background:#1b2924;text-decoration:none;cursor:pointer}
+button:hover,a:hover,select:hover{border-color:#ebd098}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e7cb94}
+.bar{margin:8px 0 14px}
+#screen{position:relative;aspect-ratio:16/9;width:100%;isolation:isolate;background:#0c1210;overflow:hidden;--pos:50%}
+#screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#screen span{position:absolute;top:14px;padding:5px 10px;background:#0e1d19de;border-radius:4px;font-size:14px;pointer-events:none}
+#left{left:14px}#right{right:14px}
+#handle{height:100%;position:absolute;left:var(--pos);border-left:2px solid #fff4d4;pointer-events:none;box-shadow:1px 0 5px #0007}
+#handle:after{content:"↔";display:grid;place-items:center;position:absolute;width:38px;aspect-ratio:1;border-radius:50%;background:#fff4d4;color:#193328;left:-20px;top:calc(50% - 19px);font-size:23px}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#screen:focus-within{outline:2px solid #e7cb94}
+footer{margin-top:12px;color:#c9d2c8;font-size:14px}
+#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:20px}
+#strip button{text-align:left;padding:0 0 6px;overflow:hidden;font-size:13px}
+#strip img{width:100%;aspect-ratio:16/9;display:block;margin-bottom:6px}
+#strip span{padding:0 7px;display:block}
+[aria-pressed="true"]{border-color:#e7cb94;background:#344638}
+@media(max-width:850px){#strip{grid-template-columns:repeat(3,minmax(0,1fr))}#screen span{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><small>Projeto Thais &nbsp; / &nbsp; Fase 01.6.1</small><h1>Ilha do Nômade</h1></div>
+<div class="tag">Godot 4.8 &nbsp;·&nbsp; Forward+ &nbsp;·&nbsp; 1920 × 1080</div>
+</header>
+<div class="bar">
+<div class="tools">
+<button id="prev" aria-label="Vista anterior">←</button>
+<select id="view" aria-label="Posição da câmera"></select>
+<button id="next" aria-label="Vista seguinte">→</button>
+</div>
+<label>Comparar com
+<select id="version"><option value="original0151">01.5.1 original</option><option value="base016">01.6 com solo PBR</option></select></label>
+</div>
+<div id="screen">
+<img id="after" alt="Ilha do Nômade com biblioteca 01.6.1">
+<img id="before" alt="Mesmo local na versão de comparação">
+<span id="left"></span><span id="right">01.6.1</span>
+<div id="handle"></div>
+<input type="range" min="0" max="100" value="50" aria-label="Divisor entre as capturas">
+</div>
+<footer>
+<div>Arraste a divisória para comparar. A câmera e a luz são iguais. O vento varia entre capturas.</div>
+<div class="tools"><a id="source" target="_blank" rel="noopener">Abrir referência</a><a id="official" target="_blank" rel="noopener">Abrir 01.6.1</a></div>
+</footer>
+<div id="strip" aria-label="Todas as vistas"></div>
+</main>
+<script>
+const names=['Praia inicial','Clareira','Costa da floresta','Colina aberta','Margem do lago','Área da caverna','Área da jangada','Panorama','Solo','Grama','Tronco e raízes','Coníferas','Caminhada','Ao nível da grama']
+const get=id=>document.getElementById(id)
+const folder='screenshots/01_6_1/captures/'
+const file=(id,version)=>folder+String(id).padStart(2,'0')+'_'+version+'.png'
+const view=get('view'),version=get('version'),strip=get('strip')
+function select(i){
+ i=(i+names.length)%names.length
+ view.selectedIndex=i
+ get('left').textContent=version.selectedOptions[0].text
+ get('source').href=get('before').src=file(i,version.value)
+ get('official').href=get('after').src=file(i,'oficial')
+ Array.from(strip.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
+}
+names.forEach((name,i)=>{
+ const label=String(i).padStart(2,'0')+' · '+name
+ view.add(new Option(label,i))
+ const b=document.createElement('button')
+ const img=new Image()
+ img.loading='lazy'
+ img.alt=''
+ img.src=file(i,'oficial')
+ const text=document.createElement('span')
+ text.textContent=label
+ b.append(img,text)
+ b.onclick=()=>select(i)
+ strip.appendChild(b)
+})
+view.onchange=version.onchange=()=>select(view.selectedIndex)
+get('next').onclick=()=>select(view.selectedIndex+1)
+get('prev').onclick=()=>select(view.selectedIndex-1)
+document.querySelector('input').oninput=e=>get('screen').style.setProperty('--pos',e.target.value+'%')
+select(11)
+</script>
+</body>
+</html>

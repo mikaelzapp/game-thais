@@ -1,3 +1,11 @@
+# Entrega local 01.6.1
+
+A [biblioteca do Nômade](docs/NOMADE_ASSETS_01_6_1.md) passou pela integração, importação limpa, testes da ilha, capturas e medições. O [registro](docs/NOMADE_01_6_1_PROGRESS.md) documenta os checkpoints. Extensão a outras ilhas e publicação ficam fora desta entrega.
+
+---
+
+## Histórico de desenvolvimento
+
 # 01.5.1 — Refinamento
 Implementação e validação offline realizadas; compilação Godot, recuperação visual, física e FPS pendentes. Próxima etapa: teste local e screenshots.
 
@@ -44,7 +52,7 @@ Implementação de shaders, presets e controle de apresentação preparada; agua
 Complemento 01.6: importador e integração implementados, downloads reais e aprovação visual pendentes; depois avaliar modelos CC0 e custos gráficos.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1 checkpoint parcial: manifesto e PBR concluídos, aquisição de 14 modelos bloqueada por DNS; processamento, integração em runtime e qualidade gráfica pendentes de execução real.
 
 ## 01.6.1 · Retomada · CP01, 02 e 04 · 2026-12-29 09:03
@@ -66,3 +74,23 @@ Ajustar cobertura, materiais e capturas com streaming real.
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 Medir em 1080p, conferir contato físico, integridade das fontes, controles e isolamento das 15 ilhas.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Conferir pares de capturas e medir novamente apenas com a câmera e a resolução corretas.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+Completar auditoria offline, galeria após compressão e séries 1080p.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+Terminar o protocolo de benchmark e consolidar a documentação de entrega.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+Verificar importação sem cache e fechar o inventário e pacote local.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+Entrega local em ../Projeto_Thais_01_6_1_Nomade_validado.zip com SHA-256 ao lado. Sem publicação, geração do mundo ou alteração dos snapshots. Os limites das medições e da verificação visual constam de KNOWN_ISSUES.md.

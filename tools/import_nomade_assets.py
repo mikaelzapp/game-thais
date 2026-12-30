@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Biblioteca fechada do Nômade. Powered by Poly Haven (https://polyhaven.com)."""
+import stat, tempfile
 import argparse, hashlib, json, os, re, shutil, sys, time, struct, urllib.request, urllib.parse, urllib.error, zipfile
 from pathlib import Path, PurePosixPath
 from datetime import datetime, timezone
@@ -124,6 +125,8 @@ def acquire(entry):
         if rec.get('id')==aid and receipt_valid(folder,rec):return rec
         raise ValueError('Cache inválido; preserve e mova a pasta antes de repetir: '+str(folder))
     meta=api('info/'+aid); data=api('files/'+aid); resolution,row=select(data,entry['preferred_resolution']);name,files=plan(row)
+    if name!=f'{aid}_{resolution}.blend' or any(not Path(k).name.startswith(aid+'_') for k in files):
+        raise ValueError('Pacote incompat?vel com a variante Blender autorizada')
     folder.mkdir(parents=True,exist_ok=True)
     from concurrent.futures import ThreadPoolExecutor
     paths=[(v,local(folder,rel)) for rel,v in files.items()]
@@ -136,62 +139,67 @@ def acquire(entry):
 
 
 
-def infer_main(asset_id, names):
-    stems=[n for n in names if n.lower().endswith(('.blend','.glb','.gltf'))]
-    if stems:
-        for cand in stems:
-            if Path(cand).stem.startswith(asset_id):
-                return cand
-        return stems[0]
-    return None
-
-def safe_zip_members(zf):
+def safe_zip_members(zf, aid):
+    """No overwrites, Windows aliases, links, arbitrary scripts or unbounded extraction."""
+    rows=zf.infolist()
+    if len(rows)>256 or sum(i.file_size for i in rows)>2*MAX:
+        raise ValueError('ZIP acima do limite')
+    seen=set()
     out=[]
-    for name in zf.namelist():
-        safe_rel(name)
-        info=zf.getinfo(name)
-        if info.file_size<0 or info.file_size>MAX: raise ValueError('Membro ZIP acima do limite: '+name)
-        out.append(name)
+    for i in rows:
+        if i.orig_filename!=i.filename:raise ValueError('Nome ZIP normalizado pelo sistema')
+        rel=safe_rel(i.filename)
+        key=rel.as_posix().casefold()
+        if key in seen or stat.S_ISLNK(i.external_attr>>16) or i.flag_bits&1 or i.file_size>MAX:
+            raise ValueError('Membro ZIP inv?lido: '+i.filename)
+        seen.add(key)
+        if i.is_dir() and key=='textures':continue
+        if rel.name in (aid+'_1k.blend',aid+'_2k.blend') and len(rel.parts)==1:
+            out.append(i)
+        elif (rel.parent.as_posix()=='textures' and rel.name.startswith(aid+'_')
+              and rel.suffix.lower() in ('.png','.jpg','.exr') and rel.stem.endswith(('_1k','_2k'))):
+            out.append(i)
+        else:
+            raise ValueError('Membro fora do pacote '+aid+': '+i.filename)
     return out
 
 def ingest_local_zip(entry, zip_path):
-    aid=entry['id']; zip_path=Path(zip_path)
-    if not zip_path.is_file(): raise FileNotFoundError(zip_path)
-    folder=SRC/aid; folder.mkdir(parents=True,exist_ok=True)
-    rp=folder/'receipt.json'
-    source_name='source'+zip_path.suffixes[-2]+zip_path.suffixes[-1] if ''.join(zip_path.suffixes[-2:]).lower()=='.blend.zip' else 'source'+zip_path.suffix
-    dst_zip=folder/source_name
-    if not dst_zip.exists() or digest(dst_zip)!=digest(zip_path): shutil.copy2(zip_path,dst_zip)
-    with zipfile.ZipFile(dst_zip) as zf:
-        members=safe_zip_members(zf)
-        for m in members:
-            target=local(folder,m)
-            target.parent.mkdir(parents=True,exist_ok=True)
-            if m.endswith('/'):
-                target.mkdir(parents=True,exist_ok=True)
-                continue
-            data=zf.read(m)
-            target.write_bytes(data)
-    files={}
-    for path in sorted(folder.rglob('*')):
-        if path.is_file() and path.name!='receipt.json':
-            files[path.relative_to(folder).as_posix()]=digest(path)
-    main=infer_main(aid,files.keys())
-    rec={
-        'id':aid,
-        'main':main,
-        'resolution':'1k',
-        'license':'CC0-1.0',
-        'url':entry['url'],
-        'downloaded_at':datetime.now(timezone.utc).isoformat(),
-        'files':files,
-        'source_sha256':digest(dst_zip),
-        'source_zip':dst_zip.relative_to(P).as_posix(),
-        'ingest':'local-zip'
-    }
-    write(rp,rec)
-    entry.update(status='downloaded',resolution='1k',original_files=[(folder/k).relative_to(P).as_posix() for k in files],sha256=rec['source_sha256'],authors={},materials=None,triangles=None,lods=[],error=None)
+    aid=entry['id']
+    if aid not in MODELS:raise ValueError('Modelo n?o autorizado')
+    archive=Path(zip_path)
+    folder=SRC/aid
+    checksum=digest(archive)
+    if folder.exists():
+        rec=json.loads((folder/'receipt.json').read_text(encoding='utf-8'))
+        if rec.get('id')==aid and rec.get('source_sha256')==checksum and receipt_valid(folder,rec):
+            return rec
+        raise ValueError('Fonte j? existente, preservada: '+aid)
+    with tempfile.TemporaryDirectory(dir=SRC.parent) as tmp:
+        stage=Path(tmp)/aid
+        stage.mkdir()
+        with zipfile.ZipFile(archive) as zf:
+            members=safe_zip_members(zf,aid)
+            models=[i.filename for i in members if i.filename.endswith('.blend')]
+            if len(models)!=1 or len(members)<2:raise ValueError('Pacote incompleto')
+            main=models[0]
+            resolution=Path(main).stem.rsplit('_',1)[1]
+            for info in members:
+                target=local(stage,info.filename)
+                if not target.stem.endswith('_'+resolution):raise ValueError('Resolu??es misturadas')
+                target.parent.mkdir(parents=True,exist_ok=True)
+                with zf.open(info) as src,target.open('xb') as out:
+                    shutil.copyfileobj(src,out,length=1024**2)
+        shutil.copy2(archive,stage/'source.blend.zip')
+        files={p.relative_to(stage).as_posix():digest(p) for p in sorted(stage.rglob('*')) if p.is_file()}
+        rec=dict(id=aid,main=main,resolution=resolution,license='CC0-1.0',url=entry['url'],
+                 downloaded_at=datetime.now(timezone.utc).isoformat(),files=files,source_sha256=checksum,
+                 source_zip=(folder/'source.blend.zip').relative_to(P).as_posix(),ingest='local-zip')
+        write(stage/'receipt.json',rec)
+        stage.rename(folder)
+    entry.update(status='downloaded',resolution=resolution,original_files=[(folder/k).relative_to(P).as_posix() for k in files],
+                 sha256=checksum,authors={},materials=None,triangles=None,lods=[],processed_files={})
     return rec
+
 def terrain_manifest(m):
     import import_ambientcg as acg
     p=acg.verify_profile(); layers=p['layers']; ids={v['asset_id'] for v in layers.values()}
@@ -213,14 +221,23 @@ def verify(m):
             if digest(local(P,e['original_files'][0]))!=e['sha256']: raise ValueError('ZIP divergente')
         elif e['status'] in ('downloaded','processed'):
             f=SRC/e['id'];r=json.loads((f/'receipt.json').read_text(encoding='utf-8'))
-            if not receipt_valid(f,r):raise ValueError('Fonte alterada: '+e['id'])
+            if r.get('id')!=e['id'] or r.get('main') not in r['files'] or not receipt_valid(f,r):
+                raise ValueError('Fonte alterada: '+e['id'])
+            if e['status']=='processed':
+                folder=OUT/'models'/e['id']
+                result=json.loads((folder/'receipt.json').read_text(encoding='utf-8'))
+                paths={(folder/k).relative_to(P).as_posix():v for k,v in result['files'].items()}
+                if (result['id']!=e['id'] or result['source_sha256']!=r['files'] or result['lods']!=e['lods']
+                    or paths!=e['processed_files'] or len(e['lods'])!=4):
+                    raise ValueError('Recibo do modelo divergente: '+e['id'])
     for base in (SRC,OUT/'models',P/'assets/nomade/ambientcg/library',P/'assets/nomade/ambientcg/source_cache'):
         if base.exists():
             unknown={x.name for x in base.iterdir() if x.is_dir()}-(TERRAIN if 'ambientcg' in base.parts else MODELS.keys())
             if unknown:raise ValueError('IDs não autorizados: '+str(unknown))
     import import_ambientcg as acg
     profile=acg.verify_profile()
-    if {v['asset_id'] for v in profile['layers'].values()}!=TERRAIN:raise ValueError('Seleção PBR fora da biblioteca')
+    from import_ambientcg_local import SLOTS
+    if {k:v['asset_id'] for k,v in profile['layers'].items()}!=SLOTS:raise ValueError('Seleção PBR fora da biblioteca')
     print('PASS manifesto e hashes; modelos processados:',sum(e['status']=='processed' for e in m['assets']))
 
 def main():
@@ -241,12 +258,12 @@ def main():
             if aid not in MODELS: raise ValueError('Asset local não autorizado: '+aid)
             local_specs[aid]=raw
         for e in m['assets']:
-            if e['id'] not in MODELS or (args.asset and e['id']!=args.asset):continue
+            if e['id'] not in MODELS or (args.asset and e['id']!=args.asset) or (local_specs and e['id'] not in local_specs):continue
             try:
                 if e['id'] in local_specs:
                     ingest_local_zip(e, local_specs[e['id']])
                 else:
-                    r=acquire(e);e.update(status='downloaded' if e['status']!='processed' else 'processed',resolution=r['resolution'],original_files=[(SRC/e['id']/k).relative_to(P).as_posix() for k in r['files']],sha256=r['files'],authors=r.get('authors',{}))
+                    r=acquire(e);e.update(status='downloaded' if e['status']!='processed' else 'processed',resolution=r['resolution'],original_files=[(SRC/e['id']/k).relative_to(P).as_posix() for k in r['files']],sha256=r.get('source_sha256',r['files']),authors=r.get('authors',{}))
                 e.pop('error',None);print('PASS',e['id'],flush=True)
             except Exception as exc:
                 failed+=1;e['error']=str(exc);print('ERRO',e['id'],exc,flush=True)

@@ -1,3 +1,11 @@
+# Arquitetura ativa · Nômade 01.6.1
+
+Somente a ilha com o ID `nomade` recebe a biblioteca visual. `scripts/nomade/assets.gd` carrega o perfil PBR e planeja os LODs das árvores. `official_assets.gd` valida a lista de IDs, os arquivos de cada modelo e os materiais. Terreno, micrograma e tapete consultam a biblioteca da própria ilha. Cada grupo MultiMesh reutiliza uma malha preparada. Uma falha na biblioteca 3D preserva a seleção anterior do terreno e mantém disponíveis os modelos 01.6. As fontes ficam isoladas por `.gdignore`. [Detalhes de integração](NOMADE_ASSETS_01_6_1.md).
+
+---
+
+## Histórico de desenvolvimento
+
 # Renderização 01.5.1
 Refino de arrays CPU conhecidos (vértices, normais, cor, UV2, índice), validação de cardinalidade e índice; fallback base. `ensure_visual` protege o streaming e a contagem. Colisão continua na base. Grade de tapete aninhada 120/60/30 com limites próprios.
 
@@ -29,5 +37,5 @@ A região distante usa proxy de 32x32; dentro de 4200m começa a geração progr
 Complemento ambientCG: source_cache não importado; library possui conversões e recibos; active.json publicado atomicamente; biblioteca local verifica hashes e não modifica recursos globais.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: OfficialAssets (scripts/nomade/official_assets.gd) verifica manifesto e GLBs e carrega sob demanda, somente através do banco local Nômade; scripts compartilhados têm guardas de island.nomade_assets. A camada Bermuda usa a mesma indexação seca e conta superfícies reais. Nenhuma alteração física.

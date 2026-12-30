@@ -37,6 +37,8 @@ func run() -> void:
 				for l in range(4):
 					check(world.nomade_assets.official.get_mesh(id,l)!=null,"GLB/LOD invalido: "+id+"/"+str(l))
 	var explorer: Controller=world.get_node("Explorer") as Controller
+	explorer.set_process_unhandled_input(false)
+	explorer.set_physics_process(false)
 	var island: Island=world.nomade
 	var original: Material=island.original_surface
 	var others: Dictionary={}
@@ -65,29 +67,70 @@ func run() -> void:
 		check(tile["node"].material_override==world.nomade_assets.terrain_mat,"Material de chunk local incorreto")
 	island.proxy.hide()
 	island.region_active=true
-	# Verify a non-Nomade chunk really uses original resource, not just its stored profile.
-	var control: Island=world.islands[1]
-	var control_tile: Dictionary=control.tiles[0]
-	control.set_tile(control_tile,0,false)
-	world.apply_debug(control_tile["node"],control_tile)
-	control.build_vegetation(control_tile,true)
-	var control_node: Node=control_tile["node"]
-	var control_group: Node=control_node.get_node_or_null("Vegetacao")
+	# Exercise the actual LOD0 resources of all 15 controls. No writes to brushes or geography.
+	var controls: Array[Dictionary]=[]
+	for other: Island in world.islands:
+		if other==island:
+			continue
+		var tile: Dictionary=other.tiles[0]
+		other.set_tile(tile,0,false)
+		world.apply_debug(tile["node"],tile)
+		other.build_vegetation(tile,true)
+		var mi: MeshInstance3D=tile["node"]
+		check(mi.mesh.get_surface_count()>0 and mi.material_override==other.surface_material and other.nomade_assets==null,"Control material")
+		check(world.carpet.official_mesh(other,0)==null,"Bermuda escaped to "+str(other.data["id"]))
+		controls.append({"tile":tile,"node":mi,"group":mi.get_node_or_null("Vegetacao"),"mat":mi.material_override})
+	var bank=world.nomade_assets
+	var official=bank.official
+	var required: bool="--official-required" in OS.get_cmdline_user_args()
+	var lookup: Dictionary={}
+	for key: String in official.cache:
+		lookup[official.cache[key]]=key.get_slice("/",0)
+	if required and official.ready:
+		for q in range(4):
+			bank.quality=q
+			bank.focus_key=""
+			var planned: int=bank.plan_forest(island.tiles,island.vegetation_index,island.vegetation_data,Vector3(82,26,-34))
+			check(planned<=int(bank.cfg["official_tree_triangle_cap"][q]) and bank.tree_levels.size()==354,"Tree cap or missing anchors")
+			print("quality=",q," reserved=",planned," count=",bank.tree_levels.size())
+		bank.quality=1
+		bank.plan_forest(island.tiles,island.vegetation_index,island.vegetation_data,Vector3(82,26,-34))
 	var physical: Array=[]
 	for tile: Dictionary in island.tiles:
 		physical.append(tile["body"])
 		tile["nomade_tree_lod"]=0
 		island.build_vegetation(tile,true)
+	await physics_frame
+	await physics_frame
 	var new_trees: int=0
+	var touched: Dictionary={}
+	var ray_count: int=0
+	var used: int=0
 	for tile: Dictionary in island.tiles:
 		var group: Node=tile["node"].get_node_or_null("Vegetacao")
-		if group!=null:
-			for child: Node in group.get_children():
-				if str(child.name).begins_with("Nomade_pine_") or str(child.name).begins_with("Nomade_oak_") or str(child.name).begins_with("Nomade_Oficial_pine_") or str(child.name).begins_with("Nomade_Oficial_fir_"):
-					var mm: MultiMeshInstance3D=child as MultiMeshInstance3D
-					if mm!=null:
-						new_trees+=mm.multimesh.instance_count
-	check(new_trees>0,"Nenhuma arvore 01.6 instanciada")
+		if group==null:
+			continue
+		for child: MultiMeshInstance3D in group.get_children():
+			var mm: MultiMesh=child.multimesh
+			var id: String=lookup.get(mm.mesh,"")
+			if not id.is_empty():
+				touched[id]=int(touched.get(id,0))+mm.instance_count
+			if id in ["pine_tree_01","fir_tree_01","pine_sapling_medium"]:
+				used+=mm.instance_count*official.mesh_triangles(mm.mesh)
+				new_trees+=mm.instance_count
+				for idx in range(mm.instance_count):
+					var tr: Transform3D=mm.get_instance_transform(idx)
+					var anchor: Vector3=tr.origin+Vector3.UP*.085*tr.basis.y.length()/1.08
+					check(contact(island,anchor,.015),"Tree off support "+str(anchor))
+					ray_count+=1
+			elif not required and (str(child.name).begins_with("Nomade_pine_") or str(child.name).begins_with("Nomade_oak_")):
+				new_trees+=mm.instance_count
+	if required:
+		check(new_trees==354,"Missing tree anchors")
+		check(used<=int(bank.cfg["official_tree_triangle_cap"][1]),"Active tree cost")
+		print("PASS tree anchors tested=",ray_count," active triangles=",used," tree cap=",bank.cfg["official_tree_triangle_cap"][1])
+	else:
+		check(new_trees>0,"Nenhuma arvore 01.6 instanciada")
 	# Sample the new grass using a real dry triangle patch; no user:// write.
 	var src: Dictionary=world.micrograss.source(island)
 	check(not src.is_empty(),"Indice seco ausente")
@@ -125,16 +168,52 @@ func run() -> void:
 		check(DirAccess.make_dir_recursive_absolute(capture_dir)==OK,"Pasta de captura indisponível")
 		var capture: Image=root.get_texture().get_image()
 		check(capture!=null and not capture.is_empty() and capture.save_png(capture_dir+"/"+capture_name+".png")==OK,"Falha ao salvar captura gráfica real")
-	if "--official-required" in OS.get_cmdline_user_args():
-		var capture_dir: String=ProjectSettings.globalize_path("res://docs/screenshots/01_6_1")
-		check(DirAccess.make_dir_recursive_absolute(capture_dir)==OK,"Pasta de captura indisponivel")
-		if world.nomade_assets.official.ready:
-			for i in range(10):
-				explorer.inspect_nomade()
-				await physics_frame
-				await RenderingServer.frame_post_draw
-				var image: Image=root.get_texture().get_image()
-				check(image!=null and image.save_png(capture_dir+"/vista_%02d.png" % i)==OK,"Captura falhou")
+	if required and official.ready:
+		for child: MultiMeshInstance3D in grass_group.get_children():
+			var mm: MultiMesh=child.multimesh
+			for i in range(mini(mm.instance_count,24)):
+				check(contact(island,mm.get_instance_transform(i).origin,.03),"Micrograss support")
+				ray_count+=1
+		var close: Vector3=island.to_global(Vector3(56.25,23.3,-7.8125))
+		world.carpet.force_refresh=true
+		world.carpet.refresh(world.islands,close,1,true)
+		var checked: int=0
+		for item: Dictionary in world.carpet.jobs:
+			if item["island"]!=island:
+				continue
+			var job: Dictionary=world.carpet.begin(item)
+			while not world.carpet.step_work(job,400,Time.get_ticks_usec()+100000):
+				pass
+			if job["count"]==0:
+				continue
+			world.carpet.finish(job)
+			var patch: Dictionary=world.carpet.active[item["key"]]
+			var mm: MultiMesh=patch["node"].multimesh
+			check(lookup.get(mm.mesh)=="grass_bermuda_01","Wrong carpet model")
+			touched["grass_bermuda_01"]=mm.instance_count
+			var buffer: PackedFloat32Array=mm.buffer
+			for i in range(mm.instance_count):
+				var p: Vector3=Vector3(buffer[i*16+3],buffer[i*16+7],buffer[i*16+11])
+				check(contact(island,p,.014) and world.micrograss.allowed_root(island,p),"Bermuda outside dry support")
+				checked+=1
+			break
+		check(checked>0,"No official dry patch")
+		for id: String in official.IDS:
+			check(touched.has(id),"Missing official instance "+id)
+		print("Official instances in test ",JSON.stringify(touched)," samples=",ray_count+checked)
+		bank.foliage=false
+		bank.update_quality()
+		check(official.crowns.size()==12,"Canopy materials")
+		for crown: ShaderMaterial in official.crowns:
+			check(not crown.get_shader_parameter("show_foliage"),"Foliage toggle")
+		bank.foliage=true
+		bank.update_quality()
+		official.ready=false
+		world.refresh_nomade_visual()
+		check(world.carpet.official_mesh(island,0)==null and island.surface_material==bank.terrain_mat,"F8 rollback")
+		official.ready=true
+		world.refresh_nomade_visual()
+		check(world.carpet.official_mesh(island,0)!=null,"F8 restore")
 	grass_group.queue_free()
 	world.nomade_assets.baseline=true
 	world.refresh_nomade_visual()
@@ -146,7 +225,10 @@ func run() -> void:
 		if other!=island:
 			var refs: Array=others[other.data["id"]]
 			check(other.surface_material==refs[0] and other.proxy.material_override==refs[1] and other.nomade_assets==refs[2],"Alteracao fora do Nomade")
-	check(control_tile["node"]==control_node and control_node.get_node_or_null("Vegetacao")==control_group,"Grupo de outra ilha invalidado")
+	for c: Dictionary in controls:
+		check(c["tile"]["node"]==c["node"] and c["node"].get_node_or_null("Vegetacao")==c["group"] and c["node"].material_override==c["mat"],"Grupo de outra ilha invalidado")
+	check(controls.size()==15,"Controles insuficientes")
+	print("Runtime controls=",controls.size()," terrain LODs=24 markers=",island.markers.get_child_count())
 	check(world.atmosphere.title()==light,"Iluminacao global alterada")
 	check(world.micrograss.user_brushes==saved_micro and world.carpet.user_brushes==saved_carpet,"Pinturas alteradas")
 	world.nomade_assets.baseline=false
@@ -158,3 +240,9 @@ func run() -> void:
 	world.queue_free()
 	await process_frame
 	quit(0 if failures==0 else 1)
+
+func contact(island: Island,p: Vector3,tolerance: float) -> bool:
+	var world_point: Vector3=island.to_global(p)
+	var query: PhysicsRayQueryParameters3D=PhysicsRayQueryParameters3D.create(world_point+Vector3.UP,world_point-Vector3.UP,1)
+	var hit: Dictionary=island.get_world_3d().direct_space_state.intersect_ray(query)
+	return not hit.is_empty() and absf(hit["position"].y-world_point.y)<=tolerance

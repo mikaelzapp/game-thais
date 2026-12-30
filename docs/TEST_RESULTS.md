@@ -1,3 +1,22 @@
+# Resultados · 01.6.1
+
+| Ensaio | Resultado documentado |
+|---|---|
+| [Python](01_6_1/unit_final.log) | 25 testes aprovados. O PowerShell identificou a saída de progresso em stderr como NativeCommandError. O executor unittest terminou com OK. |
+| [Integridade](01_6_1/integrity.log) | 391 arquivos protegidos idênticos, incluindo os 177 de generated. 56 GLBs válidos com LODs decrescentes. |
+| Blender | [Primeiro lote de 13](01_6_1/blender03.log) e [correção de raízes](01_6_1/blender04.log) com 14 modelos processados e recibos conferidos. |
+| Godot headless | [Física nas 16 ilhas](01_6_1/legacy_godot.log), [43 raios sob água](01_6_1/legacy_refinement.log), [16 amostras de vegetação](01_6_1/legacy_vegetation.log), [quatro perfis de atmosfera](01_6_1/legacy_atmosphere.log), [120 raios de micrograma](01_6_1/legacy_micrograss.log) e [110 de tapete](01_6_1/legacy_carpet.log) sem falhas. O teste de tapete injeta uma malha vazia para verificar recuperação. |
+| [Godot Forward+](01_6_1/runtime_final.log) | 14 modelos instanciados, 381 verificações de contato, 24 combinações de chunk e LOD, quatro reservas e controles em 15 ilhas. Perfil médio com 787.547 triângulos de árvores sob limite de 880.000. |
+| Primeira abertura | [Importação sem cache](01_6_1/clean_import.log) e [execução gráfica](01_6_1/clean_runtime.log) da cópia independente sem erros. [Teste negativo](01_6_1/fallback.log) rejeitou um hash incorreto da cópia e preservou os modelos 01.6 com PBR ativo. |
+| Imagens | [42 capturas](01_6_1/captures.log) de 14 posições, caminhada com 20 passos, [59 vistas da galeria](01_6_1/gallery_final.log), [verificação das câmeras](01_6_1/evidence.log) e [SHA-256 das imagens](01_6_1/images.sha256). O [teste dos controles do comparador](01_6_1/comparador.log) usou um DOM simulado em Node. |
+| [Benchmark](NOMADE_ASSET_BENCHMARK.md) | 33 medições de 10 s ou mais a 1920×1080, com 42.084 quadros. A série anterior com altura reduzida e interferência de entrada foi descartada. |
+
+Os resultados desta tabela se referem ao projeto editável em Godot 4.8. A [documentação da biblioteca](NOMADE_ASSETS_01_6_1.md) detalha o alcance dos testes e o [guia de reprodução](NOMADE_ASSET_IMPORT.md) lista os comandos.
+
+---
+
+## Histórico de desenvolvimento
+
 # Testes 01.5.1
 Executado `python tests/validate_carpet.py <ZIP 01.5>`: PASS 2.252 chunks, 11 células, 74.414 raízes determinísticas (1,8–4,5 cm, 34,6–795,7 raízes/m² nas amostras), 277 arquivos protegidos byte-idênticos, LODs aninhados, exclusões e limpeza. `python -m py_compile tests/validate_carpet.py` PASS. Ver validation_carpet_0151.log. Teste Godot preparado para injetar malha sem superfícies e recuperar base mantendo corpo físico; não executado. Sem FPS novo.
 
@@ -46,7 +65,7 @@ Complemento 01.6: 11 testes Python com fixtures sintéticas, todos PASS. API rea
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: 12 testes novos e 11 anteriores passaram (Python; downloads simulados exceto os três ZIPs reais locais). 177 arquivos generated/ idênticos ao ZIP anterior. DNS falhou para pine_tree_01; nenhum Blender/Godot/benchmark/captura executado. Logs validation_nomade_assets_0161.log e nomade_api_attempt_0161.log.
 
 ## 01.6.1 · Retomada · CP01, 02 e 04 · 2026-12-29 09:03
@@ -68,3 +87,25 @@ gallery.log registra 59 vistas. runtime01.log registrou solo 1024 e biblioteca a
 ## 01.6.1 · CP07–13 · integração e LOD · 2026-12-29 09:13
 
 Importação final desta etapa sem erros em import03.log. Em preview02.log, cinco câmeras reais 1280×720 com streaming concluído. Revisão das imagens levou a ajustes de sombreamento, raízes e cobertura. Medição formal pendente.
+
+## 01.6.1 · CP14 · regressão e correção de captura · 2026-12-29 14:06
+
+Logs legacy_*.log mostram física nas 16 ilhas, 43 raycasts sob água, 16 de vegetação, 120 de micrograma, 110 de tapete e zero falhas. Os avisos no tapete correspondem à injeção de malha vazia no teste. benchmark_rejected.* não é evidência de desempenho.
+
+## 01.6.1 · CP14 · validação Forward+ · 2026-12-29 14:07
+
+runtime_final.log passou sem erros. 381 testes de contato, 24 combinações de chunk e LOD, quatro reservas, controles em 15 ilhas, F8, copas e retorno à base. Foram 787.547 triângulos nas árvores ativas do ensaio médio, com limite local de 880.000.
+
+## 01.6.1 · CP14 · integridade e imagens · 2026-12-29 14:10
+
+25 testes passaram em unit_final.log. integrity.log verificou os 56 GLBs e 391 arquivos preservados, incluindo os 177 arquivos gerados. evidence.log verificou câmera, luz, filas e resolução. Digests em images.sha256.
+
+## 01.6.1 · CP15 · desempenho e comparação · 2026-12-29 14:16
+
+benchmark.log e benchmark.jsonl passaram no verificador de matriz, duração, câmera, luz, resolução e filas em Forward+ 1080p. Pico residente de 1.055,6 MiB no Windows. comparador.log confirmou os 42 caminhos e controles via DOM simulado.
+
+## 01.6.1 · CP16 · entrega local · 2026-12-29 14:19
+
+A cópia sem .godot importou e passou em Forward+ com os 14 modelos, 381 contatos e controles nas 15 ilhas. Um teste isolado de hash divergente desativou o banco 3D e manteve o PBR e os modelos 01.6. Manifesto da cópia restaurado. Logs clean_import.log, clean_runtime.log e fallback.log. Links internos e contagens do inventário conferidos.
+
+Conferência após o fechamento do ZIP em docs/01_6_1/package.log. Os 1.217 arquivos passaram por CRC e comparação SHA-256 com a origem. Tamanho de 2.044.658.811 bytes. SHA-256 do pacote 47447817017c75429eb436cd46afff66b9da70265a48b25888693c0ccfa6aaff.

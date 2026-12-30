@@ -49,6 +49,25 @@ class TestNomade(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)/'a.glb';data=json.dumps({'images':[{'uri':'../bad.jpg'}]}).encode();data+=b' ' *((-len(data))%4);p.write_bytes(struct.pack('<4sII',b'glTF',2,20+len(data))+struct.pack('<I4s',len(data),b'JSON')+data)
             with self.assertRaises(ValueError):a.validate_gltf(p)
+    def test_zip_allowlist(self):
+        import zipfile
+        def read(names):
+            buf=io.BytesIO()
+            with zipfile.ZipFile(buf,'w') as z:
+                for name in names:z.writestr(name,b'fixture')
+            with zipfile.ZipFile(buf) as z:return a.safe_zip_members(z,'fern_02')
+        valid=['fern_02_1k.blend','textures/fern_02_diff_1k.jpg']
+        self.assertEqual(len(read(valid)),2)
+        for bad in ('../test','texture.exe','textures/fern_02_diff_1k.JPG','x_1k.blend','fern_02_8k.blend','textures/fern_02_1k.py'):
+            with self.subTest(name=bad), self.assertRaises(ValueError):read(valid+[bad])
+
+    def test_all_models(self):
+        m=a.get_manifest()
+        self.assertEqual({e['id'] for e in m['assets'] if e['status']=='processed'},set(a.MODELS))
+        for e in m['assets']:
+            if e['id'] in a.MODELS:
+                self.assertEqual([r['lod'] for r in e['lods']],list(range(4)))
+
     def test_real_terrain(self):
         m=a.get_manifest();a.verify(m)
         self.assertEqual(sum(x['status']=='imported' for x in m['assets']),3)

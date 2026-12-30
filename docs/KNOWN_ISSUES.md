@@ -1,3 +1,15 @@
+# Limitações verificáveis · 01.6.1
+
+- As raízes vêm de digitalização aberta e as flores distantes têm malhas muito simples. A troca de LOD pode ser perceptível. A conferência física cobre as 354 âncoras de árvores e 27 amostras de grama.
+- No perfil Ultra, o p95 mediano das coníferas foi 19,26 ms, acima do intervalo de 16,67 ms de 60 FPS. Os [ensaios](NOMADE_ASSET_BENCHMARK.md) medem câmeras fixas com GPU compartilhada.
+- A execução validada usa arquivos soltos no editor e no projeto Godot. Uma exportação PCK precisa preservar os arquivos lidos diretamente para conferir hashes. Essa modalidade não foi testada.
+- Um hash identifica alterações em relação aos recibos disponíveis. A origem dos 12 ZIPs locais está documentada pelos recibos e arquivos extraídos. Os ZIPs originais desses 12 modelos não acompanham a pasta.
+- Os bloqueios antigos de DNS e de ausência de Blender e Godot foram resolvidos nesta máquina. Consulte o [registro](NOMADE_01_6_1_PROGRESS.md).
+
+---
+
+## Histórico de desenvolvimento
+
 # 01.5.1 — Pendências
 Log comprova consulta a malha vazia, não a causa exata da criação. Alterada a construção e adicionada recuperação; confirmar no Godot que nenhum fallback é necessário em operação normal e que não há novos erros de mesh. Se fallback ocorrer, registrar primeiro erro completo. Mais densidade pode reduzir FPS, e o alcance efetivo depende das cotas. Máscaras conservadoras preservam praias, água e reservas. Aparência do solo e transições não verificadas graficamente.
 
@@ -39,5 +51,5 @@ ambientCG: sem download real, sem compilação/renderização, sem benchmark ou 
 Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materiais 01.6 preservados. Veja `docs/NOMADE_AMBIENTCG_LOCAL.md` (ou `NOMADE_AMBIENTCG_LOCAL.md` dentro de docs). Esta atualização sucede as notas anteriores de ausência de assets. Testes gráficos pendentes.
 
 
-## Atualização 01.6.1 — biblioteca oficial
+## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: zero GLBs externos processados, pipeline Blender/GLTF e GDScript/shaders não executados; qualidade de silhuetas/raízes, variantes, atlas, LOD3 impostor, comparação integral, captura, FPS e isolamento runtime não comprovados. A base anterior continua visível até importação.
