@@ -174,3 +174,35 @@ Após revisão das linhas de visão, a população final é de 2.727 árvores, 2
 ## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
 
 Guia de operação, galeria navegável, comparador offline, licença por arquivo, registros de testes e medição consolidados. Os 14 checkpoints da 01.7A estão registrados.
+
+## 01.8 · CP01 · Diagnóstico · 2026-12-31 00:12
+
+Base 2741aca, FOREST CP14 e Thais World Editor ativo. 101 originais inventariados e 737 arquivos de referência.
+
+## 01.8 · CP02 · Solo e rochas · 2026-12-31 00:15
+
+Campos de copas, coníferas e pedras, umidade, insolação, declive e exclusões locais. POM próximo e deslocamento de pedras por FBM com limite de 5,3 cm.
+
+## 01.8 · CP03 · Vegetação · 2026-12-31 00:16
+
+Grama com exclusão de solo morto, margens, pedras e reservas. Ajustes de vento, transmissão, sombra e oclusão por copa. Histerese dos LODs da expansão e detalhes de chão em lotes de 16 m.
+
+## 01.8 · CP04 · Lago · 2026-12-31 00:18
+
+Água local com refração limitada por profundidade, absorção por canal, dispersão aproximada, duas ondas, espuma, cáusticas e câmera planar espelhada.
+
+## 01.8 · CP05 · Atmosfera e luz · 2026-12-31 00:19
+
+Cinco horários e climas locais, cascatas, sombras de contato por SSAO, SSIL em Ultra e Cinemático, ambiente de câmera e seis volumes de névoa com ruído animado.
+
+## 01.8 · CP06 · Partículas e pós-processamento · 2026-12-31 04:49
+
+Nove emissores GPU reutilizáveis, fogueira de referência na reserva sem colisão, interação de margem, vagalumes, folhas, insetos e poeira. Iluminação HDR interna, Filmic e glow por limiar.
+
+## 01.8 · CP07 · Editor e persistência · 2026-12-31 04:57
+
+O painel usa os mapas e materiais do Nômade, biblioteca de 108 modelos com miniatura, busca e filtros, cinco perfis, LOD manual e automático, pintura contínua e proteção por região. A camada opcional nomade018 mantém o esquema 1 e as posições manuais.
+
+## 01.8 · CP08 · Otimização, validação e entrega local · 2026-12-31 10:25
+
+01.8 integrada na cena de inspeção do Nômade v001. Cinco perfis medidos, controle local por F12, Y e P, editor com edição regional, comparador HTML e 17 pares de capturas reais. O jogo inicia em Médio quando não há preferência salva.

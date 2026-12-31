@@ -222,8 +222,21 @@ func _unhandled_input(event: InputEvent) -> void:
 						world.nomade_assets.baseline=false
 					world.refresh_nomade_visual()
 					nomade_notice()
+			KEY_F12:
+				if world.reborn and world.reborn.graphics:
+					var gfx=world.reborn.graphics
+					gfx.enabled=not gfx.enabled
+					world.refresh_nomade_visual()
+					grass_notice="Nômade 01.8" if gfx.enabled else "Floresta 01.7A"
+					grass_notice_time=Time.get_ticks_msec()+3000
 			KEY_Y:
-				if world.nomade_assets.ok:
+				if world.reborn and world.reborn.graphics and world.reborn.graphics.enabled:
+					var gfx=world.reborn.graphics
+					gfx.set_profile((gfx.profile+1)%5)
+					world.refresh_nomade_visual()
+					grass_notice="01.8 · "+gfx.NAMES[gfx.profile]
+					grass_notice_time=Time.get_ticks_msec()+3500
+				elif world.nomade_assets.ok:
 					world.nomade_assets.quality=(world.nomade_assets.quality+1)%4
 					world.refresh_nomade_visual()
 					nomade_notice()
@@ -287,7 +300,7 @@ func paint_grass(erase: bool) -> void:
 
 func benchmark_context() -> Dictionary:
 	var size: Vector2 = get_viewport().get_visible_rect().size
-	return {"forest":world.reborn.forest.metrics() if world.reborn and world.reborn.forest and world.reborn.forest.live else {},"reborn":world.reborn.metrics() if world.reborn and world.reborn.active else {},"revision":"01.7A" if world.reborn and world.reborn.forest and world.reborn.forest.live else "01.7" if world.nomade_assets.reborn_active else "01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
+	return {"forest":world.reborn.forest.metrics() if world.reborn and world.reborn.forest and world.reborn.forest.live else {},"reborn":world.reborn.metrics() if world.reborn and world.reborn.active else {},"revision":"01.8" if world.reborn and world.reborn.graphics and world.reborn.graphics.live else "01.7A" if world.reborn and world.reborn.forest and world.reborn.forest.live else "01.7" if world.nomade_assets.reborn_active else "01.6.1","official_assets":world.nomade_assets.official.ready,"quality":world.quality,"carpet":world.carpet.enabled and world.vegetation_enabled,"tufts":world.micrograss.enabled and world.vegetation_enabled,"vegetation":world.vegetation_enabled,"refinement":world.visual_refinement,"position":[global_position.x,global_position.y,global_position.z],"viewport":[size.x,size.y],"light":world.atmosphere.title(),"chunks":world.loaded_count,"carpet_blades":world.carpet.count,"terrain_triangles":world.triangle_count,"pending_terrain":world.queued.size(),"pending_carpet":world.carpet.jobs.size()+int(not world.carpet.work.is_empty()),"pending_micrograss":world.micrograss.jobs.size(),"pending_vegetation":world.vegetation_jobs.size(),"nomade_baseline":world.nomade_assets.baseline,"nomade_mode":world.nomade_assets.mode,"nomade_quality":world.nomade_assets.quality,"nomade_foliage":world.nomade_assets.foliage,"camera_rotation":[rotation.y,pitch],"draw_calls":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"rendered_primitives":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME),"vram_bytes":Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),"static_ram_bytes":Performance.get_monitor(Performance.MEMORY_STATIC)}
 
 func start_benchmark() -> void:
 	if bench_started!=0:
@@ -376,7 +389,7 @@ func _make_ui() -> void:
 	panel.add_child(hud)
 	panel.hide()
 	controls = Label.new()
-	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nFloresta 01.7A: F10 visitar | F11 comparar\nNômade: F9 Reborn | F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
+	controls.text = "WASD voo | Espaço/E sobe | Ctrl/Q desce | Shift acelera | scroll velocidade\nBotão direito + mouse: olhar | Esc libera | F1 ajuda | F2 físico | F3 HUD\nF4 biomas | F6 chunks | F7 LOD | V vegetação | M mapa | T teleporte | 0 visão geral | F modo de velocidade\nP alterna luz | B névoa celeste | H modo fotografia\nG tufos ON/OFF | L grama-tapete ON/OFF | O refino geométrico\nJ reforçar tapete | K limpar tapete | Shift+J/K pincéis de tufos | U benchmark 10s\nFloresta 01.7A: F10 visitar | F11 comparar | F12 gráficos 01.8\nNômade: F9 Reborn | F8 modelos oficiais | N antes/depois | C componente | Shift+C folhas | Y qualidade local | I inspeção | R captura"
 	controls.position = Vector2(12,540)
 	controls.add_theme_font_size_override("font_size",14)
 	controls.mouse_filter = Control.MOUSE_FILTER_IGNORE

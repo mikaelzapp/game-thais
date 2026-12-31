@@ -1,3 +1,4 @@
+@tool
 extends RefCounted
 ## The extension is independent of the closed 01.6.1 manifest. All references stay local.
 const ROOT="res://assets/nomade/reborn/"

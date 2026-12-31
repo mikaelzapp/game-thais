@@ -165,3 +165,35 @@ O comparador mantém as capturas diretamente do Godot. A revisão corrigiu o des
 ## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
 
 A lista da 01.7A mantém os 25 originais previstos. O inventário separado registra os 76 arquivos adicionais encontrados localmente sem extração, autorização de uso ou incorporação. Mantida a alteração externa que habilitou o editor Thais World. Nenhum push executado.
+
+## 01.8 · CP01 · Diagnóstico · 2026-12-31 00:12
+
+Reutilizar as bibliotecas 01.6.1, 01.7 e 01.7A com as duas correções do editor. Inspeção do ZIP 01.6 em memória.
+
+## 01.8 · CP02 · Solo e rochas · 2026-12-31 00:15
+
+Reutilizar as 13 camadas PBR e os mapas OpenGL. Sem tesselação ou edição das superfícies físicas. O cálculo de copa é regional, com envio da textura de 600 × 500.
+
+## 01.8 · CP03 · Vegetação · 2026-12-31 00:16
+
+Reaproveitar as malhas e instâncias da floresta. Pinhas, seixos, galhos e cogumelos são geometria original com posições calculadas na base LOD0.
+
+## 01.8 · CP04 · Lago · 2026-12-31 00:18
+
+Plano a 25,26027 m. A camada 19 fica fora da câmera refletida. Clipping por descarte nos materiais locais, intervalo adaptativo e ambiente na distância. Não há alteração de água física.
+
+## 01.8 · CP05 · Atmosfera e luz · 2026-12-31 00:19
+
+Preservar os quatro horários anteriores e inserir a noite durante a visita. A luz original é restaurada na saída. A névoa usa o espalhamento volumétrico real do Forward+.
+
+## 01.8 · CP06 · Partículas e pós-processamento · 2026-12-31 04:49
+
+Emissão limitada por bioma, hora, distância e orçamento. Uma luz local da fogueira e ausência de luz individual nos vagalumes. Limitar brasas à altura da fogueira após inspeção.
+
+## 01.8 · CP07 · Editor e persistência · 2026-12-31 04:57
+
+A edição por ID desativa a instância, os segmentos físicos e os triângulos de raízes associados na cópia em memória. A prévia limita grama por distância e dispensa o jogo, as partículas e o espelho. A escrita continua explícita e protegida por backup.
+
+## 01.8 · CP08 · Otimização, validação e entrega local · 2026-12-31 10:25
+
+Manter SDFGI experimental após a medição do custo. Reduzir tufos por célula nos perfis inferiores, usar histerese nas árvores e corrigir as faces verticais das rochas com triplanar. Preservar os registros da interrupção Vulkan e da nova execução com teto de 45 FPS somente no teste do Alto.

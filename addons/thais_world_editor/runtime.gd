@@ -18,8 +18,8 @@ func _ready() -> void:
 	set_process(false)
 	call_deferred("initialize")
 
-func initialize() -> void:
-	if not FileAccess.file_exists(Store.PATH):
+func initialize(path:String=Store.PATH) -> void:
+	if running or not FileAccess.file_exists(path):
 		return
 	world = get_parent() as Node3D
 	if world == null or not bool(world.get("ready_ok")):
@@ -29,10 +29,14 @@ func initialize() -> void:
 		return
 	var info: Dictionary = Store.world_info()
 	catalog.load_catalog()
-	var data: Dictionary = Store.load_data(info,catalog.entries)
+	var data: Dictionary = Store.load_data(info,catalog.entries,path)
 	if data.has("error"):
 		push_warning("Thais World Editor: " + str(data["error"]))
 		return
+	var rb=world.get("reborn")
+	if rb and rb.graphics and rb.graphics.ready_ok:
+		catalog.attach(rb.base,rb.lib,rb.forest.bank)
+		rb.graphics.apply_edits(data,catalog.entries)
 	var islands: Dictionary = {}
 	for d: Dictionary in info["manifest"]["islands"]:
 		islands[d["id"]] = d
@@ -81,7 +85,7 @@ func load_tile(key: String) -> void:
 	root.position = tile["origin"]
 	add_child(root)
 	var records: Array = tile["records"]
-	# Fixed optimized LOD1 for this alpha. Dynamic LOD is a later integration.
+	catalog.shared=key.begins_with("nomade/") and catalog.forest!=null
 	var missing: int = catalog.make_batches(root,records,1)
 	if missing > 0:
 		push_warning("Thais World Editor: %d objects missing in tile %s" % [missing,key])
@@ -103,7 +107,7 @@ func load_tile(key: String) -> void:
 		if category == "tree":
 			var cylinder := CylinderShape3D.new()
 			cylinder.height = maxf(0.1,h*0.8)
-			cylinder.radius = clampf(h*0.03,0.06,0.8)
+			cylinder.radius = maxf(.06,float(entry.diam)*r.scale*.46) if entry.has("diam") else clampf(h*0.03,0.06,0.8)
 			shape.shape = cylinder
 			shape.position = p+Vector3.UP*cylinder.height*0.5
 		else:

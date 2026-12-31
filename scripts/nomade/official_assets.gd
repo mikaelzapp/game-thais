@@ -1,3 +1,4 @@
+@tool
 extends RefCounted
 ## Validate the complete bank before the first tile can select an official model.
 const FOLIAGE=preload("res://resources/nomade/official_foliage.gdshader")

@@ -83,3 +83,9 @@ Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materia
 
 ## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: projeto inclui três texturas oficiais e ferramentas de aquisição/processamento dos 14 modelos ainda pendentes. Use IMPORTAR_NOMADE_ASSETS.bat, PROCESSAR_NOMADE_ASSETS.bat, GALERIA_NOMADE.bat, VALIDAR_NOMADE_ASSETS.bat. F8 compara biblioteca 3D; nenhum download necessário para a base anterior.
+
+## Nômade · gráficos 01.8
+
+No Godot 4.8 em Forward+, inicie com F5. Use Y para escolher a qualidade, P para o horário e F12 para alternar os efeitos. A aba Thais World dispõe de filtros, miniatura e pintura em camadas. A validação local usa `VALIDAR_GRAFICOS_NOMADE.bat`.
+
+[Comparar capturas](docs/NOMADE_COMPARAR_01_8.html) · [Implementação](docs/NOMADE_GRAPHICS_018.md) · [Ajustes](docs/GRAPHICS_SETTINGS.md) · [Editor](docs/WORLD_EDITOR_GUIDE.md) · [Medições](docs/NOMADE_GRAPHICS_BENCHMARK.md)

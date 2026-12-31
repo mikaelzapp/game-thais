@@ -1,0 +1,13 @@
+A primeira versão da rocha mostrou alongamento de UV na parede. A segunda usa o mesmo enquadramento e projeção triplanar local.
+Primeira amostra
+{"camera":"[X: (0.999098, 0.0, -0.042453), Y: (-0.010821, 0.96697, -0.254659), Z: (0.041051, 0.254889, 0.966099), O: (-2373.1, 21.6, -1239.75)]","camera_rotation":[0.0,-0.25],"carpet":true,"carpet_blades":7551,"chunks":886,"draw_calls":1983.0,"duration":3.007292,"emitters":[4,7,8],"enabled":true,"floor_triangles":29462,"forest":{"active":true,"collision_shapes":1756,"lods":[134,152,269,889],"max_job_us":22006,"pending":0,"pool_reuse":3336,"submitted_instances":1444,"triangles":1634126},"fps":63.1797643860323,"frames":190,"fx_nodes":9,"gi":false,"graphics":2,"light":"Dia Escandinavo","name":"Rocha fraturada","nomade_baseline":false,"nomade_foliage":true,"nomade_mode":0,"nomade_quality":2,"official_assets":true,"p95":16.723,"p99":17.0,"particles":146,"peak":17.202,"pending_carpet":0,"pending_micrograss":0,"pending_terrain":0,"pending_vegetation":0,"position":[-2373.10009765625,20.9499988555908,-1239.75],"quality":1,"reborn":{"active":true,"blade_triangles":2089134,"cells":394,"meadow":53625,"object_triangles":1522637,"objects":4381,"pending":0,"rocks":1573,"trees":1271},"refinement":true,"reflection_active":false,"reflection_frames":0,"rendered_primitives":12401914.0,"revision":"01.8","stable":true,"static_ram_bytes":356814888.0,"sun":"(-48.0, 28.0, 0.0)","terrain_triangles":217088,"tufts":true,"vegetation":true,"view":3,"viewport":[1920.0,1080.0],"vram_bytes":925012656.0}
+Repetição S03
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 3 Rocha fraturada 62.7565255995158 12486258.0
+FINISH rockpass failed=false

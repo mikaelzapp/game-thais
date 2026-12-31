@@ -13,6 +13,8 @@ const DISTANCES=[
 ]
 const Forest=preload("res://scripts/nomade/forest.gd")
 var forest:Forest
+const Graphics=preload("res://scripts/nomade/graphics/graphics.gd")
+var graphics:Graphics
 var lib:=Library.new()
 var grass:=Meadow.new()
 var enabled:=true
@@ -44,6 +46,8 @@ var trees:bool
 var rocks:bool
 var plants:bool
 var shapes:Dictionary={}
+var previous_lods:=PackedInt32Array()
+var excluded:Dictionary={}
 var tree_count:int=0
 var rock_count:int=0
 
@@ -97,6 +101,7 @@ func setup(owner_world) -> bool:
 			var shape:=CollisionShape3D.new()
 			shape.shape=cylinder
 			shape.position=tr.origin+Vector3.UP*cylinder.height*.5
+			shape.set_meta("owner_id","b"+str(transforms.size()-1))
 			trunk_body.add_child(shape)
 			tree_count+=1
 		elif type<=4:
@@ -109,9 +114,12 @@ func setup(owner_world) -> bool:
 			var shape:=CollisionShape3D.new()
 			shape.shape=shapes[slot]
 			shape.transform=tr
+			shape.set_meta("owner_id","b"+str(transforms.size()-1))
 			rock_body.add_child(shape)
 			rock_count+=1
 	if tree_count!=int(lib.landscape["trees"]):return false
+	previous_lods.resize(tree_count)
+	previous_lods.fill(-1)
 	lake.shader=WATER
 	old_water=island.water_materials["fresh"]
 	island.water_materials=island.water_materials.duplicate()
@@ -125,6 +133,14 @@ func setup(owner_world) -> bool:
 		forest=extension
 		forest.name="FlorestaAncestral"
 		add_child(forest)
+		var look:=Graphics.new()
+		if look.setup(self):
+			graphics=look
+			graphics.name="Graphics018"
+			add_child(graphics)
+		else:
+			look.free()
+			push_warning("01.8 unavailable, maintaining 01.7A")
 	else:
 		extension.free()
 		push_warning("Floresta 01.7A indisponível, mantendo 01.7")
@@ -163,6 +179,7 @@ func refresh(pos:Vector3) -> void:
 	trees=near and base.uses("trees")
 	rocks=near and base.uses("details")
 	plants=near and (base.uses("grass") or rocks)
+	if graphics:graphics.refresh(pos)
 	if forest:forest.refresh(pos)
 	var layer:int=4 if trees else 0
 	if trunk_body.collision_layer!=layer:trunk_body.collision_layer=layer
@@ -176,7 +193,7 @@ func refresh(pos:Vector3) -> void:
 			version_key=state
 			for group in groups:group.clear()
 			eye=focus
-			detail=float([.72,1.,1.18,1.38][base.quality])
+			detail=1.49 if graphics and graphics.live and graphics.profile==4 else float([.72,1.,1.18,1.38][base.quality])
 			cursor=0 if near else -1
 			if not near:
 				for b:MultiMeshInstance3D in batches.values():b.hide()
@@ -190,6 +207,7 @@ func _process(_dt:float) -> void:
 	if cursor<0:return
 	var end:=mini(cursor+2950,transforms.size())
 	for i in range(cursor,end):
+		if excluded.has(i):continue
 		var typ:int=types[i]
 		if (typ<3 and not trees) or (typ>=3 and typ<5 and not rocks) or (typ==5 and not plants):continue
 		var tr:Transform3D=transforms[i]
@@ -197,6 +215,13 @@ func _process(_dt:float) -> void:
 		var d:float=eye.distance_to(tr.origin)/detail
 		if d>limits[3]:continue
 		var lod:int=0 if d<limits[0] else (1 if d<limits[1] else (2 if d<limits[2] else 3))
+		if typ<3 and i<previous_lods.size() and graphics and graphics.live:
+			var prev:int=previous_lods[i]
+			if prev>=0 and absi(prev-lod)==1:
+				var border:float=limits[mini(prev,lod)]
+				if absf(d-border)<minf(5.,border*.087):lod=prev
+			if base.quality==0:lod=maxi(lod,1)
+			previous_lods[i]=lod
 		groups[slots[i]+lod].append(tr)
 	cursor=end
 	if cursor>=transforms.size():

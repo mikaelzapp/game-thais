@@ -65,3 +65,12 @@ Desktop.ini
 /docs/01_7a/study*.jsonl
 /docs/screenshots/01_7a/preview*/
 /docs/01_7a/preview*.jsonl
+
+# Intermediate 01.8 QA. Paired originals and final profiles remain available.
+/docs/screenshots/01_8/cp*/
+/docs/01_8/cp*.jsonl
+/docs/screenshots/01_8/cine_lake/
+/docs/screenshots/01_8/rockpass/
+/docs/01_8/rockpass.jsonl
+/docs/screenshots/01_8/campfire/
+/docs/01_8/campfire.jsonl

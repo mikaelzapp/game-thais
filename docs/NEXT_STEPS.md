@@ -66,3 +66,9 @@ Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materia
 
 ## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: executar importação local dos 14 modelos e Blender, revisar galeria, testar GLBs e máscaras, medir FPS/VRAM e capturar antes/depois. Não expandir a outras ilhas até aprovação visual.
+
+## Após a revisão gráfica 01.8
+
+Revisar o [comparador](NOMADE_COMPARAR_01_8.html) nas distâncias de jogo e as medições por perfil. Para uma nova rodada de desempenho, priorizar as transições das copas, latência ao saltar entre regiões e custo do segundo passe do lago. Repetir a exploração longa após alterações de driver ou orçamento. Preservar as referências antes/depois, as exceções do editor e os arquivos de origem. Não estender o perfil às demais ilhas sem autorização.
+
+A pendência técnica prioritária é isolar a perda do dispositivo Vulkan na exploração prolongada em Alto a 60 FPS. O percurso a 45 FPS completou 15 minutos. Preservar as duas execuções e comparar versões de driver apenas em ambiente autorizado. Inspecionar os picos de frametime antes de alterar a qualidade padrão.

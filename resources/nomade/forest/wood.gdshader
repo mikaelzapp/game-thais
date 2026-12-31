@@ -17,6 +17,7 @@ void vertex(){
  ht=wp.y-MODEL_MATRIX[3].y;
 }
 void fragment(){
+ if((CAMERA_VISIBLE_LAYERS & 262144u)==0u && wp.y<25.26)discard;
  vec3 n=normalize(NORMAL);
  vec2 uv=UV;
  vec3 c=texture(bark,uv).rgb*gain;

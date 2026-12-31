@@ -1,0 +1,1 @@
+PASS Chromium 17 pairs, slider, 27 gallery items, previous/next and return to comparison

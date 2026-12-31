@@ -129,3 +129,7 @@ A versão 01.6.1 permanece disponível pelo F9. A integração local dos dez nov
 ## Continuidade em 01.7A
 
 A [floresta ancestral](NOMADE_01_7A_PROGRESS.md) acrescenta os 14 checkpoints da expansão local. Os IDs e arquivos das etapas anteriores permanecem na biblioteca. O F11 compara a expansão com a 01.7 e o F9 volta à 01.6.1.
+
+## Continuidade 01.8 · 2026-12-31 09:53
+
+A biblioteca de 17 IDs permanece intacta. A continuação dos trabalhos de gráficos, máscaras e World Editor está no [registro da 01.8](NOMADE_GRAPHICS_PROGRESS.md).

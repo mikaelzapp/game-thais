@@ -1,0 +1,44 @@
+A amostra final da primeira série foi descartada. Este registro contém a tentativa completa e a repetição isolada.
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Solo de pinheiro 196.629438159708 1968539.0
+CAP 5 Interior da mata 199.303304968718 1879236.0
+CAP 8 Reflexos 220.595561364054 1190680.0
+CAP 0 Solo de pinheiro 74.883032702918 7638322.0
+CAP 5 Interior da mata 84.0956230388768 6296172.0
+CAP 8 Reflexos 104.563497349282 5087325.0
+CAP 0 Solo de pinheiro 69.0275871406915 10003185.0
+CAP 5 Interior da mata 76.1280919973086 8668975.0
+CAP 8 Reflexos 85.7971469455717 7282785.0
+CAP 0 Solo de pinheiro 54.8618396006058 12995600.0
+CAP 5 Interior da mata 59.6410806430708 10657153.0
+CAP 8 Reflexos 65.5260913586719 9544793.0
+CAP 0 Solo de pinheiro 50.7719830242381 14813933.0
+CAP 5 Interior da mata 57.5610038505983 11723016.0
+ERROR: Unstable frame sample
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] fail (res://tests/nomade_capture.gd:17)
+       [1] snap (res://tests/graphics_018.gd:79)
+CAP 8 Reflexos 59.2260054441603 10615726.0
+FINISH profiles failed=true
+
+Linha JSON descartada
+{"camera":"[X: (-0.459423, 0.0, -0.888218), Y: (0.005441, 0.999981, -0.002814), Z: (0.888201, -0.006126, -0.459414), O: (-2451.0, 26.8, -1316.0)]","camera_rotation":[0.0,-0.25],"carpet":true,"carpet_blades":187,"chunks":886,"draw_calls":1381.0,"duration":3.022321,"emitters":[6,7],"enabled":true,"floor_triangles":11304,"forest":{"active":true,"collision_shapes":1189,"lods":[21,78,353,1591],"max_job_us":11418,"pending":0,"pool_reuse":15100,"submitted_instances":2043,"triangles":1304155},"fps":59.2260054441603,"frames":179,"fx_nodes":9,"gi":false,"graphics":4,"light":"Dia Escandinavo","name":"Reflexos","nomade_baseline":false,"nomade_foliage":true,"nomade_mode":0,"nomade_quality":3,"official_assets":true,"p95":23.889,"p99":25.647,"particles":114,"peak":27.374,"pending_carpet":0,"pending_micrograss":0,"pending_terrain":0,"pending_vegetation":0,"position":[-2451.0,26.1499977111816,-1316.0],"quality":1,"reborn":{"active":true,"blade_triangles":1067246,"cells":470,"meadow":58689,"object_triangles":2492137,"objects":6821,"pending":0,"rocks":1573,"trees":1271},"refinement":true,"reflection_active":true,"reflection_frames":115,"rendered_primitives":10615726.0,"revision":"01.8","stable":true,"static_ram_bytes":372527846.0,"sun":"(-48.0, 28.0, 0.0)","terrain_triangles":218096,"tufts":true,"vegetation":true,"view":8,"viewport":[1920.0,1080.0],"vram_bytes":1016660608.0}
+
+Repetição da última câmera
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 8 Reflexos 58.2474959401495 10654086.0
+FINISH cine_lake failed=false

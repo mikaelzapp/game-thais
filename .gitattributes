@@ -19,3 +19,8 @@ assets/nomade/reborn/*.bin -text
 resources/nomade/forest/*.json text eol=lf
 assets/nomade/forest/*.json text eol=lf
 assets/nomade/forest/*.bin -text
+
+# Graphics 01.8 ecology integrity
+assets/nomade/graphics/*.json text eol=lf
+assets/nomade/graphics/*.bin -text
+resources/nomade/graphics/*.json text eol=lf

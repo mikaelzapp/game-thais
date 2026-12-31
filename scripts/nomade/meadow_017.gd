@@ -1,3 +1,4 @@
+@tool
 extends Node3D
 ## Per-cell immutable instance buffers with four nested subsets and independently animated blades.
 const SHADER=preload("res://resources/nomade/reborn/blades.gdshader")
@@ -15,6 +16,8 @@ var active:Dictionary={}
 var jobs:Array[Array]=[]
 var brush_list:Array=[]
 var last_key:String=""
+var density_scale:=1.
+var previous_density:=1.
 var total:int=0
 var triangles:int=0
 
@@ -98,14 +101,15 @@ func setup(info:Dictionary,zones:Texture2D) -> bool:
 
 func refresh(eye:Vector3,quality:int,short_on:bool,tall_on:bool,painting:Array) -> void:
 	var focus:Vector3=eye.snapped(Vector3.ONE*3.)
-	var key:=str(visible,focus,quality,short_on,tall_on,hash(painting))
+	var key:=str(visible,focus,quality,short_on,tall_on,density_scale,hash(painting))
 	if key==last_key:return
 	last_key=key
 	var reach:float=[.74,1.,1.14,1.27][quality]
 	grass_mat.set_shader_parameter("reach",RANGES[3]*reach)
 	grass_mat.set_shader_parameter("short_grass",1. if short_on else 0.)
 	grass_mat.set_shader_parameter("long_grass",1. if tall_on else 0.)
-	var dirty:bool=hash(brush_list)!=hash(painting)
+	var dirty:bool=hash(brush_list)!=hash(painting) or previous_density!=density_scale
+	previous_density=density_scale
 	brush_list=painting.duplicate(true)
 	jobs.clear()
 	var wanted:Dictionary={}
@@ -116,7 +120,7 @@ func refresh(eye:Vector3,quality:int,short_on:bool,tall_on:bool,painting:Array) 
 			if d>RANGES[3]+8.:continue
 			var lod:int=0 if d<RANGES[0] else (1 if d<RANGES[1] else (2 if d<RANGES[2] else 3))
 			wanted[i]=true
-			if dirty or not active.has(i) or int(active[i][1])!=lod:
+			if dirty or not active.has(i) or int(active[i][1])!=lod or active[i][2]!=density_scale:
 				jobs.append([i,lod,d])
 	for i in active.keys():
 		if not wanted.has(i):remove_cell(i)
@@ -145,7 +149,7 @@ func process_cells() -> void:
 		if raw.size()!=amount*64:
 			push_error("Invalid meadow block %d"%i)
 			return
-		var count:int=maxi(1,roundi(amount*float(FRACTION[lod])))
+		var count:int=maxi(1,roundi(amount*float(FRACTION[lod])*density_scale))
 		var buffer:PackedFloat32Array=raw.slice(0,count*64).to_float32_array()
 		for b:Dictionary in brush_list:
 			if b.get("island")!="nomade" or b.get("mode")!="erase":continue
@@ -168,6 +172,6 @@ func process_cells() -> void:
 		node.extra_cull_margin=2.
 		node.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		add_child(node)
-		active[i]=[node,lod]
+		active[i]=[node,lod,density_scale]
 		total+=count
 		triangles+=count*costs[lod]

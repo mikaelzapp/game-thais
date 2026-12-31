@@ -21,11 +21,14 @@ var billboard:QuadMesh
 var batches:Dictionary={}
 var groups:Dictionary={}
 var pending:Array=[]
+var excluded:Dictionary={}
+var masked_roots:Dictionary={}
 var root_nodes:Dictionary={}
 var root_queue:Array=[]
 var root_mats:Dictionary={}
 var fruit_meshes:Dictionary={}
 var target:Vector3
+var previous_lod:=PackedInt32Array()
 var quality:int
 var visible_count:=0
 var triangles:=0
@@ -49,6 +52,8 @@ func setup(rb) -> bool:
 	details=more
 	fruits=sockets
 	trees=bank.flora
+	previous_lod.resize(trees.size())
+	previous_lod.fill(-1)
 	billboard=QuadMesh.new()
 	billboard.size=Vector2.ONE
 	billboard.material=bank.far_mat
@@ -90,6 +95,43 @@ func setup(rb) -> bool:
 	print("FOREST 01.7A ready ",bank.approved.size()," approved, ",trees.size()," objects, ",fruits.size()," fruit anchors")
 	return true
 
+func apply_exclusions(hidden:Dictionary,owners:Dictionary) -> void:
+	solid.refresh(Vector3.ZERO,false)
+	solid.cells.clear()
+	solid.setup(bank)
+	for i in masked_roots:
+		if root_nodes.has(i):
+			root_nodes[i].queue_free()
+			root_nodes.erase(i)
+	masked_roots.clear()
+	excluded.clear()
+	var removed:Dictionary={}
+	for id:String in hidden:
+		if id.begins_with("f"):excluded[id.substr(1)]=true
+		if id.begins_with("d"):excluded[id.substr(1).to_int()]=true
+		if not owners.has(id):continue
+		var span:Array=owners[id]
+		var i:int=span[0]
+		var region:Array=bank.root_regions[i]
+		var center:=Vector2(region[0],region[2])
+		if not masked_roots.has(i):
+			masked_roots[i]=[]
+			removed[center]={}
+			if root_nodes.has(i):
+				root_nodes[i].queue_free()
+				root_nodes.erase(i)
+		masked_roots[i].append(span)
+		for index:int in span[3]:removed[center][index]=true
+	for c:Array in solid.cells:
+		if not c[2]:
+			c[1]=c[1].filter(func(row:Array)->bool:return not excluded.has(row[7]))
+		elif removed.has(c[0]):
+			var keep:Array=[]
+			for j in c[1].size():
+				if not removed[c[0]].has(j):keep.append(c[1][j])
+			c[1]=keep
+	key=""
+
 func refresh(pos:Vector3) -> void:
 	if not ready_ok:return
 	var rb=owner_rb
@@ -123,10 +165,14 @@ func add(id:String,l:int,region:Vector2i,i:int,dist:float) -> void:
 
 func plan() -> void:
 	var reach:float=[.72,1.,1.18,1.36][quality]
+	var look=owner_rb.graphics
+	var tuned:bool=look!=null and look.live
+	if tuned and look.profile==4:reach=1.53
 	groups.clear()
 	for i in trees.size():
 		var p:=poses[i].origin
 		var row:Array=trees[i]
+		if excluded.has(row[8]):continue
 		var d:=p.distance_to(target)/reach
 		var h:float=row[6]
 		var span:=clampf(h,1.6,56.)
@@ -134,6 +180,13 @@ func plan() -> void:
 		if row[9]=="log":end=43.
 		if d>end:continue
 		var l:=0 if d<10.+span*1.09 else (1 if d<19.+span*1.69 else (2 if d<32.+span*2.86 else 3))
+		if tuned:
+			var prev:=previous_lod[i]
+			if prev>=0 and absi(prev-l)==1:
+				var border:float=[10.+span*1.09,19.+span*1.69,32.+span*2.86][mini(prev,l)]
+				if absf(d-border)<minf(border*.09,5.):l=prev
+			if quality==0:l=maxi(l,1)
+			previous_lod[i]=l
 		if l==3 and not owner_rb.base.foliage:l=2 if d<120. else 3
 		var sector:=cell(p.x,p.z,96.)
 		if l==3:add("portrait",3,sector,i,d)
@@ -148,6 +201,7 @@ func plan() -> void:
 			for z in range(-radius,radius+1):
 				var region:=center+Vector2i(x,z)
 				for j:int in detail_cells.get(region,[]):
+					if excluded.has(j):continue
 					var i:int=trees.size()+j
 					var d:=poses[i].origin.distance_to(target)/reach
 					if d>42.:continue
@@ -176,6 +230,12 @@ func grow_region(i:int) -> void:
 	var span:Array=data[5]
 	var begin:int=span[0]
 	var bytes:=bank.root_data.slice(begin,begin+int(span[1])).decompress(int(span[2]),FileAccess.COMPRESSION_DEFLATE)
+	# Collapse only triangles belonging to removed trees, in the decompressed copy.
+	for span18:Array in masked_roots.get(i,[]):
+		var p:=int(span18[1])*12
+		var anchor:=bytes.slice(p,p+12)
+		for v in range(p+12,p+int(span18[2])*12,12):
+			for b in 12:bytes[v+b]=anchor[b]
 	var mesh:=Bank.stream_mesh(bytes,data[3],root_mats)
 	if not mesh:
 		push_error("Invalid root surface")

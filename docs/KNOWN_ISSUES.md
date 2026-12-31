@@ -68,3 +68,17 @@ Três ZIPs do usuário integrados em 1K, perfil parcial ativo; restantes materia
 
 ## Histórico · 01.6.1 parcial antes da retomada
 01.6.1: zero GLBs externos processados, pipeline Blender/GLTF e GDScript/shaders não executados; qualidade de silhuetas/raízes, variantes, atlas, LOD3 impostor, comparação integral, captura, FPS e isolamento runtime não comprovados. A base anterior continua visível até importação.
+
+## 01.8 · Nômade
+
+O espelho planar é local ao lago principal. Seu plano de recorte depende dos shaders participantes, e objetos externos sem esse trecho podem surgir no espelho. A transição de impostores distantes e as mudanças de silhueta dos LODs podem ser perceptíveis em voo rápido. O deslocamento de pedras é visual e pode divergir até 5,3 cm da forma de colisão preexistente. O relevo e os volumes de água do mundo continuam originais.
+
+O editor não simula partículas ou reflexões planares. Câmeras com zoom distante usam uma amostra reduzida de vegetação. Os anéis protegidos operam sobre o centro dos objetos. Um objeto muito grande pode ultrapassar a borda de uma região. A alteração de árvores manuais corrige máscaras regionais e não gera novos sistemas de raízes ou pontos de fruta. O arquivo de índices de raízes depende da biblioteca 01.7A preservada.
+
+Os feixes de sol são sutis sob copas fechadas e a leitura das folhas em queda depende do instante capturado. O ensaio de estabilidade no Médio começou antes dos ajustes finais e compartilhou o equipamento com validações funcionais. Não extrapolar a medição para outras GPUs. Veja os tempos p95 e p99 em [medições](NOMADE_GRAPHICS_BENCHMARK.md).
+
+### Interrupção Vulkan durante a exploração em Alto
+
+Na primeira tentativa limitada a 60 FPS, o Godot recebeu VkResult -4 ao aguardar uma fence. O último relatório antes da interrupção marca 630 s. A amostra seguinte marca 741 s e inclui a lacuna sem quadros. A pilha de erro contém nvoglv64.dll e o sistema registrou dois eventos 153 de nvlddmkm. Esses registros não isolam a causa no driver, no motor ou no projeto. O último contador de vídeo do motor antes da lacuna estava em torno de 887 MiB. Não houve alteração de driver, sistema, limites de energia ou registro do Windows. A [tentativa interrompida](01_8/session_2_device_lost.txt) não compõe a série de desempenho. O teto de 45 FPS limita somente a nova exploração em Alto. O jogo e os benchmarks fixos não receberam esse teto.
+
+A repetição no Alto a 45 FPS terminou em 900,003 s. Após o primeiro minuto, o monitor de vídeo do motor variou de 885,08 a 887,06 MiB. Houve um pico de 190,24 ms em um quadro. A repetição comprova funcionamento nessa configuração e não garante a resolução da perda de dispositivo anterior. A última linha do monitor externo inclui o início da captura independente da fogueira após o encerramento do percurso.

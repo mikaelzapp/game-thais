@@ -44,6 +44,171 @@ var save_button: Button
 var preview_toggle: CheckButton
 var rotate_value: SpinBox
 var scale_value: SpinBox
+var preview18=preload("res://addons/thais_world_editor/preview_018.gd").new()
+var lod:OptionButton
+var quality:OptionButton
+var category:OptionButton
+var search:LineEdit
+var minimum:SpinBox
+var angle_value:SpinBox
+var perf:Label
+var thumbnail:SubViewport
+var thumb_model:Node3D
+var thumb_eye:Camera3D
+var debounce:Timer
+var controls:Dictionary={}
+var stroke:=false
+var stroke_saved:=false
+var previous_hit:=Vector3.INF
+var last_drag:=0
+var last_draw:=0
+var last_meter:=0
+var show_regions:Node3D
+const FILTERS=["","tree","grass","rock","flower","plant","detail","log","shrub"]
+
+func options(names:Array) -> OptionButton:
+	var button18:=OptionButton.new()
+	for title:String in names:button18.add_item(title)
+	side.add_child(button18)
+	return button18
+
+func build_controls() -> void:
+	perf=label("Preparando prévia")
+	quality=options(["Baixo","Médio","Alto","Ultra","Cinemático"])
+	quality.select(1)
+	quality.item_selected.connect(func(i:int):change_setting(i,"quality"))
+	lod=options(["LOD automático","LOD 0 · inspeção","LOD 1 · próximo","LOD 2 · médio","LOD 3 · distante"])
+	lod.item_selected.connect(func(_i:int):rebuild())
+	debounce=Timer.new()
+	debounce.one_shot=true
+	debounce.wait_time=.22
+	debounce.timeout.connect(rebuild)
+	add_child(debounce)
+	search=LineEdit.new()
+	search.placeholder_text="Pesquisar modelo…"
+	search.text_changed.connect(func(_s:String):fill_models())
+	side.add_child(search)
+	category=options(["Todos os modelos","Árvores","Grama","Rochas","Flores","Plantas","Detalhes","Troncos","Arbustos"])
+	category.item_selected.connect(func(_i:int):fill_models())
+	var card:=SubViewportContainer.new()
+	card.custom_minimum_size.y=126
+	card.stretch=true
+	card.mouse_filter=Control.MOUSE_FILTER_IGNORE
+	side.add_child(card)
+	thumbnail=SubViewport.new()
+	thumbnail.own_world_3d=true
+	thumbnail.render_target_update_mode=SubViewport.UPDATE_DISABLED
+	card.add_child(thumbnail)
+	thumb_eye=Camera3D.new()
+	thumb_eye.environment=Environment.new()
+	thumb_eye.environment.background_mode=Environment.BG_COLOR
+	thumb_eye.environment.background_color=Color("202c31")
+	thumb_eye.environment.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
+	thumb_eye.environment.ambient_light_color=Color.WHITE
+	thumb_eye.environment.ambient_light_energy=.66
+	thumb_eye.near=.008
+	thumb_eye.fov=32
+	thumbnail.add_child(thumb_eye)
+	var lamp:=DirectionalLight3D.new()
+	lamp.rotation_degrees=Vector3(-40,-22,0)
+	lamp.light_energy=1.7
+	thumbnail.add_child(lamp)
+
+func miniature(i:int) -> void:
+	clear_root(thumb_model)
+	if i<0 or not ready_to_edit:return
+	var key:String=model_select.get_item_metadata(i)
+	thumb_model=Node3D.new()
+	thumbnail.add_child(thumb_model)
+	var bounds:=AABB()
+	for part:Dictionary in catalog.parts(key,1):
+		var mi:=MeshInstance3D.new()
+		mi.mesh=part.mesh
+		mi.transform=part.transform
+		thumb_model.add_child(mi)
+		var box:AABB=mi.transform*mi.mesh.get_aabb()
+		bounds=box if mi.get_index()==0 else bounds.merge(box)
+	var center:=bounds.get_center()
+	thumb_eye.look_at_from_position(center+Vector3(.27,.17,1.)*maxf(.1,bounds.get_longest_axis_size()*2.2),center)
+	thumbnail.render_target_update_mode=SubViewport.UPDATE_ONCE
+
+func layer18() -> Dictionary:
+	if not data.has("nomade018"):data.nomade018={}
+	var layer:Dictionary=data.nomade018
+	if not layer.has("settings"):layer.settings={}
+	if not layer.has("hidden"):layer.hidden={}
+	if not layer.has("protected"):layer.protected=[]
+	return layer
+
+func change_setting(v:float,k:String) -> void:
+	if not ready_to_edit or not catalog.shared:return
+	remember()
+	var layer:=layer18()
+	if k=="quality":
+		layer.quality=int(v)
+		rebuild()
+	else:
+		layer.settings[k]=v
+		refresh_edits()
+
+func rebuild() -> void:
+	if not ready_to_edit or not catalog.shared:return
+	debounce.stop()
+	build_base_preview()
+	refresh_edits()
+
+func _process(_dt:float) -> void:
+	if not ready_to_edit or not visible or Time.get_ticks_msec()-last_meter<500:return
+	last_meter=Time.get_ticks_msec()
+	perf.text="%d FPS  ·  %d objetos  ·  ≈ %d tri" % [Engine.get_frames_per_second(),current_records().size()+(loaded_base_count if base_root.visible else 0),preview18.triangles] if catalog.shared else "Prévia simplificada"
+
+func protected_at(p:Vector3) -> bool:
+	if not catalog.shared:return false
+	for c:Array in data.get("nomade018",{}).get("protected",[]):
+		if Vector2(p.x-c[0],p.z-c[1]).length_squared()<=c[2]*c[2]:return true
+	return false
+
+func protect(p:Vector3,remove:bool) -> void:
+	if not catalog.shared or absf(p.x)>300 or absf(p.z)>250:return
+	remember()
+	var layer:=layer18()
+	if remove:
+		layer.protected=layer.protected.filter(func(c:Array)->bool:return Vector2(p.x-c[0],p.z-c[1]).length()>c[2])
+	else:layer.protected.append([p.x,p.z,radius.value])
+	refresh_edits()
+
+func drop_base(p:Vector3) -> void:
+	if not catalog.shared:return
+	var erase_ids:Array=[]
+	for id:String in preview18.near_ids(p,radius.value):
+		var r:Dictionary=preview18.items[id]
+		if category.selected>0 and catalog.entries[r.asset].category!=FILTERS[category.selected]:continue
+		if not protected_at(r.pos) and not data.get("nomade018",{}).get("hidden",{}).has(id):erase_ids.append(id)
+	if erase_ids.is_empty():return
+	remember()
+	var layer:=layer18()
+	for id:String in erase_ids:layer.hidden[id]=true
+	rebuild()
+
+func draw_regions() -> void:
+	clear_root(show_regions)
+	show_regions=Node3D.new()
+	scene_root.add_child(show_regions)
+	if not catalog.shared:return
+	var mat:=StandardMaterial3D.new()
+	mat.albedo_color=Color("ffbe61")
+	mat.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+	mat.no_depth_test=true
+	for c:Array in data.get("nomade018",{}).get("protected",[]):
+		var mi:=MeshInstance3D.new()
+		mi.mesh=cursor.mesh
+		mi.material_override=mat
+		mi.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		var g:Dictionary=terrain.ground(c[0],c[1])
+		mi.position=Vector3(c[0],g.p.y+.08 if not g.is_empty() else 0.,c[1])
+		mi.scale=Vector3(c[2],1.,c[2])
+		show_regions.add_child(mi)
+
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -55,22 +220,25 @@ func _ready() -> void:
 	side = VBoxContainer.new()
 	side.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(side)
-	label("THAIS WORLD EDITOR · 0.1 ALPHA")
+	label("THAIS WORLD  /  01.8")
 	label("Ilha / bioma (snapshot ativo)")
 	island_select = OptionButton.new()
 	side.add_child(island_select)
 	island_select.item_selected.connect(change_island)
-	label("Biblioteca de modelos otimizados")
+	build_controls()
 	model_select = OptionButton.new()
 	model_select.clip_text = true
 	side.add_child(model_select)
+	model_select.item_selected.connect(miniature)
 	label("Ferramenta · clique esquerdo")
 	mode = OptionButton.new()
-	for text: String in ["Pincel de objetos", "Objeto individual", "Borracha manual", "Selecionar manual", "Mover selecionado"]:
+	for text: String in ["Pincel de objetos", "Objeto individual", "Borracha manual", "Selecionar manual", "Mover selecionado", "Excluir base por categoria", "Proteger círculo", "Desproteger círculo"]:
 		mode.add_item(text)
 	side.add_child(mode)
 	radius = spin("Raio do pincel (m)", 1, 80, 1, 12)
 	density = spin("Tentativas por clique", 1, 150, 1, 15)
+	minimum = spin("Distância mínima (m)",0,40,.1,0)
+	angle_value = spin("Rotação individual (°)",-360,360,1,0)
 	min_scale = spin("Escala mínima", 0.05, 10, 0.05, 0.85)
 	max_scale = spin("Escala máxima", 0.05, 10, 0.05, 1.15)
 	slope = spin("Inclinação máxima (graus)", 0, 60, 1, 35)
@@ -97,7 +265,12 @@ func _ready() -> void:
 	status = label("Preparando editor…")
 	status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	label("Botão direito: orbitar | botão do meio: mover câmera | roda: zoom.")
-	label("Prévia de trabalho: não é a iluminação final. Áreas narrativas e água são protegidas. A borracha atua apenas na camada manual.")
+	label("Arraste para pintar. O filtro de categoria também limita a exclusão procedural. Água e reservas protegidas.")
+	label("NÔMADE  /  ajustes para F5")
+	for k:String in Store.CONTROLS:
+		var s:=spin(Store.CONTROLS[k],0,2,.05,1)
+		controls[k]=s
+		s.value_changed.connect(change_setting.bind(k))
 	view = SubViewportContainer.new()
 	view.stretch = true
 	view.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -144,7 +317,7 @@ func _ready() -> void:
 	scene_root.add_child(cursor)
 	cursor.hide()
 	save_button.disabled = true
-	call_deferred("initialize")
+	if not Engine.is_editor_hint() or is_visible_in_tree():call_deferred("initialize")
 
 func label(text: String) -> Label:
 	var l := Label.new()
@@ -212,11 +385,14 @@ func fill_models() -> void:
 	var keys: Array = catalog.entries.keys()
 	keys.sort()
 	for key: String in keys:
+		if not search.text.is_empty() and not key.to_lower().contains(search.text.to_lower()):continue
+		if category.selected>0 and catalog.entries[key].category!=FILTERS[category.selected]:continue
 		if catalog.available(key):
 			model_select.add_item(str(catalog.entries[key]["category"]) + " · " + key)
 			model_select.set_item_metadata(model_select.item_count-1,key)
 	if model_select.item_count > 0:
 		model_select.select(0)
+	miniature(model_select.selected)
 
 func clear_root(node: Node3D) -> void:
 	if is_instance_valid(node):
@@ -229,6 +405,7 @@ func change_island(index: int) -> void:
 	save_button.disabled = true
 	selected_id = ""
 	selection_label.text = "Nenhum"
+	preview18.detach(self)
 	current = island_select.get_item_metadata(index)
 	clear_root(terrain_root)
 	clear_root(base_root)
@@ -243,29 +420,30 @@ func change_island(index: int) -> void:
 	if not terrain.load_island(info,current,terrain_root):
 		status.text = terrain.error
 		return
+	if current.id=="nomade" and info.snapshot=="snapshots/v001":
+		if not preview18.open(self):
+			status.text="Falha na biblioteca do Nômade. Verifique hashes e importação."
+			return
+	quality.disabled=not catalog.shared
+	lod.disabled=not catalog.shared
+	for k in controls:controls[k].editable=catalog.shared
+	for i in range(5,8):mode.set_item_disabled(i,not catalog.shared)
+	if not catalog.shared and mode.selected>4:mode.select(0)
 	ready_to_edit = true
 	save_button.disabled = false
+	fill_models()
 	frame_island()
+	debounce.stop()
 	build_base_preview()
 	refresh_edits()
 
 func build_base_preview() -> void:
-	# Nômade Reborn: real existing positions, simplified models. Other islands: coarse LOD0 proxies.
 	loaded_base_count = 0
-	if current["id"] == "nomade" and info["snapshot"] == "snapshots/v001":
-		var records: Variant = Store.read_json("res://assets/nomade/reborn/objects.json")
-		if records is Array:
-			var preview: Array = []
-			for row: Array in records:
-				if row.size()!=8:
-					continue
-				var key: String = str(row[0])+":"+str(int(row[1]))
-				if not catalog.entries.has(key) or str(catalog.entries[key]["category"]) not in ["tree","rock"]:
-					continue
-				preview.append({"asset":key,"p":[row[2],row[3],row[4]],"yaw":row[5],"scale":row[6]})
-			loaded_base_count = preview.size()-catalog.make_batches(base_root,preview,3)
-			base_root.visible = preview_toggle.button_pressed
-			return
+	if catalog.shared:
+		preview18.configure(self)
+		preview18.draw(self)
+		base_root.visible=preview_toggle.button_pressed
+		return
 	var path: String = "res://generated/vegetation/"+str(info["snapshot"]).get_file()+"/"+str(current["id"])
 	var idx: Variant = Store.read_json(path+"/index.json")
 	if not idx is Dictionary:
@@ -320,6 +498,7 @@ func update_camera() -> void:
 	var offset := Vector3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))*distance
 	if offset.length_squared() > 0.001:
 		camera.look_at_from_position(focus+offset,focus,Vector3.UP)
+		if ready_to_edit and catalog.shared:debounce.start()
 
 func on_input(event: InputEvent) -> void:
 	if not ready_to_edit:
@@ -337,25 +516,39 @@ func on_input(event: InputEvent) -> void:
 			focus += forward*event.relative.y*distance*0.0015
 			update_camera()
 			view.accept_event()
-		# Raycast only on click: avoid scanning the full terrain on every mouse event.
+		elif stroke and event.button_mask & MOUSE_BUTTON_MASK_LEFT and Time.get_ticks_msec()-last_drag>66:
+			stamp(event.position)
+			view.accept_event()
+	if event is InputEventMouseButton and event.button_index==MOUSE_BUTTON_LEFT and not event.pressed:
+		stroke=false
+		stroke_saved=false
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP or event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			distance = clampf(distance*(0.84 if event.button_index==MOUSE_BUTTON_WHEEL_UP else 1.19),5,30000)
 			update_camera()
 			view.accept_event()
 		elif event.button_index == MOUSE_BUTTON_LEFT and view.size.x > 0 and view.size.y > 0:
-			var p: Vector2 = event.position / view.size * Vector2(viewport.size)
-			var hit: Variant = terrain.pick(camera.project_ray_origin(p),camera.project_ray_normal(p))
-			if hit != null:
-				var point: Vector3 = hit
-				cursor.position = point+Vector3.UP*0.25
-				cursor.scale = Vector3(radius.value,1,radius.value)
-				cursor.show()
-				edit_at(point)
+			stroke=mode.selected in [0,2,5]
+			stroke_saved=false
+			previous_hit=Vector3.INF
+			stamp(event.position)
 			view.accept_event()
 
+func stamp(position2:Vector2) -> void:
+	last_drag=Time.get_ticks_msec()
+	var p:Vector2=position2/view.size*Vector2(viewport.size)
+	var hit:Variant=terrain.pick(camera.project_ray_origin(p),camera.project_ray_normal(p))
+	if hit==null or previous_hit.distance_to(hit)<maxf(.15,radius.value*.27):return
+	previous_hit=hit
+	cursor.position=hit+Vector3.UP*.25
+	cursor.scale=Vector3(radius.value,1,radius.value)
+	cursor.show()
+	edit_at(hit)
+
 func remember() -> void:
-	history.append(data["records"].duplicate(true))
+	if stroke and stroke_saved:return
+	stroke_saved=stroke
+	history.append(data.duplicate(true))
 	if history.size()>20:
 		history.pop_front()
 	redo_history.clear()
@@ -364,19 +557,21 @@ func remember() -> void:
 func undo() -> void:
 	if history.is_empty() or data.has("error"):
 		return
-	redo_history.append(data["records"].duplicate(true))
-	data["records"] = history.pop_back()
+	redo_history.append(data.duplicate(true))
+	data = history.pop_back()
 	dirty = true
 	selected_id = ""
+	if catalog.shared:build_base_preview()
 	refresh_edits()
 
 func redo() -> void:
 	if redo_history.is_empty() or data.has("error"):
 		return
-	history.append(data["records"].duplicate(true))
-	data["records"] = redo_history.pop_back()
+	history.append(data.duplicate(true))
+	data = redo_history.pop_back()
 	dirty = true
 	selected_id = ""
+	if catalog.shared:build_base_preview()
 	refresh_edits()
 
 func current_records() -> Array:
@@ -393,7 +588,18 @@ func refresh_edits() -> void:
 	edit_root = Node3D.new()
 	scene_root.add_child(edit_root)
 	var records: Array = current_records()
-	var missing: int = catalog.make_batches(edit_root,records,1)
+	var level:=1
+	if catalog.shared:
+		level=lod.selected-1 if lod.selected>0 else (0 if distance<30. else (1 if distance<95. else 2))
+	var missing: int = catalog.make_batches(edit_root,records,level)
+	if catalog.shared:
+		var layer:Dictionary=data.get("nomade018",{})
+		quality.select(layer.get("quality",1))
+		for k:String in controls:controls[k].set_value_no_signal(layer.get("settings",{}).get(k,1.))
+		preview18.configure(self)
+		missing+=preview18.missing
+		preview18.estimate(self)
+	draw_regions()
 	selection_label.text = selected_id if not selected_id.is_empty() else "Nenhum"
 	status.text = "%s | %d objetos manuais | %d base (prévia) | %d modelos ausentes | %s" % [current["id"],records.size(),loaded_base_count,missing,"não salvo" if dirty else "salvo"]
 
@@ -402,7 +608,18 @@ func spacing(key: String) -> float:
 	return 2.8 if category=="tree" else (0.85 if category=="rock" else 0.2)
 
 func can_place(p: Vector3,key: String,scale: float,records: Array,ignore: String="") -> bool:
-	var gap: float = spacing(key)*scale
+	if protected_at(p):return false
+	var gap: float = maxf(minimum.value,spacing(key)*scale)
+	if catalog.shared:
+		var hidden:Dictionary=data.get("nomade018",{}).get("hidden",{})
+		for id:String in preview18.near_ids(p,maxf(gap,4.)):
+			if hidden.has(id):continue
+			var base_item:Dictionary=preview18.items[id]
+			var category18:String=catalog.entries[base_item.asset].category
+			var clearance:=minimum.value
+			if category18 in ["tree","rock"]:
+				clearance=maxf(gap,minf(4.,base_item.height*(.06 if category18=="tree" else .8)))
+			if Vector2(base_item.pos.x-p.x,base_item.pos.z-p.z).length()<clearance:return false
 	for r: Dictionary in records:
 		if r["id"]==ignore:
 			continue
@@ -422,6 +639,9 @@ func edit_at(point: Vector3) -> void:
 		2: erase(point)
 		3: select_nearest(point)
 		4: move_selected(point)
+		5: drop_base(point)
+		6: protect(point,false)
+		7: protect(point,true)
 
 func paint(point: Vector3,single: bool) -> void:
 	if model_select.selected<0 or not ready_to_edit:
@@ -446,7 +666,7 @@ func paint(point: Vector3,single: bool) -> void:
 		var s: float = rng.randf_range(minf(min_scale.value,max_scale.value),maxf(min_scale.value,max_scale.value))
 		if not can_place(p,key,s,existing):
 			continue
-		var r: Dictionary = {"id":Store.uid(),"island":current["id"],"asset":key,"p":[p.x,p.y,p.z],"yaw":rng.randf_range(0,TAU),"scale":s}
+		var r: Dictionary = {"id":Store.uid(),"island":current["id"],"asset":key,"p":[p.x,p.y,p.z],"yaw":deg_to_rad(angle_value.value) if single else rng.randf_range(0,TAU),"scale":s}
 		added.append(r)
 		existing.append(r)
 	if added.is_empty():
@@ -463,7 +683,7 @@ func erase(p: Vector3) -> void:
 	var keep: Array = []
 	for r: Dictionary in data["records"]:
 		var q: Vector3 = Store.vec(r)
-		if r["island"] != current["id"] or Vector2(p.x,p.z).distance_to(Vector2(q.x,q.z)) > radius.value:
+		if r["island"] != current["id"] or protected_at(q) or Vector2(p.x,p.z).distance_to(Vector2(q.x,q.z)) > radius.value:
 			keep.append(r)
 	if keep.size()==data["records"].size():
 		return
@@ -496,7 +716,7 @@ func select_nearest(p: Vector3) -> void:
 
 func move_selected(p: Vector3) -> void:
 	var r: Dictionary = selected_record()
-	if r.is_empty():
+	if r.is_empty() or protected_at(Store.vec(r)):
 		return
 	var sample: Dictionary = terrain.ground(p.x,p.z)
 	if sample.is_empty() or float(sample["slope"])>slope.value or not can_place(sample["p"],r["asset"],r["scale"],current_records(),selected_id):
@@ -509,7 +729,7 @@ func move_selected(p: Vector3) -> void:
 
 func apply_transform() -> void:
 	var r: Dictionary = selected_record()
-	if r.is_empty():
+	if r.is_empty() or protected_at(Store.vec(r)):
 		return
 	if not can_place(Store.vec(r),r["asset"],scale_value.value,current_records(),selected_id):
 		status.text = "Escala sem espaço suficiente."
@@ -521,7 +741,7 @@ func apply_transform() -> void:
 
 func delete_selected() -> void:
 	var r: Dictionary = selected_record()
-	if r.is_empty():
+	if r.is_empty() or protected_at(Store.vec(r)):
 		return
 	remember()
 	data["records"].erase(r)

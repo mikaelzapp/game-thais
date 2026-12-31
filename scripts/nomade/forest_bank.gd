@@ -1,3 +1,4 @@
+@tool
 extends "res://scripts/nomade/bank_017.gd"
 ## 01.7A extension. Shares the 01.7 file checks and material utilities.
 const DIR="res://assets/nomade/forest/"

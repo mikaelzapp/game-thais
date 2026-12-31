@@ -5,6 +5,8 @@ const EditorPanel = preload("res://addons/thais_world_editor/editor_panel.gd")
 var panel: Control
 
 func _enter_tree() -> void:
+	# There is no editor screen during command-line imports.
+	if not _has_main_screen():return
 	panel = EditorPanel.new()
 	get_editor_interface().get_editor_main_screen().add_child(panel)
 	panel.hide()
@@ -14,7 +16,7 @@ func _exit_tree() -> void:
 		panel.free()
 
 func _has_main_screen() -> bool:
-	return true
+	return DisplayServer.get_name()!="headless"
 
 func _get_plugin_name() -> String:
 	return "Thais World"

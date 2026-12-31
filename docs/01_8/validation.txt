@@ -1,0 +1,397 @@
+===== before =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Solo de pinheiro 102.595602112936 8405970.0
+CAP 1 Agulhas e folhas - 8264826.0
+CAP 2 Raízes da Ancestral - 7770738.0
+CAP 3 Rocha fraturada 98.4943671870009 10134795.0
+CAP 4 Capim e flores - 4821680.0
+CAP 5 Interior da mata 125.293949268613 4782753.0
+CAP 6 Copas - 2369068.0
+CAP 7 Margem do lago - 4277977.0
+CAP 8 Reflexos 145.34153764695 3755558.0
+CAP 9 Águas rasas - 6481382.0
+CAP 10 Luz entre os galhos - 6886984.0
+CAP 11 Névoa matinal - 2173343.0
+CAP 12 Fogueira - 3287647.0
+CAP 13 Vagalumes - 3972496.0
+CAP 14 Queda das folhas - 10046411.0
+CAP 15 Panorama 284.430968204348 685457.0
+FINISH before failed=false
+
+===== editor_before =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+THAIS WORLD UI: ilhas=16 modelos=43 terreno=true
+EDITOR ready=true objects=3114 save=0
+
+===== cleanimport =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Inicialização do Projeto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando estrutura de arquivos...
+[  16% ] first_scan_filesystem | Carregando nomes de classe globais...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Criando scripts autoload...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneamento de arquivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registrando classes globais... (18 steps)
+[   0% ] update_scripts_classes | 
+[   5% ] update_scripts_classes | 
+[  10% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  21% ] update_scripts_classes | 
+[  26% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  36% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  63% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  73% ] update_scripts_classes | 
+[  78% ] update_scripts_classes | 
+[  84% ] update_scripts_classes | 
+[  89% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] loading_editor_layout | Started Carregando editor (5 steps)
+[   0% ] loading_editor_layout | Carregando layout do editor...
+[  16% ] loading_editor_layout | Carregando abas...
+[  33% ] loading_editor_layout | Reabrindo cenas...
+[  50% ] loading_editor_layout | Carregando layout do editor central...
+[  66% ] loading_editor_layout | Carregando layout da janela de plugins...
+[  83% ] loading_editor_layout | Layout do editor pronto.
+[ DONE ] loading_editor_layout
+
+===== offline =====
+Protected files SHA-256 737
+Masks and seed tables verified
+Tuft anchors 896825 in exclusion pixels 1750 freshwater pixels outside mask 0
+Litter 7725 max terrain error m 7.5e-05
+Verified 854 root owners and 6274 segments
+OFFLINE OK
+
+===== ecology =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ECO add pixels=1152 move/remove/hide/restore=true
+
+===== plugin =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: snapshot active
+PASS: base tree
+PASS: reborn rock
+PASS: grass model
+PASS: optimized model: pine_tree_01:0
+PASS: optimized model: rock_moss_set_01:0
+PASS: optimized model: grass_medium_01:0
+PASS: manual data readable or absent
+PASS: nomade terrain and hydrology: 
+PASS: narrative reserve: Fogueira do nômade
+PASS: narrative reserve: Praia inicial
+PASS: narrative reserve: Fabricação da jangada
+PASS: narrative reserve: Caverna inicial
+PASS: eligible land exists
+PASS: pick and vertical ground agree
+PASS: manual MultiMesh batch
+PASS: lake center protected
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+THAIS WORLD UI: ilhas=16 modelos=108 terreno=true
+PASS: UI island selector
+PASS: UI model selector
+PASS: UI terrain initialized
+PASS: UI terrain nodes
+THAIS WORLD EDITOR FAILURES: 0
+
+===== reborn =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+Ground raycasts 17004 objects and 1287 grass roots, errors=0
+Physics point queries trees 1271 small/medium/large [465, 352, 454] rocks 1573 errors=0
+CharacterBody3D trunk sweep true
+PROFILE 0 { "active": true, "objects": 2630, "object_triangles": 830568, "meadow": 12527, "blade_triangles": 497012, "cells": 180, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 2 { "active": true, "objects": 5056, "object_triangles": 1674468, "meadow": 53377, "blade_triangles": 1912913, "cells": 420, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 3 { "active": true, "objects": 6042, "object_triangles": 2036224, "meadow": 69050, "blade_triangles": 2506340, "cells": 517, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 1 { "active": true, "objects": 3907, "object_triangles": 1464940, "meadow": 38155, "blade_triangles": 1544239, "cells": 324, "pending": 0, "trees": 1271, "rocks": 1573 }
+Controls 15 terrain LODs 24 reservations 4 toggles F9 F8 N
+REBORN failures=0
+
+===== forest =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+RAYS tree/log/shrub=1825 flowers/understory=10432 errors=0
+FRUIT joints=4862 nearby instances=306
+Lateral contact ancient=true
+ROOT walk steps=24/24 horizontal_m=0.6293398141861 radius=0.78079998493195 at=(-88.875, 37.54426, -68.78235)
+QUALITY 0 [3, 60, 406, 629] fixed shapes=1869
+QUALITY 2 [29, 376, 366, 855] fixed shapes=1869
+QUALITY 3 [83, 454, 337, 1086] fixed shapes=1869
+QUALITY 1 [26, 249, 415, 732] fixed shapes=1869
+PHYSICS cells=345 trunk/log shapes=5692 root shapes=6274 distinct IDs=1518 peak=2530 reused=125811
+FOREST failures=0
+
+===== runtime =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+THAIS WORLD EDITOR: 1 manual objects in 1 tiles
+EDIT18 hidden roots=403 manual=1 profiles=5
+GRAPHICS 15 controls + 5 profiles + F12 failures=0
+
+===== editor_after =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+THAIS WORLD UI: ilhas=16 modelos=108 terreno=true
+EDITOR ready=true objects=2666 save=0
+PASS 65 approved models x 4 levels + procedural batches
+PASS real materials and counter
+PASS search and miniature
+PASS plant + regional mask
+PASS undo + identical restored mask
+PASS redo
+PASS area lock
+PASS manual rotation
+PASS procedural exclusion
+PASS write + reload in temporary directory
+PASS invalid inputs rejected
+PASS grass brush stroke
+PASS undo entire stroke
+PASS close grass + forced LOD0
+PASS other island retains original preview
+EDITOR END failed=false
+
+===== after =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Solo de pinheiro 68.9345122133973 10137283.0
+CAP 1 Agulhas e folhas - 10167581.0
+CAP 2 Raízes da Ancestral - 9570067.0
+CAP 3 Rocha fraturada 63.1797643860323 12401914.0
+CAP 4 Capim e flores - 8732397.0
+CAP 5 Interior da mata 81.3758564808895 8611717.0
+CAP 6 Copas - 4377965.0
+CAP 7 Margem do lago - 7708786.0
+CAP 8 Reflexos 82.8440598646481 7189644.0
+CAP 9 Águas rasas - 8881905.0
+CAP 10 Luz entre os galhos - 9590316.0
+CAP 11 Névoa matinal - 3170211.0
+CAP 12 Fogueira - 5544228.0
+CAP 13 Vagalumes - 8128976.0
+CAP 14 Queda das folhas - 12452191.0
+CAP 15 Panorama 188.374121655735 828196.0
+FINISH after failed=false
+
+Vista 03 substituída após correção triplanar. Resultado vigente abaixo.
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 3 Rocha fraturada 62.7565255995158 12486258.0
+FINISH rockpass failed=false
+
+Vista 12 repetida após 3,9 s de evolução natural dos emissores. Resultado vigente abaixo.
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 12 Fogueira - 5588097.0
+FINISH campfire failed=false
+
+===== lighting =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 9 Águas rasas - 11353345.0
+CAP 10 Luz entre os galhos - 11602377.0
+CAP 14 Queda das folhas - 15643604.0
+CAP 18 Feixes pelo bosque - 9553003.0
+CAP 21 O sol entre os abetos - 11031059.0
+FINISH lighting failed=false
+
+===== extras =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 17 Luz matinal na Ancestral - 8539430.0
+CAP 18 Feixes pelo bosque - 8050919.0
+CAP 19 Camada de agulhas - 9962247.0
+CAP 20 Bétulas ao entardecer - 9120329.0
+CAP 21 O sol entre os abetos - 8370962.0
+FINISH extras failed=false
+
+===== profiles =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Solo de pinheiro 196.629438159708 1968539.0
+CAP 5 Interior da mata 199.303304968718 1879236.0
+CAP 8 Reflexos 220.595561364054 1190680.0
+CAP 0 Solo de pinheiro 74.883032702918 7638322.0
+CAP 5 Interior da mata 84.0956230388768 6296172.0
+CAP 8 Reflexos 104.563497349282 5087325.0
+CAP 0 Solo de pinheiro 69.0275871406915 10003185.0
+CAP 5 Interior da mata 76.1280919973086 8668975.0
+CAP 8 Reflexos 85.7971469455717 7282785.0
+CAP 0 Solo de pinheiro 54.8618396006058 12995600.0
+CAP 5 Interior da mata 59.6410806430708 10657153.0
+CAP 8 Reflexos 65.5260913586719 9544793.0
+CAP 0 Solo de pinheiro 50.7719830242381 14813933.0
+CAP 5 Interior da mata 57.5610038505983 11723016.0
+
+Amostra 15 descartada, ver profiles_retry.txt. Repetição isolada do lago no Cinemático abaixo.
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 8 Reflexos 58.2474959401495 10654086.0
+FINISH cine_lake failed=false
+
+===== sdfgi =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 5 Interior da mata 53.5089934991558 10807372.0
+FINISH sdfgi failed=false
+
+===== session_1 =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+SESSION elapsed=0.004206 steps=0 vram=851722720.0 RAM=335477646.0
+SESSION elapsed=30.005806 steps=0 vram=894578560.0 RAM=344453347.0
+SESSION elapsed=60.01554 steps=593 vram=901849472.0 RAM=345761585.0
+SESSION elapsed=90.007084 steps=593 vram=902821472.0 RAM=348658993.0
+SESSION elapsed=120.013006 steps=1186 vram=901849808.0 RAM=346599269.0
+SESSION elapsed=150.008205 steps=1186 vram=902791040.0 RAM=349157441.0
+SESSION elapsed=180.011324 steps=1779 vram=901856128.0 RAM=347130209.0
+SESSION elapsed=210.007181 steps=1779 vram=902803440.0 RAM=349416821.0
+SESSION elapsed=240.009047 steps=2372 vram=901855712.0 RAM=347389521.0
+SESSION elapsed=270.007364 steps=2372 vram=903107568.0 RAM=349463629.0
+SESSION elapsed=300.011546 steps=2965 vram=902131424.0 RAM=347421207.0
+SESSION elapsed=330.008551 steps=2965 vram=903093808.0 RAM=349827395.0
+SESSION elapsed=360.006236 steps=3558 vram=902131568.0 RAM=347499143.0
+SESSION elapsed=390.008449 steps=3558 vram=903102688.0 RAM=349847577.0
+SESSION elapsed=420.015651 steps=4151 vram=902235664.0 RAM=347592043.0
+SESSION elapsed=450.001911 steps=4151 vram=903118464.0 RAM=349544031.0
+SESSION elapsed=480.003709 steps=4742 vram=902131520.0 RAM=347615551.0
+SESSION elapsed=510.016735 steps=4742 vram=903056480.0 RAM=349118391.0
+SESSION elapsed=540.002759 steps=5334 vram=902131376.0 RAM=347643371.0
+SESSION elapsed=570.011496 steps=5334 vram=903021216.0 RAM=349021471.0
+SESSION elapsed=600.005811 steps=5927 vram=902131568.0 RAM=347639531.0
+SESSION elapsed=630.021307 steps=5927 vram=903030656.0 RAM=348172261.0
+SESSION elapsed=660.001019 steps=6519 vram=902157008.0 RAM=347726711.0
+SESSION elapsed=690.026306 steps=6519 vram=903071216.0 RAM=349877059.0
+SESSION elapsed=720.000425 steps=7112 vram=902131568.0 RAM=347649147.0
+SESSION elapsed=750.019411 steps=7112 vram=903026832.0 RAM=349306835.0
+SESSION elapsed=780.017066 steps=7706 vram=902131520.0 RAM=347803711.0
+SESSION elapsed=810.014054 steps=7706 vram=903102528.0 RAM=350143287.0
+SESSION elapsed=840.003163 steps=8298 vram=902132000.0 RAM=347823087.0
+SESSION elapsed=870.010658 steps=8298 vram=903096384.0 RAM=350151079.0
+SESSION elapsed=900.008731 steps=8891 vram=902131440.0 RAM=347828855.0
+EXPLORATION tier=1 seconds=900.008731 frames=50821 p95_ms=26.649 p99_ms=30.83 worst_ms=55.14 steps=8891 distance=218.517527193762 splash=140 max_particles=128 failed=false
+
+===== session_2 =====
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+EXPLORATION CAP 45 FPS
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+SESSION elapsed=0.003479 steps=0 vram=878629472.0 RAM=351126941.0
+SESSION elapsed=30.008707 steps=0 vram=918084096.0 RAM=359304272.0
+SESSION elapsed=60.009028 steps=593 vram=928069360.0 RAM=362639835.0
+SESSION elapsed=90.00849 steps=593 vram=930113344.0 RAM=364413109.0
+SESSION elapsed=120.008415 steps=1186 vram=929255552.0 RAM=363310375.0
+SESSION elapsed=150.007111 steps=1186 vram=930071184.0 RAM=364496933.0
+SESSION elapsed=180.025863 steps=1780 vram=929262704.0 RAM=363414055.0
+SESSION elapsed=210.000454 steps=1780 vram=930151472.0 RAM=364647387.0
+SESSION elapsed=240.005709 steps=2372 vram=929262800.0 RAM=363637635.0
+SESSION elapsed=270.016871 steps=2372 vram=930094032.0 RAM=364442699.0
+SESSION elapsed=300.004982 steps=2965 vram=929261776.0 RAM=363685315.0
+SESSION elapsed=330.01577 steps=2965 vram=930093136.0 RAM=364492317.0
+SESSION elapsed=360.004309 steps=3558 vram=929261776.0 RAM=363696723.0
+SESSION elapsed=390.014551 steps=3558 vram=930091600.0 RAM=364503881.0
+SESSION elapsed=420.003657 steps=4151 vram=929261776.0 RAM=363756399.0
+SESSION elapsed=450.01488 steps=4151 vram=930090528.0 RAM=364571365.0
+SESSION elapsed=480.004163 steps=4744 vram=929261776.0 RAM=363769755.0
+SESSION elapsed=510.01442 steps=4744 vram=930091552.0 RAM=364579981.0
+SESSION elapsed=540.003316 steps=5337 vram=929261776.0 RAM=363755795.0
+SESSION elapsed=570.013544 steps=5337 vram=930091552.0 RAM=364580389.0
+SESSION elapsed=600.002103 steps=5930 vram=929261776.0 RAM=363765915.0
+SESSION elapsed=630.034927 steps=5930 vram=930087184.0 RAM=364655819.0
+SESSION elapsed=660.027257 steps=6523 vram=929260736.0 RAM=363647235.0
+SESSION elapsed=690.034389 steps=6523 vram=930087184.0 RAM=364679319.0
+SESSION elapsed=720.026986 steps=7116 vram=929260736.0 RAM=363654895.0
+SESSION elapsed=750.006344 steps=7116 vram=930089424.0 RAM=364957165.0
+SESSION elapsed=780.004449 steps=7709 vram=929262432.0 RAM=363870415.0
+SESSION elapsed=810.004516 steps=7709 vram=930091808.0 RAM=365037299.0
+SESSION elapsed=840.003648 steps=8302 vram=929262432.0 RAM=363871371.0
+SESSION elapsed=870.005025 steps=8302 vram=930110432.0 RAM=364979927.0
+SESSION elapsed=900.003127 steps=8895 vram=929262432.0 RAM=363899917.0
+EXPLORATION tier=2 seconds=900.003127 frames=40474 p95_ms=31.186 p99_ms=37.717 worst_ms=190.239 steps=8895 distance=218.5620511733 splash=135 max_particles=167 failed=false

@@ -1,0 +1,2 @@
+﻿2026-12-31T10:08:52.8613283-03:00 nvlddmkm event 153 \Device\Video6 Error occurred on GPUID: 100
+2026-12-31T10:08:52.8601909-03:00 nvlddmkm event 153 \Device\Video6 Error occurred on GPUID: 100

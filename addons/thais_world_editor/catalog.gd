@@ -3,6 +3,16 @@ extends RefCounted
 const Store = preload("res://addons/thais_world_editor/store.gd")
 var entries: Dictionary = {}
 var cache: Dictionary = {}
+var official
+var reborn
+var forest
+var shared:=false
+
+func attach(base,bank,trees) -> void:
+	official=base.official
+	reborn=bank
+	forest=trees
+	shared=true
 
 func load_catalog() -> void:
 	entries.clear()
@@ -32,12 +42,31 @@ func load_catalog() -> void:
 				if not paths.is_empty():
 					entries[id + ":" + str(i)] = {"id": id, "category": a["role"], "paths": paths, "height": float(variants[i].get("height_m", 1.0))}
 
+	var meta=Store.read_json("res://resources/nomade/forest/manifest_017a.json")
+	var approved=Store.read_json("res://resources/nomade/forest/forest_017a.json")
+	if approved is Dictionary and meta is Dictionary:
+		for id:String in approved.approved:
+			var v:Dictionary=meta.variants[id]
+			entries["forest/"+id]={"id":id,"category":v.kind,"height":v.height,"diam":v.diam,"conifer":id.begins_with("fir_")}
+
 func available(key: String) -> bool:
+	if key.begins_with("forest/"):return entries.has(key) and shared and forest!=null and key.substr(7) in forest.approved
 	return entries.has(key) and ResourceLoader.exists(entries[key]["paths"][0], "PackedScene")
 
 func parts(key: String, lod: int) -> Array:
 	if not entries.has(key):
 		return []
+	if shared:
+		var id:String=entries[key].id
+		var model:ArrayMesh
+		if key.begins_with("forest/"):
+			if not available(key):return []
+			model=forest.mesh_at(id,lod)
+		else:
+			model=reborn.meshes.get(reborn.key(id,key.get_slice(":",1).to_int(),lod))
+			if not model:model=official.get_mesh(id,lod)
+		if model and model.get_surface_count()>0:return [{"mesh":model,"transform":Transform3D.IDENTITY}]
+	if key.begins_with("forest/"):return []
 	var paths: Array = entries[key]["paths"]
 	var path: String = paths[clampi(lod, 0, paths.size()-1)]
 	if cache.has(path):

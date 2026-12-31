@@ -1,3 +1,4 @@
+@tool
 extends RefCounted
 ## Entirely local visual bank. Never mutates shared resources.
 const TERRAIN = preload("res://resources/nomade/terrain.gdshader")

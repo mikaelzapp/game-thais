@@ -364,6 +364,7 @@ func _add_water_meshes(parent_mesh: MeshInstance3D, key: String) -> void:
 		instance.name = kind
 		instance.mesh = mesh
 		instance.material_override = water_materials.get(kind) as Material
+		if name=="nomade" and kind=="fresh":instance.layers=1<<18
 		instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		group.add_child(instance)
 

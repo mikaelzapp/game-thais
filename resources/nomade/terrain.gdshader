@@ -1,5 +1,6 @@
 shader_type spatial;
 render_mode diffuse_burley, specular_schlick_ggx;
+#include "res://resources/nomade/graphics/field.gdshaderinc"
 // 13 local material slices: RGB albedo + height, RG normal slopes + roughness + AO.
 uniform sampler2DArray albedo_height : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
 uniform sampler2DArray normal_rough_ao : filter_linear_mipmap_anisotropic, repeat_enable;
@@ -18,9 +19,25 @@ varying vec2 masks;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float noise(vec2 p){vec2 i=floor(p);vec2 f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1)),f.x),f.y);}
 float blend_height(float w,float a,float b){return smoothstep(.08,.92,clamp(w+(b-a)*.42*w*(1.0-w)*4.0,0.0,1.0));}
+vec2 parallax18(vec2 uv,float layer,vec3 ray,float weight){
+ int steps=tier18>2?14:8;
+ vec2 delta=ray.xz*(.024*weight/max(.25,ray.y))/float(steps);
+ float depth=0.;
+ float prev=1.;
+ for(int i=0;i<14;i++){
+  if(i>=steps)break;
+  float gap=1.-textureLod(albedo_height,vec3(uv,layer),0.).a-depth;
+  if(gap<=0.){uv+=delta*(-gap/max(.0001,prev-gap));break;}
+  prev=gap;
+  uv-=delta;
+  depth+=1./float(steps);
+ }
+ return uv;
+}
 void vertex(){wp=(MODEL_MATRIX*vec4(VERTEX,1)).xyz;wn=normalize(MODEL_NORMAL_MATRIX*NORMAL);masks=UV2;}
 void fragment(){
- vec3 n=normalize(wn);vec2 p=wp.xz;vec2 local=(p-vec2(-2500.0,-1250.0))/vec2(600,500)+vec2(.5);vec4 eco=texture(ecology,local);
+ if((CAMERA_VISIBLE_LAYERS & 262144u)==0u && wp.y<25.26)discard;
+ vec3 n=normalize(wn);vec2 p=wp.xz;vec2 local=field_uv(p);vec4 eco=texture(ecology,local);
  float broad=noise(p/32.0+vec2(7,3));float patch=noise(p/7.0+vec2(6,1))*.64+noise(p/1.9)*.36;
  float wet=clamp(max(masks.x,eco.b)*.90,0.0,1.0);float slope=1.0-clamp(n.y,0.0,1.0);
  float forest=smoothstep(.14,.62,eco.r)*(1.0-eco.g);
@@ -29,9 +46,12 @@ void fragment(){
  // A continuous mix avoids material changes along hard moisture and canopy thresholds.
  float base_layer=3.0;
  vec2 uv=p/2.2;
+ float close18=1.-smoothstep(2.,tier18>=2?12.:6.,length(VERTEX));
+ vec3 look18=normalize(CAMERA_POSITION_WORLD-wp);
+ if(active18 && tier18>0 && close18>.01 && rock<.4)uv=parallax18(uv,3.,look18,close18);
  mat2 rotation=mat2(vec2(.8,.6),vec2(-.6,.8));
  vec2 rot=rotation*uv*.71+vec2(4.7,2.1);
- float roots=texture(tree_shade,local).r;
+ float roots=active18 && reborn?texture(crowns18,local).b:texture(tree_shade,local).r;
  float dirt=smoothstep(.50,.91,patch+eco.g*.18+forest*.03);
  float shade=clamp(forest*(.08+.40*patch)+roots*.88,0.0,1.0);
  vec4 a=texture(albedo_height,vec3(uv,3.0));
@@ -110,7 +130,7 @@ void fragment(){
   wet=max(wet,edge*tide);
   nr.b-=edge*tide*.21;
   // Break up the ground inside the four protected gameplay areas without adding obstacles.
-  vec2 xz=p-vec2(-2500.,-1250.);
+  vec2 xz=p-origin18;
   float worn=0.;
   for(int i=0;i<4;i++){
    vec2 d=xz-clearings_017[i].xz;
@@ -132,6 +152,49 @@ void fragment(){
    perturb=mix(perturb,vec3(rn.r*2.-1.,0.,rn.g*2.-1.),paths*.78);
    nr=mix(nr,rn,paths*.64);
   }
+ }
+ if(active18 && reborn){
+  vec4 zone=texture(zones_017,local);
+  vec4 terrain_data=texture(land18,local);
+  vec3 irregular=texture(noise18,p/20.).rgb;
+  vec4 cover=texture(crowns18,local+(irregular.rb-.5)*vec2(.003,.0036));
+  float conifer=needle18(cover,irregular.g);
+  float deciduous=clamp(cover.g*litter18,0.,1.);
+  float light=terrain_data.b*(1.-cover.b*.74);
+  float humidity=clamp(terrain_data.r+.18*cover.b,0.,1.);
+  float flakes=texture(noise18,p*.79).a;
+  float dead=clamp(max(conifer,deciduous*.76)*(1.-coast)*(1.-rock),0.,1.);
+  float mineral=clamp(.52*terrain_data.g+.6*zone.b+.34*irregular.x-.37,.0,.85);
+  float mud=humidity*smoothstep(.47,.94,humidity+.16*patch)*(1.-coast);
+  float arid=smoothstep(.45,.98,light+.19*irregular.z-.24*humidity);
+  vec2 st=rotation*uv*1.32+.034*irregular.rb;
+  float layer=7.;
+  if(tier18>0 && close18>.01 && dead>.03)st=parallax18(st,layer,vec3(dot(rotation[0],look18.xz),look18.y,dot(rotation[1],look18.xz)),close18);
+  vec4 floor_a=texture(albedo_height,vec3(st,layer));
+  vec4 floor_nr=texture(normal_rough_ao,vec3(st,layer));
+  vec3 soil=texture(albedo_height,vec3(uv*1.6,2.)).rgb;
+  vec3 organic=mix(floor_a.rgb,soil,.26+.26*conifer)*vec3(.68,.63,.52);
+  organic=mix(organic,vec3(.284,.169,.075)*(.63+irregular.y),conifer*flakes*.79);
+  float mask=blend_height(dead*1.12,a.a,floor_a.a);
+  rgb*=mix(vec3(1.),vec3(1.22,.95,.67),arid);
+  rgb=mix(rgb,organic,mask);
+  nr=mix(nr,floor_nr,mask);
+  vec2 floor_slope=transpose(rotation)*(floor_nr.rg*2.-1.);
+  perturb=mix(perturb,vec3(floor_slope.x,0.,floor_slope.y),mask);
+  float cover_moss=smoothstep(.56,.89,humidity+.24*irregular.z)*cover.b*.62;
+  rgb=mix(rgb,texture(albedo_height,vec3(uv*.79,4.)).rgb,cover_moss);
+  if(mineral>.02 || mud>.03){
+   vec4 gravel=texture(albedo_height,vec3(st*.75,6.));
+   vec4 muck=texture(albedo_height,vec3(st,12.));
+   float edge=mix(mineral,1.,mud)*(1.-rock)*(1.-coast);
+   rgb=mix(rgb,mix(gravel.rgb,muck.rgb,mud),edge);
+   vec4 mixnr=mix(texture(normal_rough_ao,vec3(st*.75,6.)),texture(normal_rough_ao,vec3(st,12.)),mud);
+   nr=mix(nr,mixnr,edge);
+   perturb=mix(perturb,vec3(mixnr.r*2.-1.,0.,mixnr.g*2.-1.),edge);
+  }
+  rgb*=mix(.74,1.19,irregular.x)*(1.-.20*cover.b);
+  wet=max(wet,mud);
+  nr.a*=1.-.23*cover.b-.18*cover.a;
  }
  perturb-=n*dot(n,perturb);NORMAL=normalize(mat3(VIEW_MATRIX)*normalize(n+perturb*mix(.53,.87,fine)));
  ALBEDO=rgb*mix(.92,1.10,broad)*mix(1.0,.82,wet*.55);ROUGHNESS=clamp(nr.b-wet*.10,.40,.98);AO=clamp(nr.a,.55,1.0);AO_LIGHT_AFFECT=.32;SPECULAR=.17+wet*.11;

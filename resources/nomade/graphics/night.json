@@ -1,0 +1,23 @@
+{
+  "name": "Lua de inverno",
+  "sun_rotation": [
+    -24,
+    -55,
+    0
+  ],
+  "sun": "#aac9ff",
+  "sun_energy": 0.27,
+  "ambient": "#9eb8de",
+  "ambient_energy": 0.32,
+  "zenith": "#101c3b",
+  "horizon": "#485a82",
+  "haze": "#364863",
+  "cloud_light": "#778baf",
+  "cloud_shadow": "#1a2648",
+  "cloud_coverage": 0.41,
+  "fog_density": 8.3e-05,
+  "water_deep": "#304765",
+  "water_shallow": "#6b9299",
+  "exposure": 1.16,
+  "saturation": 0.94
+}

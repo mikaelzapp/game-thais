@@ -189,3 +189,35 @@ Godot 4.8 Forward+ na RTX 4050 Laptop. Percurso com 122,68 FPS, p95 16,18 ms, p9
 ## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
 
 Retomada após CP13. Nova conferência dos 25 originais e 529 arquivos protegidos, 102 PNGs e links do guia. Teste da navegação do comparador por script em Node com DOM simulado. Os 101 brutos de novos_assets estão ignorados pelo Git. Nenhuma alteração nas demais ilhas.
+
+## 01.8 · CP01 · Diagnóstico · 2026-12-31 00:12
+
+Godot 4.8 Forward+ em 1080p. 16 vistas e painel antes da intervenção. Cinco médias entre 98,49 e 284,43 FPS. Editor com 16 ilhas e 43 entradas.
+
+## 01.8 · CP02 · Solo e rochas · 2026-12-31 00:15
+
+fields.log registrou 2.727 árvores, 1.843 pedras e 7.725 pontos de chão. cp02.log registrou solo e pedra no Forward+. Revisão suavizou a cor do solo e as fraturas.
+
+## 01.8 · CP03 · Vegetação · 2026-12-31 00:16
+
+Ecologia em Godot headless verificou adição, movimento, remoção, exclusão de uma árvore da base e restauração idêntica. A adição afetou 1.152 de 300.000 amostras. Forward+ cp03 registrou 75,93 FPS sob o pinheiro e 83,89 dentro da mata, antes da atmosfera.
+
+## 01.8 · CP04 · Lago · 2026-12-31 00:18
+
+Forward+ cp04 mediu 97,90 FPS na vista do reflexo em Alto antes da atmosfera. O espelho de 576 × 324 registrou a vegetação oposta em mirror.png. Registro sem recursão.
+
+## 01.8 · CP05 · Atmosfera e luz · 2026-12-31 00:19
+
+cp05.log registrou quatro vistas, incluindo manhã e noite. Interior da floresta em Alto a 60,91 FPS antes das partículas. Os feixes dependem do alinhamento das copas com o sol.
+
+## 01.8 · CP06 · Partículas e pós-processamento · 2026-12-31 04:49
+
+cp06.log e cp06.jsonl registraram quatro vistas em Alto, 73 partículas orçadas na fogueira, 71 na margem à noite e 80,01 FPS de média no teste do reflexo. Iniciada exploração prolongada no Médio.
+
+## 01.8 · CP07 · Editor e persistência · 2026-12-31 04:57
+
+editor_after.log confirmou 65 modelos × 4 níveis, pintura, proteção, histórico, persistência em user:// e isolamento. runtime.log comprovou remoção de 403 segmentos na amostra, reversão, colisão manual, F12, cinco perfis e restauração ao visitar as 15 ilhas de controle. Captura 16 em Forward+.
+
+## 01.8 · CP08 · Otimização, validação e entrega local · 2026-12-31 10:25
+
+VALIDAR_GRAFICOS_NOMADE.bat --verify-only passou com 737 hashes protegidos, 60 PNGs em 1080p, 17 pares, cinco perfis e duas explorações de 900 segundos. Médio com limite de 60 FPS registrou 8.891 passos. Alto com limite de 45 registrou 8.895 passos, 135 respingos e 2.248 atualizações do espelho. A primeira execução em Alto a 60 FPS perdeu o dispositivo Vulkan, sem causa determinada. Não há validação de 15 minutos a 60 FPS no Alto.

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nômade · Gráficos 01.8</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1918;color:#f3eedc;margin:auto;max-width:1580px;padding:clamp(12px,3vw,48px);font:16px system-ui,sans-serif}header,nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{margin-bottom:22px}h1{font:clamp(26px,3vw,43px) Georgia,serif;margin:7px 0}small{letter-spacing:2px;color:#d2bc81}a,button,select{font:inherit;color:inherit}a{color:#dcc78d;text-underline-offset:4px}select,button{background:#1d302d;padding:10px 15px;border:1px solid #476056;border-radius:5px;cursor:pointer;max-width:100%}button:hover,button[aria-pressed=true]{color:#12201c;background:#d2bd85}figure{background:#182526;aspect-ratio:16/9;position:relative;margin:16px 0;isolation:isolate;overflow:hidden;--split:37%}figure img{display:block;width:100%;height:100%;position:absolute}#prior{clip-path:inset(0 calc(100% - var(--split)) 0 0)}#cut{position:absolute;left:var(--split);height:100%;width:2px;background:#ffe7a4;box-shadow:0 0 5px #222}#cut:after{content:"↔";position:absolute;font-size:20px;padding:6px 11px;border-radius:50%;background:#ffe7a4;color:#17201b;transform:translate(-50%,-50%);top:50%}figure input{cursor:ew-resize;position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0}figure:focus-within{outline:2px solid #ead18e}figure span{position:absolute;background:#0e1918da;bottom:10px;font-size:13px;padding:7px 12px;border-radius:3px;pointer-events:none}#left{left:10px}#right{right:10px}#count{color:#d2bc81;font-variant-numeric:tabular-nums}#notes{color:#bacbbf;line-height:1.6}#rail{display:flex;gap:10px;overflow:auto;margin:18px 0;padding:0 0 12px;scrollbar-color:#cfba83 #1c3230}#rail button{flex:0 0 165px;font-size:13px;padding:4px;text-align:left}#rail img{display:block;width:155px;aspect-ratio:16/9;margin-bottom:6px}footer{border-top:1px solid #324f46;padding-top:18px;display:flex;gap:18px;flex-wrap:wrap}[hidden]{display:none!important}
+</style>
+<header><div><small>PROJETO THAIS　 /　 01.8</small><h1>Luz e floresta do Nômade</h1></div><nav><button id="compare" aria-pressed="true">Antes e depois</button><button id="gallery" aria-pressed="false">Perfis e detalhes</button></nav></header>
+<div class="bar"><nav><button id="prev" aria-label="Anterior">←</button><span id="count"></span><button id="next" aria-label="Próxima">→</button></nav><select id="choice" aria-label="Vista"></select><a id="full" target="_blank" rel="noopener">Abrir PNG ↗</a></div>
+<figure id="photo">
+<img id="current" alt="Cena atual">
+<img id="prior" alt="Referência 01.7A">
+<div id="cut"></div>
+<input type="range" id="split" min="0" max="100" value="37" aria-label="Porcentagem da versão anterior">
+<span id="left">01.7A　Antes</span><span id="right">01.8　Depois</span>
+</figure>
+<div id="notes"></div><div id="rail"></div>
+<footer><a href="01_8/validation.txt">Registro do Godot</a><a href="NOMADE_GRAPHICS_BENCHMARK.md">Desempenho</a><a href="NOMADE_GRAPHICS_018.md">Guia da ilha</a><a href="THIRD_PARTY_ASSETS.md">Créditos</a></footer>
+<script>
+const views=[["Solo de pinheiro", "00"], ["Agulhas e folhas", "01"], ["Raízes da Ancestral", "02"], ["Rocha fraturada", "03"], ["Capim e flores", "04"], ["Interior da mata", "05"], ["Copas", "06"], ["Margem do lago", "07"], ["Reflexos", "08"], ["Águas rasas", "09"], ["Luz entre os galhos", "10"], ["Névoa matinal", "11"], ["Fogueira", "12"], ["Vagalumes", "13"], ["Queda das folhas", "14"], ["Panorama", "15"], ["Thais World Editor", "16"]], models=[["Baixo · Solo de pinheiro", "profiles/0/00"], ["Baixo · Interior da mata", "profiles/0/05"], ["Baixo · Reflexos", "profiles/0/08"], ["Médio · Solo de pinheiro", "profiles/1/00"], ["Médio · Interior da mata", "profiles/1/05"], ["Médio · Reflexos", "profiles/1/08"], ["Alto · Solo de pinheiro", "profiles/2/00"], ["Alto · Interior da mata", "profiles/2/05"], ["Alto · Reflexos", "profiles/2/08"], ["Ultra · Solo de pinheiro", "profiles/3/00"], ["Ultra · Interior da mata", "profiles/3/05"], ["Ultra · Reflexos", "profiles/3/08"], ["Cinemático · Solo de pinheiro", "profiles/4/00"], ["Cinemático · Interior da mata", "profiles/4/05"], ["Cinemático · Reflexos", "profiles/4/08"], ["Espelho planar sem água", "after/mirror"], ["Ultra com SDFGI · Mata", "sdfgi/05"], ["Luz matinal na Ancestral", "extras/17"], ["Feixes pelo bosque", "extras/18"], ["Camada de agulhas", "extras/19"], ["Bétulas ao entardecer", "extras/20"], ["O sol entre os abetos", "extras/21"], ["Ultra · Águas rasas", "lighting/09"], ["Ultra · Luz entre os galhos", "lighting/10"], ["Ultra · Queda das folhas", "lighting/14"], ["Ultra · Feixes pelo bosque", "lighting/18"], ["Ultra · O sol entre os abetos", "lighting/21"]]
+const el=id=>document.getElementById(id), dir='screenshots/01_8/'
+let items, index, comparing
+function split(){
+ const n=Number(el('split').value)
+ el('photo').style.setProperty('--split',n+'%')
+ el('left').hidden=!comparing||n<15
+ el('right').hidden=!comparing||n>85
+}
+function show(i){
+ index=(i+items.length)%items.length
+ const [title,key]=items[index]
+ el('choice').selectedIndex=index
+ el('count').textContent=String(index+1).padStart(2,'0')+' / '+items.length
+ el('current').src=el('full').href=dir+(comparing?'after/':'')+key+'.png'
+ el('current').alt=title
+ if(comparing)el('prior').src=dir+'before/'+key+'.png'
+ el('notes').textContent=comparing?'Arraste a divisória ou use as setas. A referência 01.7A usa Médio e o jogo em 01.8 usa Alto. O painel do editor aparece em Médio. Mesma câmera e posição solar nas vistas do jogo.':'Capturas diretas do Godot. O espelho mostra a segunda câmera do lago antes da composição. A última série traz ângulos complementares da floresta.'
+ for(const b of el('rail').children)b.setAttribute('aria-pressed',String(Number(b.dataset.i)===index))
+ const b=el('rail').children[index]
+ el('rail').scrollLeft=b.offsetLeft-el('rail').offsetLeft-el('rail').clientWidth/2+b.offsetWidth/2
+}
+function mode(value){
+ comparing=value
+ items=value?views:models
+ for(const id of ['prior','cut','split'])el(id).hidden=!value
+ el('compare').setAttribute('aria-pressed',String(value))
+ el('gallery').setAttribute('aria-pressed',String(!value))
+ el('choice').replaceChildren()
+ el('rail').replaceChildren()
+ items.forEach(([title,key],i)=>{
+  el('choice').add(new Option(title,i))
+  const b=document.createElement('button'), img=document.createElement('img')
+  b.dataset.i=i
+  img.loading='lazy'
+  img.alt=''
+  img.src=dir+(value?'after/':'')+key+'.png'
+  b.append(img,document.createTextNode(title))
+  b.onclick=()=>show(i)
+  el('rail').appendChild(b)
+ })
+ split()
+ show(value?8:0)
+}
+el('choice').onchange=e=>show(Number(e.target.value))
+el('split').oninput=split
+el('compare').onclick=()=>mode(true)
+el('gallery').onclick=()=>mode(false)
+el('prev').onclick=()=>show(index-1)
+el('next').onclick=()=>show(index+1)
+document.onkeydown=e=>{
+ if(e.target.matches('select,input'))return
+ if(e.key==='ArrowLeft')show(index-1)
+ if(e.key==='ArrowRight')show(index+1)
+}
+mode(true)
+</script>
+</html>
