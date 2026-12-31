@@ -79,7 +79,7 @@
           ]
         ]
       ],
-      "sha256": "74e6baba0cd18698ebb2dccfcca70da0367cf326a4e5aed7548468e4d4c99066"
+      "sha256": "3abfe7534d82869d1ac9342d1a35d01c79dd8cc5149705627860704945c4386d"
     },
     "big": {
       "tag": "árvore retorcida",
@@ -211,7 +211,7 @@
           ]
         ]
       ],
-      "sha256": "a53a2ec9e5c00a96af396c484a11687c00ce34cd059180f998c2b1a33f14c83d"
+      "sha256": "397cd2b5fa67088e59be337a8fbe381554f525a44024cf19bb833928e51047a3"
     },
     "birch_2": {
       "tag": "bétula",
@@ -280,7 +280,7 @@
           ]
         ]
       ],
-      "sha256": "ec1b4aa297a5f96f47190d2371632e1a443ad4d60722ab0ff5ad1450d7f3afd6"
+      "sha256": "28898fa2f85128d6158496cde52a91a51910874b2588723145a883dc1a2b8b1e"
     },
     "birch_3": {
       "tag": "bétula",
@@ -349,7 +349,7 @@
           ]
         ]
       ],
-      "sha256": "87e931c12c25961624620668c8daf3bf82ec1d13650d4e62c53411836a9b2c41"
+      "sha256": "42f0b6bf06be1df8664b2da265ee60b09efa01fe6f394358d6838fab2eafa1d0"
     },
     "birch_4": {
       "tag": "bétula",
@@ -418,7 +418,7 @@
           ]
         ]
       ],
-      "sha256": "d388e29326be538e5a4b3fd782a1e647f1100541242de305d5d08fadf6f967c1"
+      "sha256": "a3b4a8f9e6916bc566db77209858dcd136df94a5738905d21d3352f851dedaf4"
     },
     "birch_5": {
       "tag": "bétula",
@@ -487,7 +487,7 @@
           ]
         ]
       ],
-      "sha256": "c946d560f1be2d90bcfe3a7411a8aa2e651062e8d4aa8bfbf81fb7dc1381aebb"
+      "sha256": "be602e9b6a97bc4b5082575fe23fb2d53e7b9377887be47c2768725bb138b4c1"
     },
     "cave": {
       "tag": "árvore de raízes",
@@ -520,7 +520,7 @@
             47999
           ],
           [
-            "oak_1",
+            "graft_cave",
             4607904,
             6811
           ],
@@ -537,7 +537,7 @@
             16000
           ],
           [
-            "oak_1",
+            "graft_cave",
             8477568,
             1897
           ],
@@ -554,7 +554,7 @@
             5333
           ],
           [
-            "oak_1",
+            "graft_cave",
             9935424,
             732
           ],
@@ -565,7 +565,7 @@
           ]
         ]
       ],
-      "sha256": "a3f56e5ab7b4d903ed6247510f35119e06be1af5716d8e08ac6c10c4e557fba7"
+      "sha256": "5da3838355457158fda1064d733845c2be0bcd6d125d921fa8d76eeb28e1dde6"
     },
     "fir_1": {
       "tag": "abeto",
@@ -634,7 +634,7 @@
           ]
         ]
       ],
-      "sha256": "879bd5acc3e22a30b80a4da17e7c552063ec93063d7410f0d0d4e7e387812afa"
+      "sha256": "dd54889ef85b25fd73c40e1a4ce17996762c1300049e18df711fa0c6cec881ff"
     },
     "fir_2": {
       "tag": "abeto",
@@ -703,7 +703,7 @@
           ]
         ]
       ],
-      "sha256": "09a71b7125eda46566236105e056d33b5a757d2d9446643de74002841723897a"
+      "sha256": "2c85470d5fa1752e4f81b97389fd8d954a1ceefca36fb53af85a39880b43bce6"
     },
     "fir_3": {
       "tag": "abeto",
@@ -772,7 +772,7 @@
           ]
         ]
       ],
-      "sha256": "5037bac657accc1b5d339889c5e742005204879c3a9cf3ed74c2fe2bfca940d5"
+      "sha256": "f1b1b34930d16c98208610f207aff6174318e71defeb0389857e9abb2d376a6c"
     },
     "fir_4": {
       "tag": "abeto",
@@ -841,7 +841,7 @@
           ]
         ]
       ],
-      "sha256": "ad58f7f855549736cc747a8e45349b0af6befb1f106aa13971d7faa4da7da5fe"
+      "sha256": "b2b6e0b1caa3c7576d42464efb6d7194deb1f2f49911f3b0bdb167d8ac930897"
     },
     "fir_5": {
       "tag": "abeto",
@@ -910,7 +910,7 @@
           ]
         ]
       ],
-      "sha256": "bf97774ba2d2b5afef67c60ea4f4dee00a099da93d645cb9a7d2cac6ac108c2f"
+      "sha256": "b6dd3b9921916f7be4617236c056c83d93c870b2944d164ca039bc6e3a9623a9"
     },
     "fir_6": {
       "tag": "abeto",
@@ -979,7 +979,7 @@
           ]
         ]
       ],
-      "sha256": "319460dc961880878a877e0786026f934cd55e3770bfc76e9f76afb58061974c"
+      "sha256": "f818553dca15d3e06e7a96afea3aedab5119a945919ea609c71da0b207b680f5"
     },
     "fir_7": {
       "tag": "abeto",
@@ -1048,7 +1048,7 @@
           ]
         ]
       ],
-      "sha256": "7595cba978f1880c2bc29fda86e3fa3dbbcf5927fadc02d3169e05d0e005bb8c"
+      "sha256": "7a2dfbaa94cffc2be5ed7e0d69a74de65393f47eba2e8b4ee30a338e5208b5cb"
     },
     "fir_8": {
       "tag": "abeto",
@@ -1117,7 +1117,7 @@
           ]
         ]
       ],
-      "sha256": "58b8b978c6cf70937e940f6f6ee0df2e4c79d2dce874ed912d8f3a1ba778a9c1"
+      "sha256": "ea275f43638b2f73f18fbe75d8535b4b5fef496a744608c00ceeea4ad29a4b5c"
     },
     "fir_9": {
       "tag": "abeto",
@@ -1186,7 +1186,7 @@
           ]
         ]
       ],
-      "sha256": "b23eb4b36cf091430fdc154d06d20af01a8f816585e01d713a6cd9fa19b3e430"
+      "sha256": "bb57fbdcdf3779a19c2e25ec4d94309e632b4008d843c37c37f044b99ce1c993"
     },
     "island_tree_01": {
       "tag": "árvore costeira",
@@ -3980,7 +3980,7 @@
           ]
         ]
       ],
-      "sha256": "d9f30f30a8e0e05fbb6af838c710ac94587f4b21611989c7813f041144510bc1"
+      "sha256": "b7b5ccd87e109eb7431319b9f0325fe7ff5d56f34a92fa8252f73191c9612128"
     },
     "oak_02": {
       "tag": "carvalho",
@@ -4049,7 +4049,7 @@
           ]
         ]
       ],
-      "sha256": "4ebea683baa3986cd340798b09322fa4157c43ac9e1290a5c1a400bae7a8c18f"
+      "sha256": "b0737f2528e8f6d43d6ff989cd8e2861dc9d1ff3c0d0c3d60e05e580599db1c3"
     },
     "oak_03": {
       "tag": "carvalho",
@@ -4118,7 +4118,7 @@
           ]
         ]
       ],
-      "sha256": "0f633f389a2872cd2cf07e5a7b0ac0eab381290ec2209da1c7c9f4f0f53a71c2"
+      "sha256": "6527dbd3b49e76161bea6172b1afd4b589a97623fba1b5c34974a1a22857484e"
     },
     "oak_04": {
       "tag": "carvalho",
@@ -4187,7 +4187,7 @@
           ]
         ]
       ],
-      "sha256": "14fe41dba0c1e37e25138b8d9fe6e72c1e54c4690e9ca31e898f7499219067bc"
+      "sha256": "f13fc098af9280fb50874c6e1c5ae7deb9deb0a6d056aebec0ff40c649eb420d"
     },
     "oak_05": {
       "tag": "carvalho",
@@ -4256,7 +4256,7 @@
           ]
         ]
       ],
-      "sha256": "ffe38fec04242e147af9f0811ffd7d3f36e5dcb869609e531c5e943b62a8b022"
+      "sha256": "5537d3ea680d2d1624039806f00ce1bbaaa95d667f2f769ce35f37cd32d14d5f"
     },
     "oak_06": {
       "tag": "carvalho",
@@ -4325,7 +4325,7 @@
           ]
         ]
       ],
-      "sha256": "5899fc5e319cd7d9a735854fe8a5d1102071f171b3fc02b476b378a73e0c1076"
+      "sha256": "2ad5d3af308675e5c54a04489b9bf925d38e00d0e0c73130db7c26a3575b78b0"
     },
     "oak_07": {
       "tag": "carvalho",
@@ -4394,7 +4394,7 @@
           ]
         ]
       ],
-      "sha256": "9334b149aa8af623a3334d58e27c34d01dadffde1da63b1ab180b496b59ec124"
+      "sha256": "7ef8a7af5a31742fbcc731e849dfe8f5b2be26e16a7282c5f3840efd82fc60d5"
     },
     "oak_08": {
       "tag": "carvalho",
@@ -4463,7 +4463,7 @@
           ]
         ]
       ],
-      "sha256": "2ad6322c27c69f5bda95a3ce5e95f2202583709e968ec8b6558f8395c3db9d59"
+      "sha256": "89768aefdb90d84b19ef916b9d32a3046f385c7effac6f0090861e3cf02d653b"
     },
     "oak_09": {
       "tag": "carvalho",
@@ -4532,7 +4532,7 @@
           ]
         ]
       ],
-      "sha256": "428a266976bb1f09244c11c4e8d7d88c44571b7b0acf656c4dd19998dfd568ab"
+      "sha256": "9f09664eebd661ee4012199cf341e5fcb44a14908bfbba90793dc764b99bdefd"
     },
     "oak_10": {
       "tag": "carvalho",
@@ -4601,7 +4601,7 @@
           ]
         ]
       ],
-      "sha256": "6da2c6f5cd003ea4270fa9302ea498596d7e199be432175288db07d4928a9ce8"
+      "sha256": "e8f7e8008a52e0eb421284afae8695f096ec55a22c9f6700e19e3c33a835ea3c"
     },
     "oak_11": {
       "tag": "carvalho",
@@ -4670,7 +4670,7 @@
           ]
         ]
       ],
-      "sha256": "8c2931881a0e9bb879f6b6abce5a0d4a26e8135b1163a2ac77a95c12587790ab"
+      "sha256": "0e4389fbc0229e6cef8c82be2044c7e97512f03e9330dde54be139bcaba0151c"
     },
     "oak_12": {
       "tag": "carvalho",
@@ -4739,7 +4739,7 @@
           ]
         ]
       ],
-      "sha256": "0ebf6e1a5121877ffc5ff070e43cca63697d610c297fedcec3a413f5a46739c3"
+      "sha256": "f92dbc6c30f9ecac76ac8bd02a2f026cfd3e04520c05edb894eff268ac4d102b"
     },
     "oak_13": {
       "tag": "carvalho",
@@ -4808,7 +4808,7 @@
           ]
         ]
       ],
-      "sha256": "b7c5af50d61f0ced5771251fe194165ae8fac4909bc0885c744ec9021c5e00ca"
+      "sha256": "f0136a84cffc23ea16a49f6c31da61d438fd4540e444391df3982e473c5e0786"
     },
     "oak_14": {
       "tag": "carvalho",
@@ -4877,7 +4877,7 @@
           ]
         ]
       ],
-      "sha256": "768b0a330099153f3dd7a31d02686a9670d6271ad54dada06c42640a2ff27d0a"
+      "sha256": "390781035255d61a0cca5e544f8b0b93075dd134b5715ade9c67d9420bd41750"
     },
     "oak_15": {
       "tag": "carvalho",
@@ -4946,7 +4946,7 @@
           ]
         ]
       ],
-      "sha256": "0732c31b5161de48cb62c7c0598bc0003e3dd926e21cffe1e419f0c980e62fcb"
+      "sha256": "622554588b80c88c58e703b4b18fc82bd414929062f17377782db1452a60b8a9"
     },
     "oak_16": {
       "tag": "carvalho",
@@ -5015,7 +5015,7 @@
           ]
         ]
       ],
-      "sha256": "212e303b9cc9dedfa6d699e67781fc86f9e6441d9fee4029ed8e5ca5c2c085af"
+      "sha256": "c15ceae88a341b8e3ab63693013fb5b6019d70239e0035a00bd020787b937279"
     },
     "oak_17": {
       "tag": "carvalho",
@@ -5084,7 +5084,7 @@
           ]
         ]
       ],
-      "sha256": "14a0a85930e0ab697f9ca037c6dd235272b8f4747f9012102166abd3702190e5"
+      "sha256": "d291a74497b0aa3aeeaf43acad4f30bf1dc15f95666ec70037972d0630c8bacd"
     },
     "oakscan": {
       "tag": "carvalho escavado",
@@ -5117,7 +5117,7 @@
             48000
           ],
           [
-            "oak_1",
+            "graft_oakscan",
             4608000,
             6413
           ],
@@ -5134,7 +5134,7 @@
             16000
           ],
           [
-            "oak_1",
+            "graft_oakscan",
             8250720,
             1832
           ],
@@ -5151,7 +5151,7 @@
             5332
           ],
           [
-            "oak_1",
+            "graft_oakscan",
             9695328,
             772
           ],
@@ -5162,7 +5162,7 @@
           ]
         ]
       ],
-      "sha256": "baabc5fccc706bd70e0f11b6abd28a11aeef82781d20cbf597a290f3841223db"
+      "sha256": "fabf4d8b6b1f917f9636a014cf5b569a2a9f28b242813c85c7057b64781c15f4"
     },
     "tree_small_02": {
       "tag": "árvore jovem",
@@ -5279,6 +5279,16 @@
     "fir_1": {
       "leaf": true,
       "color": "maps/a4734c1607143dd559_leaf.png"
+    },
+    "graft_cave": {
+      "leaf": false,
+      "color": "maps/e8942556e0349ae5ec_color.png",
+      "normal": "maps/68f46458571e7143ac_normal.png"
+    },
+    "graft_oakscan": {
+      "leaf": false,
+      "color": "maps/e8942556e0349ae5ec_color.png",
+      "normal": "maps/68f46458571e7143ac_normal.png"
     },
     "island_tree_01_0": {
       "leaf": false,

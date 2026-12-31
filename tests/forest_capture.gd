@@ -47,6 +47,7 @@ func snap(i:int) -> void:
 		row["p95"]=dt[ceili(.95*dt.size())-1]
 		row["p99"]=dt[ceili(.99*dt.size())-1]
 		row["peak"]=dt[-1]
+		if not settled() or not world.reborn.stable() or str(explorer.camera.global_transform)!=row["camera"]:fail("Unstable frame sample")
 	results.store_line(JSON.stringify(row))
 	results.flush()
 	print("CAP ",i," ",title," ",row.get("fps","-")," ",row["rendered_primitives"])

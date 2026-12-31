@@ -1,0 +1,702 @@
+{
+  "geometry": {
+    "ancient": {
+      "triangles": [
+        26842,
+        12574,
+        4775,
+        2
+      ],
+      "center_shift_relative": 0.0518,
+      "approved": true
+    },
+    "big": {
+      "triangles": [
+        30299,
+        10526,
+        3848,
+        2
+      ],
+      "center_shift_relative": 0.0256,
+      "approved": true
+    },
+    "birch_1": {
+      "triangles": [
+        9463,
+        5987,
+        3440,
+        2
+      ],
+      "center_shift_relative": 0.0528,
+      "approved": true
+    },
+    "birch_2": {
+      "triangles": [
+        7641,
+        5168,
+        2819,
+        2
+      ],
+      "center_shift_relative": 0.0273,
+      "approved": true
+    },
+    "birch_3": {
+      "triangles": [
+        14591,
+        9890,
+        6470,
+        2
+      ],
+      "center_shift_relative": 0.0047,
+      "approved": true
+    },
+    "birch_4": {
+      "triangles": [
+        20465,
+        13013,
+        7835,
+        2
+      ],
+      "center_shift_relative": 0.0358,
+      "approved": true
+    },
+    "birch_5": {
+      "triangles": [
+        14120,
+        9350,
+        5756,
+        2
+      ],
+      "center_shift_relative": 0.0307,
+      "approved": true
+    },
+    "cave": {
+      "triangles": [
+        72308,
+        25853,
+        11718,
+        2
+      ],
+      "center_shift_relative": 0.0046,
+      "approved": true
+    },
+    "fir_1": {
+      "triangles": [
+        12969,
+        6633,
+        3268,
+        2
+      ],
+      "center_shift_relative": 0.0033,
+      "approved": true
+    },
+    "fir_2": {
+      "triangles": [
+        9872,
+        5228,
+        2506,
+        2
+      ],
+      "center_shift_relative": 0.0056,
+      "approved": true
+    },
+    "fir_3": {
+      "triangles": [
+        11786,
+        6019,
+        3014,
+        2
+      ],
+      "center_shift_relative": 0.0087,
+      "approved": true
+    },
+    "fir_4": {
+      "triangles": [
+        7844,
+        3856,
+        1961,
+        2
+      ],
+      "center_shift_relative": 0.0031,
+      "approved": true
+    },
+    "fir_5": {
+      "triangles": [
+        6813,
+        3598,
+        2278,
+        2
+      ],
+      "center_shift_relative": 0.0,
+      "approved": true
+    },
+    "fir_6": {
+      "triangles": [
+        11581,
+        5266,
+        2476,
+        2
+      ],
+      "center_shift_relative": 0.0021,
+      "approved": true
+    },
+    "fir_7": {
+      "triangles": [
+        599,
+        437,
+        318,
+        2
+      ],
+      "center_shift_relative": 0.0223,
+      "approved": true
+    },
+    "fir_8": {
+      "triangles": [
+        583,
+        418,
+        296,
+        2
+      ],
+      "center_shift_relative": 0.0348,
+      "approved": true
+    },
+    "fir_9": {
+      "triangles": [
+        501,
+        390,
+        296,
+        2
+      ],
+      "center_shift_relative": 0.0208,
+      "approved": true
+    },
+    "island_tree_01": {
+      "triangles": [
+        17898,
+        4240,
+        1340,
+        2
+      ],
+      "center_shift_relative": 0.0541,
+      "approved": true
+    },
+    "island_tree_03": {
+      "triangles": [
+        16572,
+        4239,
+        1340,
+        2
+      ],
+      "center_shift_relative": 0.0338,
+      "approved": true
+    },
+    "mighty_1": {
+      "triangles": [
+        32400,
+        11426,
+        4168,
+        2
+      ],
+      "center_shift_relative": 0.0292,
+      "approved": false
+    },
+    "mighty_2": {
+      "triangles": [
+        32399,
+        11426,
+        4168,
+        2
+      ],
+      "center_shift_relative": 0.0128,
+      "approved": true
+    },
+    "mighty_3": {
+      "triangles": [
+        32400,
+        11426,
+        4168,
+        2
+      ],
+      "center_shift_relative": 0.026,
+      "approved": true
+    },
+    "grove_3": {
+      "triangles": [
+        4714,
+        2546,
+        918,
+        2
+      ],
+      "center_shift_relative": 0.0216,
+      "approved": true
+    },
+    "grove_6": {
+      "triangles": [
+        2272,
+        1337,
+        575,
+        2
+      ],
+      "center_shift_relative": 0.0166,
+      "approved": true
+    },
+    "grove_9": {
+      "triangles": [
+        7704,
+        2748,
+        583,
+        2
+      ],
+      "center_shift_relative": 0.0141,
+      "approved": true
+    },
+    "grove_12": {
+      "triangles": [
+        7028,
+        2603,
+        935,
+        2
+      ],
+      "center_shift_relative": 0.0155,
+      "approved": true
+    },
+    "grove_15": {
+      "triangles": [
+        6484,
+        2082,
+        716,
+        2
+      ],
+      "center_shift_relative": 0.0311,
+      "approved": true
+    },
+    "grove_18": {
+      "triangles": [
+        8103,
+        2981,
+        1112,
+        2
+      ],
+      "center_shift_relative": 0.0319,
+      "approved": true
+    },
+    "grove_33": {
+      "triangles": [
+        358,
+        206,
+        119,
+        2
+      ],
+      "center_shift_relative": 0.0042,
+      "approved": true
+    },
+    "grove_35": {
+      "triangles": [
+        1492,
+        865,
+        470,
+        2
+      ],
+      "center_shift_relative": 0.0171,
+      "approved": true
+    },
+    "grove_37": {
+      "triangles": [
+        604,
+        349,
+        202,
+        2
+      ],
+      "center_shift_relative": 0.0007,
+      "approved": true
+    },
+    "grove_39": {
+      "triangles": [
+        1116,
+        656,
+        367,
+        2
+      ],
+      "center_shift_relative": 0.0312,
+      "approved": true
+    },
+    "grove_42": {
+      "triangles": [
+        5722,
+        3174,
+        1199,
+        2
+      ],
+      "center_shift_relative": 0.0224,
+      "approved": true
+    },
+    "grove_45": {
+      "triangles": [
+        6563,
+        2013,
+        673,
+        2
+      ],
+      "center_shift_relative": 0.0115,
+      "approved": true
+    },
+    "grove_48": {
+      "triangles": [
+        6862,
+        2219,
+        779,
+        2
+      ],
+      "center_shift_relative": 0.018,
+      "approved": true
+    },
+    "grove_51": {
+      "triangles": [
+        6567,
+        2362,
+        833,
+        2
+      ],
+      "center_shift_relative": 0.0169,
+      "approved": true
+    },
+    "grove_54": {
+      "triangles": [
+        2800,
+        1644,
+        604,
+        2
+      ],
+      "center_shift_relative": 0.0117,
+      "approved": true
+    },
+    "grove_57": {
+      "triangles": [
+        2466,
+        1461,
+        661,
+        2
+      ],
+      "center_shift_relative": 0.0165,
+      "approved": true
+    },
+    "grove_60": {
+      "triangles": [
+        2466,
+        1460,
+        660,
+        2
+      ],
+      "center_shift_relative": 0.015,
+      "approved": false
+    },
+    "grove_63": {
+      "triangles": [
+        2800,
+        1644,
+        603,
+        2
+      ],
+      "center_shift_relative": 0.0094,
+      "approved": false
+    },
+    "grove_66": {
+      "triangles": [
+        3805,
+        2057,
+        699,
+        2
+      ],
+      "center_shift_relative": 0.0123,
+      "approved": true
+    },
+    "grove_69": {
+      "triangles": [
+        2997,
+        1767,
+        660,
+        2
+      ],
+      "center_shift_relative": 0.0309,
+      "approved": true
+    },
+    "grove_72": {
+      "triangles": [
+        2131,
+        1265,
+        609,
+        2
+      ],
+      "center_shift_relative": 0.0303,
+      "approved": true
+    },
+    "grove_75": {
+      "triangles": [
+        4193,
+        2411,
+        854,
+        2
+      ],
+      "center_shift_relative": 0.0261,
+      "approved": true
+    },
+    "grove_78": {
+      "triangles": [
+        498,
+        288,
+        167,
+        2
+      ],
+      "center_shift_relative": 0.0037,
+      "approved": true
+    },
+    "grove_80": {
+      "triangles": [
+        1278,
+        741,
+        424,
+        2
+      ],
+      "center_shift_relative": 0.045,
+      "approved": true
+    },
+    "grove_83": {
+      "triangles": [
+        270,
+        156,
+        89,
+        2
+      ],
+      "center_shift_relative": 0.0128,
+      "approved": true
+    },
+    "grove_85": {
+      "triangles": [
+        1420,
+        828,
+        455,
+        2
+      ],
+      "center_shift_relative": 0.0064,
+      "approved": false
+    },
+    "grove_88": {
+      "triangles": [
+        104,
+        60,
+        30,
+        2
+      ],
+      "center_shift_relative": 0.2032,
+      "approved": true
+    },
+    "grove_91": {
+      "triangles": [
+        134,
+        76,
+        39,
+        2
+      ],
+      "center_shift_relative": 0.0493,
+      "approved": true
+    },
+    "oak_01": {
+      "triangles": [
+        11016,
+        4859,
+        3193,
+        2
+      ],
+      "center_shift_relative": 0.0038,
+      "approved": true
+    },
+    "oak_02": {
+      "triangles": [
+        9150,
+        4716,
+        3108,
+        2
+      ],
+      "center_shift_relative": 0.0034,
+      "approved": true
+    },
+    "oak_03": {
+      "triangles": [
+        11352,
+        5147,
+        3356,
+        2
+      ],
+      "center_shift_relative": 0.0044,
+      "approved": true
+    },
+    "oak_04": {
+      "triangles": [
+        18440,
+        9041,
+        5917,
+        2
+      ],
+      "center_shift_relative": 0.003,
+      "approved": true
+    },
+    "oak_05": {
+      "triangles": [
+        24309,
+        9853,
+        6385,
+        2
+      ],
+      "center_shift_relative": 0.0048,
+      "approved": true
+    },
+    "oak_06": {
+      "triangles": [
+        21945,
+        9716,
+        6352,
+        2
+      ],
+      "center_shift_relative": 0.0012,
+      "approved": true
+    },
+    "oak_07": {
+      "triangles": [
+        37684,
+        15139,
+        9886,
+        2
+      ],
+      "center_shift_relative": 0.003,
+      "approved": true
+    },
+    "oak_08": {
+      "triangles": [
+        18790,
+        7790,
+        4965,
+        2
+      ],
+      "center_shift_relative": 0.0008,
+      "approved": true
+    },
+    "oak_09": {
+      "triangles": [
+        5122,
+        1854,
+        1071,
+        2
+      ],
+      "center_shift_relative": 0.0038,
+      "approved": true
+    },
+    "oak_10": {
+      "triangles": [
+        6786,
+        2378,
+        1394,
+        2
+      ],
+      "center_shift_relative": 0.0072,
+      "approved": true
+    },
+    "oak_11": {
+      "triangles": [
+        6513,
+        2612,
+        1494,
+        2
+      ],
+      "center_shift_relative": 0.002,
+      "approved": true
+    },
+    "oak_12": {
+      "triangles": [
+        170,
+        116,
+        40,
+        2
+      ],
+      "center_shift_relative": 0.0351,
+      "approved": true
+    },
+    "oak_13": {
+      "triangles": [
+        189,
+        135,
+        40,
+        2
+      ],
+      "center_shift_relative": 0.0507,
+      "approved": true
+    },
+    "oak_14": {
+      "triangles": [
+        159,
+        109,
+        37,
+        2
+      ],
+      "center_shift_relative": 0.0524,
+      "approved": true
+    },
+    "oak_15": {
+      "triangles": [
+        1217,
+        763,
+        163,
+        2
+      ],
+      "center_shift_relative": 0.0087,
+      "approved": true
+    },
+    "oak_16": {
+      "triangles": [
+        1333,
+        826,
+        205,
+        2
+      ],
+      "center_shift_relative": 0.009,
+      "approved": true
+    },
+    "oak_17": {
+      "triangles": [
+        1275,
+        797,
+        248,
+        2
+      ],
+      "center_shift_relative": 0.0096,
+      "approved": true
+    },
+    "oakscan": {
+      "triangles": [
+        69945,
+        25716,
+        11684,
+        2
+      ],
+      "center_shift_relative": 0.0012,
+      "approved": true
+    },
+    "tree_small_02": {
+      "triangles": [
+        17898,
+        4240,
+        1339,
+        2
+      ],
+      "center_shift_relative": 0.0319,
+      "approved": true
+    }
+  },
+  "tree_count": 2727,
+  "new_tree_variants": 59,
+  "gap": 0.45286832430102547,
+  "shore_min": 1.6592471309350731,
+  "marker_min": 1.277075422337803,
+  "root_samples": 49465,
+  "fruit": 4862,
+  "raw": 25
+}

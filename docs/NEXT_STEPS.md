@@ -1,3 +1,9 @@
+# Situação após 01.7A
+
+A expansão está ativa no Nômade e tem [evidências reproduzíveis](NOMADE_01_7A.md). Para uma próxima fase, medir uma travessia longa, revisar o custo de partida em uma exportação e avaliar a variação de silhueta em ângulos distantes. Investigar o aviso de encerramento de EditorDock com a equipe do editor. Uma futura coleta deve preservar os IDs das frutas. Manter as outras ilhas fora do escopo. Revisar licenças, cotas e limites vigentes antes de eventual publicação autorizada.
+
+---
+
 # Situação após 01.7
 
 O perfil local está ativo e a comparação F9 está disponível. O [guia da 01.7](NOMADE_01_7.md) reúne reprodução, medições e evidências. Para ampliar a cobertura, priorizar sessões longas em outras GPUs e medições de partida a frio. Antes de eventual publicação autorizada, verificar limites de arquivo e cotas de LFS atualizados. Os ZIPs de origem permanecem locais.

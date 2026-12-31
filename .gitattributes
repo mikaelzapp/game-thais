@@ -14,3 +14,8 @@ resources/nomade/reborn/manifest_017.json text eol=crlf
 resources/nomade/reborn/landscape_017.json text eol=crlf
 assets/nomade/reborn/objects.json text eol=crlf
 assets/nomade/reborn/*.bin -text
+
+# Forest manifests are byte-checked at startup
+resources/nomade/forest/*.json text eol=lf
+assets/nomade/forest/*.json text eol=lf
+assets/nomade/forest/*.bin -text

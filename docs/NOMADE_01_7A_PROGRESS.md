@@ -89,3 +89,53 @@ Seed 12001701. Os 1.271 troncos anteriores, gramíneas, lago e pedras mantêm su
 distribution.log registra a seleção das 65 variantes aprovadas. Validação de exclusões e desempenho pendente.
 
 tools/bake_forest_017a.py, assets/nomade/forest/instances.json e docs/01_7a/distribution.json.
+
+## 01.7A · CP10 · Colisões · 2026-12-30 14:14
+
+Ajuste local de perfis Y para 1.456 árvores e 62 troncos caídos. 5.692 cápsulas de madeira e 6.274 de raízes distribuídas por 345 células. Cavidade apenas visual.
+
+Ativação a 70 m com saída a 87 m, camada 4 e reutilização independente das trocas visuais. Colisões 01.7 preservadas.
+
+Godot Forward+ physics.log, zero falhas. Contato lateral na Ancestral e 24/24 passos com contato na raiz, 0,629 m. Os quatro perfis conservaram 1.869 formas ativas no ponto de prova. isolation.log validou 15 controles e 24 combinações de terreno.
+
+tools/seal_forest_017a.py, scripts/nomade/forest_physics.gd, assets/nomade/forest/collisions.json, tests/validate_forest_017a.gd.
+
+## 01.7A · CP11 · Flores e frutas · 2026-12-30 14:18
+
+6.984 flores em manchas e 3.448 outros detalhes. 714 maçãs, 748 cerejas, 748 ameixas e 2.652 framboesas com identificadores persistentes no conjunto gravado.
+
+Frutos em escala natural com pedúnculo, ancorados em vértices dos galhos. Apenas no LOD próximo e sem lógica de inventário. Preservados shrub_03 e weed_plant_02 da 01.7.
+
+offline2.log verifica coordenadas, unicidade e correspondência com a malha. physics3.log verificou no Godot as 4.862 transformações e 306 instâncias na vista do pomar.
+
+assets/nomade/forest/{details,fruit}.json, scripts/nomade/forest_fruit.gd, scripts/nomade/forest.gd e tools/check_forest_017a.py.
+
+## 01.7A · CP12 · Otimização · 2026-12-30 14:18
+
+Após revisão das linhas de visão, a população final é de 2.727 árvores, 2,15 vezes a base. Quatro níveis visuais, leitura por intervalo e páginas de 32 formas físicas.
+
+Evitar a reconstrução de um único corpo composto com milhares de formas. Restringir os efeitos das trocas de perfil aos lotes visuais. As 65 variantes incluem 59 modelos arbóreos, quatro arbustos e dois troncos.
+
+Rota de desenvolvimento em Forward+ médio 1080p. A divisão das colisões reduziu o pico observado de 42,53 para 23,78 ms e o p99 de 29,67 para 19,30 ms entre route.log e route2.log. Séries finais registradas separadamente.
+
+scripts/nomade/{forest,forest_bank,forest_physics}.gd, tests/nomade_route_017.gd, resources/nomade/forest e docs/01_7a/verification.json.
+
+## 01.7A · CP13 · Testes e capturas · 2026-12-30 14:21
+
+102 PNGs reais conferidos em 1920 × 1080. 15 pares com câmera e luz idênticas, 65 modelos da galeria, três LODs adicionais e quatro sobreposições físicas.
+
+O comparador mantém as capturas diretamente do Godot. A revisão corrigiu o desalinhamento de pivôs dos pacotes, as transições de casca e a obstrução de enquadramentos. A importação de teste usa o modo de recuperação para isolar o editor externo.
+
+Godot 4.8 Forward+ na RTX 4050 Laptop. Percurso com 122,68 FPS, p95 16,18 ms, p99 20,02 ms e pico de 26,54 ms. 15 ilhas de controle. 199 hashes de generated e 330 arquivos Reborn preservados. validation.txt contém os logs consolidados.
+
+VALIDAR_FLORESTA_NOMADE.bat, tools/validate_forest_017a.py, tests/{forest_capture,gallery_forest_017a,validate_forest_017a}.gd, docs/01_7a/{screenshots.json,validation.txt}, docs/screenshots/01_7a/{forest,before,gallery} e docs/NOMADE_BENCHMARK_01_7A.md.
+
+## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
+
+Guia de operação, galeria navegável, comparador offline, licença por arquivo, registros de testes e medição consolidados. Os 14 checkpoints da 01.7A estão registrados.
+
+A lista da 01.7A mantém os 25 originais previstos. O inventário separado registra os 76 arquivos adicionais encontrados localmente sem extração, autorização de uso ou incorporação. Mantida a alteração externa que habilitou o editor Thais World. Nenhum push executado.
+
+Retomada após CP13. Nova conferência dos 25 originais e 529 arquivos protegidos, 102 PNGs e links do guia. Teste da navegação do comparador por script em Node com DOM simulado. Os 101 brutos de novos_assets estão ignorados pelo Git. Nenhuma alteração nas demais ilhas.
+
+README.md, ROADMAP.md, CHANGELOG.md, docs/{ARCHITECTURE,KNOWN_ISSUES,NEXT_STEPS,NOMADE_01_7A,THIRD_PARTY_ASSETS}.md, docs/NOMADE_COMPARAR_01_7A.html, docs/01_7a/{attributions,unlisted}.json, tools/{credits_forest_017a,import_forest_017a}.py, GALERIA_FLORESTA_NOMADE.bat, scenes/debug/forest_gallery.tscn e scripts/nomade/forest_gallery.gd.

@@ -71,3 +71,7 @@ Godot 4.8 Forward+ sem falhas nas duas bibliotecas após o ajuste. Passaram 25 t
 README.md, docs/{NOMADE_01_7,NOMADE_BENCHMARK_01_7,ARCHITECTURE,WORLD_DESIGN,KNOWN_ISSUES,NEXT_STEPS}.md, docs/NOMADE_COMPARAR_01_7.html, tests/check_nomade_017_ui.cjs, docs/01_7/files.txt e 60 PNGs finais. O inventário local registra 20 arquivos alterados e 436 novos, sem os ZIPs e as prévias.
 
 Entrega local verificada. Sessões prolongadas e outras GPUs continuam fora das medições. Conferir cotas LFS e limites vigentes antes de uma eventual publicação autorizada. Nenhum push.
+
+## Continuidade em 01.7A
+
+A [floresta ancestral](NOMADE_01_7A_PROGRESS.md) acrescenta os 14 checkpoints da expansão local. Os IDs e arquivos das etapas anteriores permanecem na biblioteca. O F11 compara a expansão com a 01.7 e o F9 volta à 01.6.1.

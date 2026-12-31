@@ -1,3 +1,11 @@
+# Projeto Thais · Floresta ancestral 01.7A
+
+Abra **INICIAR.bat** com o Godot 4.8 e pressione **F5**. Use **F10** para visitar os 15 pontos, **F11** para comparar com a ilha 01.7 e **F2** para caminhar perto do chão. A expansão local reúne 2.727 árvores e três marcos acima de 50 m. **GALERIA_FLORESTA_NOMADE.bat** abre as 65 variantes em escala real. **VALIDAR_FLORESTA_NOMADE.bat** executa a validação.
+
+[Antes e depois](docs/NOMADE_COMPARAR_01_7A.html) · [Guia](docs/NOMADE_01_7A.md) · [Desempenho](docs/NOMADE_BENCHMARK_01_7A.md) · [Resultados](docs/01_7a/validation.txt) · [Créditos](docs/THIRD_PARTY_ASSETS.md) · [Checkpoints](docs/NOMADE_01_7A_PROGRESS.md)
+
+---
+
 # Projeto Thais · Nômade Reborn 01.7
 
 Abra **INICIAR.bat**, selecione o Godot 4.8 local e pressione **F5**. Use **I** para percorrer a ilha, **F2** para caminhar, **F9** para comparar com 01.6.1 e **Y** para ajustar a qualidade local. A extensão usa dez novos IDs e conserva os 17 anteriores. O Godot importa os recursos já preparados. Mantenha o mundo existente.

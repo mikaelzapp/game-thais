@@ -56,11 +56,22 @@ def clumps(centers,span,amount,l):
     u=np.array([[0,0],[1,0],[1,1],[0,1]])[f%4]
     return ('mighty_1',(v,f,u))
 
+from functools import lru_cache
+@lru_cache(None)
+def pivots(origin):
+    return matrices(glb(RAW/ORIG[origin])[0])
+
 def raw_parts(name,l):
     r=catalog[name]
     parts=[]
     for e in r['levels'][min(l,len(r['levels'])-1)]:
         part=read(e,l)
+        if l and len(r['groups'])>1:
+            # Packs stage the LODs in parallel rows. Undo the source display offset,
+            # keeping original local coordinates for every bark/leaf surface.
+            m=pivots(r['origin'])
+            delta=m[r['groups'][0][0]][:3,3]-m[r['groups'][l][0]][:3,3]
+            part[0][:]+=delta
         mat=e['material']
         if mats[mat]['leaf'] and len(r['levels'])==1:
             ratio=[1.,.62,.28][l] if not name.startswith('mighty') else [1.,.47,.23][l]
@@ -131,6 +142,18 @@ def build(name):
             if name in ('oakscan','cave'):
                 v*=ratio/(d/h)
                 if name=='cave':v[:,1]*=1.12
+            if name=='ancient' and not mats[mat]['leaf']:
+                squeeze=.82+.18*np.clip((v[:,1]-.17)/.16,0,1)
+                v[:,[0,2]]*=squeeze[:,None]
+            if name=='cave':
+                # Draw cut upper edges of the two scanned stems into the graft.
+                t=np.clip((v[:,1]-.105)/.081,0,1)
+                v[:,0]=v[:,0]*(1-.74*t)-.006*t
+                v[:,2]=v[:,2]*(1-.74*t)+.027*t
+            if name=='oakscan':
+                t=np.clip((v[:,1]-.196)/.092,0,1)
+                v[:,0]=v[:,0]*(1-.63*t)-.029*t
+                v[:,2]=v[:,2]*(1-.63*t)-.021*t
             if name.startswith('mighty') and not mats[mat]['leaf']:
                 flare=np.clip((.27-v[:,1])/.195,0,1)
                 v[:,[0,2]]*=1+flare[:,None]*(np.clip(.122*h/d,1.,2.9)-1.)
@@ -148,7 +171,15 @@ def build(name):
                 if not mats[mat]['leaf']:
                     rad=np.linalg.norm(q[:,[0,2]],axis=1)
                     q[:,[0,2]]*=1+(w*np.clip(.070/np.maximum(rad,.025)-1,0,2.5))[:,None]
+                if name=='cave':
+                    t=np.clip((q[:,1]-.102)/.063,0,1)
+                    q[:,[0,2]]*= (.17+.83*t)[:,None]
+                    q[:,2]+=.029*w
                 if name=='oakscan':q[:,0]-=.017*w
+                if not mats[mat]['leaf']:
+                    joint='graft_'+name
+                    mats[joint]=mats[mat]
+                    mat=joint
                 out.append((mat,(q*standard,f,u)))
         levels.append(out)
     return levels,float(standard),float(ratio*standard),'log' if islog else ('shrub' if bush else 'tree')

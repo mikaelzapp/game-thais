@@ -61,6 +61,8 @@ func open_forest(bake:bool=false) -> bool:
 			material.set_shader_parameter("gain",1.13)
 			crowns.append(material)
 		else:
+			if id.begins_with("graft_") or id in ["oakscan_0","cave_0"]:
+				material.set_shader_parameter("graft",7.4 if id.contains("cave") else 11.1)
 			material.set_shader_parameter("grain",load("res://assets/nomade/reborn/pine_tree_01/bark_color.png"))
 			material.set_shader_parameter("moss",load("res://assets/nomade/reborn/mossy_rock/mossy_rock_color.png"))
 			if data.has("normal"):
@@ -103,8 +105,14 @@ func mesh_at(id:String,l:int) -> ArrayMesh:
 	var item:Dictionary=trees[id]
 	var mesh:ArrayMesh
 	if l<3:
-		var buf:=FileAccess.get_file_as_bytes(DIR+id+".bin")
-		mesh=stream_mesh(buf,item["lods"][l],materials)
+		var parts:Array=item["lods"][l].duplicate(true)
+		var start:int=parts[0][1]
+		var end:int=int(parts.back()[1])+int(parts.back()[2])*96
+		var file:=FileAccess.open(DIR+id+".bin",FileAccess.READ)
+		if not file or start<0 or end<=start or end>file.get_length():return null
+		file.seek(start)
+		for part:Array in parts:part[1]-=start
+		mesh=stream_mesh(file.get_buffer(end-start),parts,materials)
 	else:
 		var a:Array=[]
 		a.resize(Mesh.ARRAY_MAX)

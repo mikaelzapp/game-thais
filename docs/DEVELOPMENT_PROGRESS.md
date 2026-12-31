@@ -145,3 +145,23 @@ Posicionada na encosta em (-86,5, 36,0, -73,5) com copa reforçada, raízes, mus
 ## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
 
 2.798 árvores individuais após expansão, 2,20 vezes a referência. 1.527 árvores, 315 arbustos e 62 troncos caídos adicionais.
+
+## 01.7A · CP10 · Colisões · 2026-12-30 14:14
+
+Ajuste local de perfis Y para 1.456 árvores e 62 troncos caídos. 5.692 cápsulas de madeira e 6.274 de raízes distribuídas por 345 células. Cavidade apenas visual.
+
+## 01.7A · CP11 · Flores e frutas · 2026-12-30 14:18
+
+6.984 flores em manchas e 3.448 outros detalhes. 714 maçãs, 748 cerejas, 748 ameixas e 2.652 framboesas com identificadores persistentes no conjunto gravado.
+
+## 01.7A · CP12 · Otimização · 2026-12-30 14:18
+
+Após revisão das linhas de visão, a população final é de 2.727 árvores, 2,15 vezes a base. Quatro níveis visuais, leitura por intervalo e páginas de 32 formas físicas.
+
+## 01.7A · CP13 · Testes e capturas · 2026-12-30 14:21
+
+102 PNGs reais conferidos em 1920 × 1080. 15 pares com câmera e luz idênticas, 65 modelos da galeria, três LODs adicionais e quatro sobreposições físicas.
+
+## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
+
+Guia de operação, galeria navegável, comparador offline, licença por arquivo, registros de testes e medição consolidados. Os 14 checkpoints da 01.7A estão registrados.

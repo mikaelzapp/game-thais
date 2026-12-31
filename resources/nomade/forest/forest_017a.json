@@ -72,23 +72,23 @@
   "profiles": {
     "ancient": [
       [
-        -0.7710256576538086,
-        -1.4694795608520508,
+        -0.9178996086120605,
+        -1.1743578910827637,
         6.85403264
       ],
       [
-        0.3208606243133545,
-        -0.6680099964141846,
-        5.903668212890625
+        0.2631058692932129,
+        -0.547768235206604,
+        4.841006927490234
       ],
       [
-        0.0915524959564209,
-        -0.11692452430725098,
-        4.5005603999999995
+        0.0750730037689209,
+        -0.09587812423706055,
+        4.345873718261719
       ],
       [
-        -1.4263135194778442,
-        0.39945507049560547,
+        -1.2503139972686768,
+        0.3509690761566162,
         4.0583088
       ]
     ],
@@ -296,13 +296,13 @@
         3.907400665283203
       ],
       [
-        -0.3652702569961548,
-        2.184098243713379,
-        3.7432355999999998
+        -0.3805825710296631,
+        2.1053919792175293,
+        2.997439727783203
       ],
       [
-        -0.3652702569961548,
-        2.184098243713379,
+        -0.3805825710296631,
+        2.1053919792175293,
         2.96088
       ]
     ],
@@ -1881,9 +1881,9 @@
         3.3113237999999994
       ],
       [
-        -0.5952855944633484,
-        0.22238099575042725,
-        2.9859335999999996
+        -0.8453691601753235,
+        -0.06610453128814697,
+        2.852291793823242
       ]
     ],
     "tree_small_02": [
@@ -1921,17 +1921,17 @@
   },
   "cameras": {
     "Árvore Ancestral do Nômade": [
-      -69.5,
-      69.7183,
-      -17.5,
+      -30.5,
+      69.99647,
+      -73.5,
       -86.5,
       59.99647,
       -73.5
     ],
     "Raízes da Ancestral": [
-      -95.5,
-      37.3021,
-      -62.5,
+      -93.5,
+      38.8386,
+      -60.37564,
       -86.5,
       37.99647,
       -72.5
@@ -1945,25 +1945,25 @@
       -73.5
     ],
     "Cavidade natural": [
-      176.5,
-      26.979,
-      -42.5,
+      173.5,
+      27.58516,
+      -42.16025,
       178.5,
       27.12134,
       -33.5
     ],
     "Sentinela do oeste": [
-      -147.5,
-      54.236,
-      -61.5,
+      -239.5,
+      51.85572,
+      -104.5,
       -185.5,
       41.855720000000005,
       -104.5
     ],
     "Carvalho centenário": [
-      -140.5,
-      25.8651,
-      115.5,
+      -154.5,
+      30.95421,
+      93.37564,
       -147.5,
       32.83495,
       105.5
@@ -1977,9 +1977,9 @@
       47.54772
     ],
     "Pomar": [
-      64.13882000000001,
-      17.3649,
-      41.254180000000005,
+      61.13882,
+      17.38309,
+      40.75418,
       61.13882,
       18.12773,
       36.55418
@@ -2042,15 +2042,15 @@
     ]
   },
   "hashes": {
-    "res://resources/nomade/forest/manifest_017a.json": "f9f9f5a5b6747cf9b0a5b0fbc103b0a79b0d6c61ae8e40dc5e41fcf0a53029da",
-    "res://resources/nomade/forest/portraits.json": "87ba5bbdc84ac18cb673502edf558287baeb9a3780baaf79f3e3ae43c8db0769",
-    "res://assets/nomade/forest/portraits_leaf.png": "92612c7585d8a5c69cabf7d65ee2e061c80e654718449d97929a7886e20348e6",
+    "res://resources/nomade/forest/manifest_017a.json": "4bb0106eb5db76bccebdff0cb1d56290ecb64adb11b1985ab8a64f1d0ba43203",
+    "res://resources/nomade/forest/portraits.json": "5155d57c744bd1208565c3924c2a02a4d68234f8afcc19b819d0c8c231a6f724",
+    "res://assets/nomade/forest/portraits_leaf.png": "4bc98a2e5c3a58d2643c1bb1832be5f7897f6f79c3ed90fd2a48dfb14589c9fc",
     "res://assets/nomade/forest/instances.json": "b86a5f300af62a4b50f788a6087b3da6d5463608bf09535307df394eeb2e4030",
     "res://assets/nomade/forest/roots.bin": "0430c3edbc4837355388949cae2c9504e1bfd9dd20fb540030a6462d93ee323e",
     "res://assets/nomade/forest/regions.json": "fcf1793c5a54834cba43c6e03565bd71c104ebef922eb43fccaa813bd2619cba",
     "res://assets/nomade/reborn/objects.json": "b7d832bc13ff6df05a88e403106139e3d2f479aacd6a04903c06ccf6c826b0c2",
     "res://resources/nomade/reborn/landscape_017.json": "cf83fd5bd42c5b05edea755a1b38483ce681c6545662e3c77ab1ca54a6cf3ae7",
-    "res://assets/nomade/forest/collisions.json": "77c1519cf2a247d24a05255c23fd1667db35812e73fe3de3fca5248d24930c91",
+    "res://assets/nomade/forest/collisions.json": "e1cc0bf95c09351f6749551bea22792023d12f6176222b31708fa690dcb8a944",
     "res://assets/nomade/forest/details.json": "64be471d83b8f356169029eacc413b5bd36c4d369cda03979a7ea83e1a9d958e",
     "res://assets/nomade/forest/fruit.json": "2d31516518e2702d2f345552d3e3f91736296339a9113e12a658e15f727a403f"
   }

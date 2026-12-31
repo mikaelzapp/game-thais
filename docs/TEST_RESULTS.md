@@ -169,3 +169,23 @@ Altura de referência 56 m, diâmetro estimado 9,13 m. Alcance máximo de raiz d
 ## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
 
 distribution.log registra a seleção das 65 variantes aprovadas. Validação de exclusões e desempenho pendente.
+
+## 01.7A · CP10 · Colisões · 2026-12-30 14:14
+
+Godot Forward+ physics.log, zero falhas. Contato lateral na Ancestral e 24/24 passos com contato na raiz, 0,629 m. Os quatro perfis conservaram 1.869 formas ativas no ponto de prova. isolation.log validou 15 controles e 24 combinações de terreno.
+
+## 01.7A · CP11 · Flores e frutas · 2026-12-30 14:18
+
+offline2.log verifica coordenadas, unicidade e correspondência com a malha. physics3.log verificou no Godot as 4.862 transformações e 306 instâncias na vista do pomar.
+
+## 01.7A · CP12 · Otimização · 2026-12-30 14:18
+
+Rota de desenvolvimento em Forward+ médio 1080p. A divisão das colisões reduziu o pico observado de 42,53 para 23,78 ms e o p99 de 29,67 para 19,30 ms entre route.log e route2.log. Séries finais registradas separadamente.
+
+## 01.7A · CP13 · Testes e capturas · 2026-12-30 14:21
+
+Godot 4.8 Forward+ na RTX 4050 Laptop. Percurso com 122,68 FPS, p95 16,18 ms, p99 20,02 ms e pico de 26,54 ms. 15 ilhas de controle. 199 hashes de generated e 330 arquivos Reborn preservados. validation.txt contém os logs consolidados.
+
+## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
+
+Retomada após CP13. Nova conferência dos 25 originais e 529 arquivos protegidos, 102 PNGs e links do guia. Teste da navegação do comparador por script em Node com DOM simulado. Os 101 brutos de novos_assets estão ignorados pelo Git. Nenhuma alteração nas demais ilhas.

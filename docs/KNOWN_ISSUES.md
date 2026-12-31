@@ -1,3 +1,12 @@
+# Limitações verificadas · 01.7A
+
+- O interior da Fenda é cenográfico. Os perfis físicos aproximam a base e as raízes grossas. A validação de espaçamento considera os raios na base dos troncos. A medição das raízes usa pontos amostrados e a envoltória das pedras.
+- O último LOD usa uma vista por exemplar. O contorno pode mudar ao trocar de direção ou de nível. O percurso medido de 14,7 s teve pico de 26,54 ms. Os resultados são locais e não cobrem uma sessão longa ou um executável exportado.
+- Uma mudança externa durante a fase habilitou o plugin Thais World no project.godot. O editor headless com plugins ativos registrou EditorDock e DPITexture retidos ao encerrar (docs/01_7a/editor.log). A importação isolada com --recovery-mode terminou limpa. A causa interna do aviso do editor permanece fora do escopo da ilha. O Godot Forward+ em jogo e a galeria terminaram sem erros. O arquivo de projeto e o plugin foram preservados.
+- A nuvem sem faces do carvalho de 200 anos permanece apenas no acervo local. A expansão depende dos mapas locais importados. Os IDs de fruta são estáveis para a disposição salva.
+
+---
+
 # Limitações verificadas · 01.7
 
 Em 1080p na RTX 4050 Laptop, as médias das quatro câmeras caíram de 17,7% a 29,1%. No voo curto a média caiu de 228,5 para 137,7 FPS, com p99 de 28,21 para 16,78 ms. Cada medição tem uma passagem. Outras GPUs, exportação, sessões longas e custo de partida a frio ficaram fora da avaliação. O LOD muda por distância e pode ser perceptível em movimento. As colisões usam cilindros e envoltórias convexas. O reflexo do céu é aproximado. [Medições e metodologia](NOMADE_BENCHMARK_01_7.md).

@@ -1,3 +1,9 @@
+# Arquitetura ativa · Nômade 01.7A
+
+A ativação continua no coordenador Reborn da ilha nomade. ForestBank estende o leitor de 01.7 e valida os hashes da política, do manifesto e das dependências. forest.gd organiza malhas e retratos por setor e escolhe um LOD por posição. O processamento incremental lê somente o trecho de malha necessário. forest_physics.gd administra formas reutilizáveis separadamente das decisões de câmera. Os pontos de plantio e as raízes derivam de consultas locais compartilhadas em tools/nomade_ground.py. O [guia técnico](NOMADE_01_7A.md) detalha a validação e a cadeia de geração dos derivados.
+
+---
+
 # Arquitetura ativa · Nômade 01.7
 
 O mundo liga a extensão somente ao Nômade da base v001. O carregador bank_017 valida manifestos, arquivos, materiais e malhas antes de ligar reborn.gd. O coordenador mantém lotes por variante e LOD, colisão na camada 3, máscara de solo e material local da água. meadow_017 carrega blocos de grama por distância. Perto da ilha, o mundo distribui as atualizações periódicas do terreno, micrograma e tapete por três quadros. Teleportes e chamadas diretas mantêm a atualização imediata. [Guia técnico](NOMADE_01_7.md).

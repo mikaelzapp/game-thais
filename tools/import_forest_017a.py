@@ -1,4 +1,5 @@
 """Closed local extension of the 01.7 bank. Only read ZIP members by name, never extract paths."""
+if not __debug__:raise RuntimeError("Verification requires Python without -O")
 from pathlib import Path,PurePosixPath
 import json, io, struct, hashlib, zipfile, collections
 import numpy as np
@@ -56,6 +57,14 @@ def members(z):
         p=PurePosixPath(m.filename)
         assert not p.is_absolute() and '..' not in p.parts and '\\' not in m.filename and ':' not in m.filename and m.file_size<950_000_000 and not m.flag_bits&1
     return {m.filename:[m.file_size,m.CRC] for m in z.infolist()}
+def check_previous_project(expected):
+    # The world editor was enabled externally during 01.7A. Require exact bytes otherwise.
+    payload=(ROOT/'project.godot').read_bytes()
+    if hashlib.sha256(payload).hexdigest()==expected:return
+    addon=b'[editor_plugins]\n\nenabled=PackedStringArray("res://addons/thais_world_editor/plugin.cfg")\n\n'
+    assert hashlib.sha256(payload.replace(addon,b'',1)).hexdigest()==expected,'project.godot'
+    print('External project delta confirmed: Thais World editor enabled')
+
 def audit():
     old=load(CONF.parent/'reborn/allowed_assets_017.json')
     names=set(ORIG.values())|set(FILES)|{COPY}
@@ -99,7 +108,11 @@ def audit():
     files=[p for parent in [ROOT/'generated',OUT.parent/'reborn'] for p in parent.rglob('*') if p.is_file()]+[ROOT/'project.godot']
     before=dict(version='01.7 CP06',unique=len(objs),species=dict(collections.Counter(x[0] for x in objs)),cells_50m=dict(collections.Counter(f'{int(x[2]//50)},{int(x[4]//50)}' for x in objs)),sha256={p.relative_to(ROOT).as_posix():digest(p) for p in files},photos='docs/screenshots/01_7/reborn',benchmark='docs/01_7/reborn.jsonl')
     if not (DOC/'baseline.json').exists():save(DOC/'baseline.json',before)
-    else:assert load(DOC/'baseline.json')==before
+    else:
+        reference=load(DOC/'baseline.json')
+        check_previous_project(reference['sha256'].pop('project.godot'))
+        before['sha256'].pop('project.godot')
+        assert reference==before
     print('PASS audit',len(doc),sum(a['bytes'] for a in doc.values()),before['species'])
 
 class Source:
@@ -140,4 +153,35 @@ class Source:
         view=self.d['bufferViews'][m['bufferView']]
         s=view.get('byteOffset',0)
         return Image.open(io.BytesIO(self.buf[s:s+view['byteLength']]))
-if __name__=='__main__':audit()
+def inspect_unlisted():
+    """Separate, read-only inventory. Never authorize new inputs or expand an archive."""
+    locked=set(load(LOCK)['files'])
+    report={}
+    for f in sorted(RAW.iterdir()):
+        if f.name in locked or f.suffix.lower() not in ('.glb','.zip'):continue
+        if f.is_symlink() or not f.is_file() or f.resolve().parent!=RAW.resolve():continue
+        item=dict(bytes=f.stat().st_size,sha256=digest(f))
+        report[f.name]=item
+        try:
+            if f.suffix.lower()=='.glb':
+                scene,_=glb(f)
+                item['metadata']=scene['asset'].get('extras',{})
+                item['scene']=inspect(scene)
+            else:
+                with zipfile.ZipFile(f) as z:
+                    item['entries']=members(z)
+                    item['scenes']={}
+                    for m in z.infolist():
+                        if m.filename.lower().endswith('.gltf') and m.file_size<8_000_000:
+                            item['scenes'][m.filename]=inspect(json.loads(z.read(m)))
+        except (ValueError,KeyError,IndexError,RecursionError,AssertionError,struct.error,zipfile.BadZipFile) as exc:
+            item['review']=type(exc).__name__
+    save(DOC/'unlisted.json',dict(status='excluded, metadata only, no import or license clearance',files=report))
+    print('Unlisted, excluded from 01.7A:',len(report),'bytes:',sum(r['bytes'] for r in report.values()),'review:',[n for n,r in report.items() if 'review' in r])
+
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--unlisted',action='store_true',help='Inspect additional local archives only, outside the approved set')
+    if parser.parse_args().unlisted:inspect_unlisted()
+    else:audit()

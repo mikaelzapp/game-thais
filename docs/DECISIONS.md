@@ -145,3 +145,23 @@ Preservar a silhueta do tronco envelhecido. A base com cavidade foi usada como u
 ## 01.7A · CP09 · Distribuição · 2026-12-30 09:14
 
 Seed 12001701. Os 1.271 troncos anteriores, gramíneas, lago e pedras mantêm suas posições.
+
+## 01.7A · CP10 · Colisões · 2026-12-30 14:14
+
+Ativação a 70 m com saída a 87 m, camada 4 e reutilização independente das trocas visuais. Colisões 01.7 preservadas.
+
+## 01.7A · CP11 · Flores e frutas · 2026-12-30 14:18
+
+Frutos em escala natural com pedúnculo, ancorados em vértices dos galhos. Apenas no LOD próximo e sem lógica de inventário. Preservados shrub_03 e weed_plant_02 da 01.7.
+
+## 01.7A · CP12 · Otimização · 2026-12-30 14:18
+
+Evitar a reconstrução de um único corpo composto com milhares de formas. Restringir os efeitos das trocas de perfil aos lotes visuais. As 65 variantes incluem 59 modelos arbóreos, quatro arbustos e dois troncos.
+
+## 01.7A · CP13 · Testes e capturas · 2026-12-30 14:21
+
+O comparador mantém as capturas diretamente do Godot. A revisão corrigiu o desalinhamento de pivôs dos pacotes, as transições de casca e a obstrução de enquadramentos. A importação de teste usa o modo de recuperação para isolar o editor externo.
+
+## 01.7A · CP14 · Documentação e entrega local · 2026-12-30 23:49
+
+A lista da 01.7A mantém os 25 originais previstos. O inventário separado registra os 76 arquivos adicionais encontrados localmente sem extração, autorização de uso ou incorporação. Mantida a alteração externa que habilitou o editor Thais World. Nenhum push executado.

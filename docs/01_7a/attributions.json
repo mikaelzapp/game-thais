@@ -1,0 +1,468 @@
+{
+  "200_year_old_oak_tree.glb": {
+    "author": "kungphil (https://sketchfab.com/kungphil)",
+    "source": "https://sketchfab.com/3d-models/200-year-old-oak-tree-337641cb274845b39f7944aa880ff686",
+    "title": "200 year old oak tree",
+    "license": "CC-BY-4.0",
+    "sha256": "d6fc4186d2ae517ecfaacaa58ae3696641b08d3297ede0ad3d3654cb38b8d714",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Nuvem de pontos sem faces. Apenas inspeção, sem malha de jogo.",
+    "derivatives": []
+  },
+  "ancient_tree.glb": {
+    "author": "DJMaesen (https://sketchfab.com/bumstrum)",
+    "source": "https://sketchfab.com/3d-models/ancient-tree-960fb92d7192458daeaf4282cc6193e2",
+    "title": "Ancient Tree",
+    "license": "CC-BY-4.0",
+    "sha256": "a67e8b1e383bec446237f78d9e3dc20ff4dc7d96be793e92895cdbd7a1c2b1e0",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/ancient.bin",
+      "forest/maps/413d802a4ec3c01c09_normal.png",
+      "forest/maps/6b5d93d4da80035980_leaf.png",
+      "forest/maps/fbb43b77f794739e52_color.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "big_old_tree_3d_model_free.glb": {
+    "author": "iGauravRajput (https://sketchfab.com/iGauravRajput)",
+    "source": "https://sketchfab.com/3d-models/big-old-tree-3d-model-free-3f17af2e864b4e0b9ecd011c0d6964f0",
+    "title": "Big old tree 3d model free",
+    "license": "CC-BY-4.0",
+    "sha256": "96e7de75f2c894579cc435d7c84a6f05458fbf0a5a8042bcccb18acb0effaedc",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/big.bin",
+      "forest/maps/50037e77509438efd0_color.png",
+      "forest/maps/9d188b95d8777d2ecf_normal.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "fir_sapling_medium_2k.zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/fir_sapling_medium",
+    "title": "fir_sapling_medium",
+    "license": "CC0-1.0",
+    "sha256": "c3aadd0d717a5222b54c835003d56b203272212c3723d3792c14f25314bf44d4",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/fir_sapling_medium/"
+    ]
+  },
+  "five_birch_trees_pack_lowpoly_lods.glb": {
+    "author": "LOLIPOP (https://sketchfab.com/lolipop_1707)",
+    "source": "https://sketchfab.com/3d-models/five-birch-trees-pack-lowpoly-lods-08fe5117138e4fdaa7ca440ef1201e07",
+    "title": "Five Birch trees pack (lowpoly, LODs)",
+    "license": "CC-BY-4.0",
+    "sha256": "aa36f8f7ec9c0ef67fa9194c66757b4c11490d26e4cfbe9f3bf7300defc2c46a",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/birch_1.bin",
+      "forest/birch_2.bin",
+      "forest/birch_3.bin",
+      "forest/birch_4.bin",
+      "forest/birch_5.bin",
+      "forest/maps/0a7f68a512d2597df0_color.png",
+      "forest/maps/71995f5d5bb2c37212_normal.png",
+      "forest/maps/a3fe549755f3e8c7a6_leaf.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "island_tree_01_2k.zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/island_tree_01",
+    "title": "island_tree_01",
+    "license": "CC0-1.0",
+    "sha256": "4d0fece8a83dcf6eebe10a43ea7de0c4c7ceea7567ca96b42fafa45eecb78052",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/island_tree_01.bin",
+      "forest/maps/08e6e216106e4dcdf3_normal.png",
+      "forest/maps/60e71d0b5c534bdd6b_color.png",
+      "forest/maps/dba73731f1ca704377_normal.png",
+      "forest/maps/dcd21cea3e5d036d7a_color.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "island_tree_03_2k (1).zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/island_tree_03",
+    "title": "island_tree_03",
+    "license": "CC0-1.0",
+    "sha256": "b323514d7bf1e3307c59828b7360cdcdec8b9d822efe1cc889ae92fcc5ea21cf",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Mesmo conteúdo interno que o arquivo sem sufixo. Sem segundo processamento.",
+    "derivatives": []
+  },
+  "island_tree_03_2k.zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/island_tree_03",
+    "title": "island_tree_03",
+    "license": "CC0-1.0",
+    "sha256": "4ad67b3c1c0c9d929b2438188b290fc984a66f360271eb523b324d4422a1327d",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/island_tree_03.bin",
+      "forest/maps/08e6e216106e4dcdf3_normal.png",
+      "forest/maps/4d206c11c6a741402f_color.png",
+      "forest/maps/9d31a4f69d9defca30_normal.png",
+      "forest/maps/dcd21cea3e5d036d7a_color.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "leafy_grass_2k.zip": {
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "title": "leafy_grass",
+    "license": "CC0-1.0",
+    "sha256": "926a6fbed811c1fbff6c8ef30fc3ae16d785dee6f8b8e16e8f23108527d28233",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/leafy_grass/"
+    ]
+  },
+  "lichen_rock_2k.zip": {
+    "author": "Rico Cilliers",
+    "source": "https://polyhaven.com/a/lichen_rock",
+    "title": "lichen_rock",
+    "license": "CC0-1.0",
+    "sha256": "88550d4fa82c7c62c8a7e79d5d1287d38a801d2f0dcc7af7a7388eb67f8e7314",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/lichen_rock/"
+    ]
+  },
+  "mighty_oak_trees.glb": {
+    "author": "Jagobo (https://sketchfab.com/Jagobo)",
+    "source": "https://sketchfab.com/3d-models/mighty-oak-trees-4f6ab5594a8a415aba3f958682b9ced5",
+    "title": "Mighty Oak Trees",
+    "license": "CC-BY-4.0",
+    "sha256": "14e36f70753e14f4ee86954cb9a73ea79ed2351d24c94ef35adbb5c8682183fd",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Folhagem reutilizada nas copas adicionais de outros modelos. mighty_1 como árvore integral foi excluída.",
+    "derivatives": [
+      "forest/ancient.bin",
+      "forest/big.bin",
+      "forest/island_tree_01.bin",
+      "forest/island_tree_03.bin",
+      "forest/maps/03f2389bebc33720cf_color.png",
+      "forest/maps/5f033b3a80687f5998_normal.png",
+      "forest/maps/8e801c1f2bc6d2c2fa_leaf.png",
+      "forest/mighty_1.bin",
+      "forest/mighty_2.bin",
+      "forest/mighty_3.bin",
+      "forest/portraits_leaf.png",
+      "forest/tree_small_02.bin"
+    ]
+  },
+  "mossy_rock_2k.zip": {
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "title": "mossy_rock",
+    "license": "CC0-1.0",
+    "sha256": "7b625ee2df51f1850596f760b088042071d49484638270c6fed8981f4be7e53d",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/mossy_rock/"
+    ]
+  },
+  "oak_trees_pack_17var_lods_seasons_gameready.glb": {
+    "author": "LOLIPOP (https://sketchfab.com/lolipop_1707)",
+    "source": "https://sketchfab.com/3d-models/oak-trees-pack-17var-lods-seasons-gameready-a5e4e64f9f1d4089bdcc6170a9333393",
+    "title": "Oak trees pack (17var, LODs, seasons, gameready)",
+    "license": "CC-BY-4.0",
+    "sha256": "b24755bc42d54361d7af0e9096c74e4a65c6d695e12e55dd97ee10d0c8682ec7",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. As copas oak_05 e oak_06 integram cave e oakscan. A casca também reveste as raízes.",
+    "derivatives": [
+      "forest/cave.bin",
+      "forest/maps/68f46458571e7143ac_normal.png",
+      "forest/maps/b5ff1e2534fbb86569_leaf.png",
+      "forest/maps/e8942556e0349ae5ec_color.png",
+      "forest/oak_01.bin",
+      "forest/oak_02.bin",
+      "forest/oak_03.bin",
+      "forest/oak_04.bin",
+      "forest/oak_05.bin",
+      "forest/oak_06.bin",
+      "forest/oak_07.bin",
+      "forest/oak_08.bin",
+      "forest/oak_09.bin",
+      "forest/oak_10.bin",
+      "forest/oak_11.bin",
+      "forest/oak_12.bin",
+      "forest/oak_13.bin",
+      "forest/oak_14.bin",
+      "forest/oak_15.bin",
+      "forest/oak_16.bin",
+      "forest/oak_17.bin",
+      "forest/oakscan.bin",
+      "forest/portraits_leaf.png",
+      "forest/roots.bin"
+    ]
+  },
+  "old_oak.glb": {
+    "author": "WonderingTeapot (https://sketchfab.com/bgjmc)",
+    "source": "https://sketchfab.com/3d-models/old-oak-486e8c5d5a214f5b85c189d00d4e81aa",
+    "title": "Old oak",
+    "license": "CC-BY-4.0",
+    "sha256": "fdbe6847b8ee237237811896d4d47921575af893d73dce0e5061aa9e9d24b478",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Digitalização com enxerto de copa do pacote Oak trees de LOLIPOP, ajuste de colar e musgo.",
+    "derivatives": [
+      "forest/maps/68f46458571e7143ac_normal.png",
+      "forest/maps/b5ff1e2534fbb86569_leaf.png",
+      "forest/maps/ca90f720d994615e4a_color.png",
+      "forest/maps/e8942556e0349ae5ec_color.png",
+      "forest/oakscan.bin",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "pine_sapling_small_2k.zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/pine_sapling_small",
+    "title": "pine_sapling_small",
+    "license": "CC0-1.0",
+    "sha256": "63ece23fe04ba19561f8a8a3343dbd61b7aac5dfd0b9a8b6cfa8c151cb4c6463",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/pine_sapling_small/"
+    ]
+  },
+  "realistic_fir_trees_pack_lods_gameready.glb": {
+    "author": "LOLIPOP (https://sketchfab.com/lolipop_1707)",
+    "source": "https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7",
+    "title": "Realistic fir trees pack (LODS, gameready)",
+    "license": "CC-BY-4.0",
+    "sha256": "9cef248f2f8c7f3609887d36a455ba6036e48c2ab7c17888b7ccb4e6df673927",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/fir_1.bin",
+      "forest/fir_2.bin",
+      "forest/fir_3.bin",
+      "forest/fir_4.bin",
+      "forest/fir_5.bin",
+      "forest/fir_6.bin",
+      "forest/fir_7.bin",
+      "forest/fir_8.bin",
+      "forest/fir_9.bin",
+      "forest/maps/48b346fcfe3356d1c3_normal.png",
+      "forest/maps/9fa25176e03aba3d27_color.png",
+      "forest/maps/a4734c1607143dd559_leaf.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "rock_07_2k.zip": {
+    "author": "Jenelle van Heerden",
+    "source": "https://polyhaven.com/a/rock_07",
+    "title": "rock_07",
+    "license": "CC0-1.0",
+    "sha256": "382d7c9990cc99d0ce054e9ed9cee4fe44388a555d718a487a679d1697ae904e",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/rock_07/"
+    ]
+  },
+  "rock_moss_set_01_2k.blend.zip": {
+    "author": "Kless Gyzen",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "title": "rock_moss_set_01",
+    "license": "CC0-1.0",
+    "sha256": "0cf91213da16f406236562a5ab69a1c9072a6c7a52829f240abbdca500e85f44",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Conferência de origem. A versão completa sem .blend fornece o conjunto usado.",
+    "derivatives": []
+  },
+  "rock_moss_set_01_2k.zip": {
+    "author": "Kless Gyzen",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "title": "rock_moss_set_01",
+    "license": "CC0-1.0",
+    "sha256": "b17976bc380b00e993d651e335d943769227f7dfd161c3526484d9048ea743df",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/rock_moss_set_01/"
+    ]
+  },
+  "rock_moss_set_02_2k.blend.zip": {
+    "author": "Kless Gyzen",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "title": "rock_moss_set_02",
+    "license": "CC0-1.0",
+    "sha256": "874cf5967ace60b260b50614e98233fe8e2d488704631929cd40ea6d5373ed7d",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/rock_moss_set_02/"
+    ]
+  },
+  "shrub_03_2k.zip": {
+    "author": "Rico Cilliers",
+    "source": "https://polyhaven.com/a/shrub_03",
+    "title": "shrub_03",
+    "license": "CC0-1.0",
+    "sha256": "e6dcf3e8eeb1b2ce00aedb3fe2de4ed4e0371e400367bcc3a90655e306862868",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/shrub_03/"
+    ]
+  },
+  "tree_small_02_2k.zip": {
+    "author": "Rico Cilliers",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "title": "tree_small_02",
+    "license": "CC0-1.0",
+    "sha256": "da771243944168117e9fc76ad499876416409a9bfd9f9ad12667e3c82e726729",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Ajuste de galhos e folhagens conforme a estrutura disponível.",
+    "derivatives": [
+      "forest/maps/81f7fbfe46ed93f704_color.png",
+      "forest/maps/8515d9798ac4761b17_color.png",
+      "forest/maps/aa2fac3dc46ff9e081_normal.png",
+      "forest/maps/c83c8e694e40be9a62_normal.png",
+      "forest/portraits_leaf.png",
+      "forest/tree_small_02.bin"
+    ]
+  },
+  "tree_with_roots_and_cave.glb": {
+    "author": "pirx7 (https://sketchfab.com/pirx7)",
+    "source": "https://sketchfab.com/3d-models/tree-with-roots-and-cave-aba855b4eca84a32981867c705103d87",
+    "title": "Tree with roots and cave",
+    "license": "CC-BY-4.0",
+    "sha256": "5b772860938b0656d9e90e2532efef1047e165276f363c7854ac1854d065424d",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Digitalização com enxerto de copa do pacote Oak trees de LOLIPOP, ajuste de colar e musgo.",
+    "derivatives": [
+      "forest/cave.bin",
+      "forest/maps/68f46458571e7143ac_normal.png",
+      "forest/maps/b5ff1e2534fbb86569_leaf.png",
+      "forest/maps/d1e64822a9f1fed5cb_color.png",
+      "forest/maps/e8942556e0349ae5ec_color.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "various_forest_assets_pack.glb": {
+    "author": "Dari (https://sketchfab.com/dariiiii)",
+    "source": "https://sketchfab.com/3d-models/various-forest-assets-pack-cf138b8eb2d340cda643ed59f824989c",
+    "title": "Various Forest Assets Pack",
+    "license": "CC-BY-4.0",
+    "sha256": "eca122f6277a22ae61f906ac2fa1c8cd230f371d514daca3e0d42dffb0a1323c",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Separação, normalização e LODs. Seleção por espécie e estação, ancoragem de frutos originais do jogo.",
+    "derivatives": [
+      "forest/grove_12.bin",
+      "forest/grove_15.bin",
+      "forest/grove_18.bin",
+      "forest/grove_3.bin",
+      "forest/grove_33.bin",
+      "forest/grove_35.bin",
+      "forest/grove_37.bin",
+      "forest/grove_39.bin",
+      "forest/grove_42.bin",
+      "forest/grove_45.bin",
+      "forest/grove_48.bin",
+      "forest/grove_51.bin",
+      "forest/grove_54.bin",
+      "forest/grove_57.bin",
+      "forest/grove_6.bin",
+      "forest/grove_60.bin",
+      "forest/grove_63.bin",
+      "forest/grove_66.bin",
+      "forest/grove_69.bin",
+      "forest/grove_72.bin",
+      "forest/grove_75.bin",
+      "forest/grove_78.bin",
+      "forest/grove_80.bin",
+      "forest/grove_83.bin",
+      "forest/grove_85.bin",
+      "forest/grove_88.bin",
+      "forest/grove_9.bin",
+      "forest/grove_91.bin",
+      "forest/maps/024a5b3c1837476e4e_color.png",
+      "forest/maps/04adb2fdfcd2aa3e0e_leaf.png",
+      "forest/maps/107a7eb8d8f907ab71_normal.png",
+      "forest/maps/10b101a443b75130b6_color.png",
+      "forest/maps/24767519bedf696a86_leaf.png",
+      "forest/maps/2e98b44f7ef83c29f1_normal.png",
+      "forest/maps/3de20af0c33d9b31e9_normal.png",
+      "forest/maps/3f50553ff1e179902f_normal.png",
+      "forest/maps/4344fceb19dcdc6ed5_normal.png",
+      "forest/maps/4435273b36c2fa23f6_color.png",
+      "forest/maps/4811f1792157beed2d_leaf.png",
+      "forest/maps/4c6bae1ff4ee5a77b1_color.png",
+      "forest/maps/676365bd5203354087_color.png",
+      "forest/maps/6e4778cbcbfb761ac3_leaf.png",
+      "forest/maps/71007bddaff6e198fd_leaf.png",
+      "forest/maps/72d61c3754b6818ed4_leaf.png",
+      "forest/maps/76ecdf93117630a0ac_normal.png",
+      "forest/maps/77a2dbbda529e720ef_normal.png",
+      "forest/maps/8169b96573bb9690d5_color.png",
+      "forest/maps/89f5e169aaa98d0671_leaf.png",
+      "forest/maps/9c8fabf048ef4a495b_color.png",
+      "forest/maps/9da08b96a725ba8362_leaf.png",
+      "forest/maps/a280b5f20eff8f35e9_color.png",
+      "forest/maps/a57d7529770a6aa3bb_color.png",
+      "forest/maps/afe3b5314546573f17_color.png",
+      "forest/maps/bf8799d116acb5a112_leaf.png",
+      "forest/maps/cce75ef7cf365fb6eb_color.png",
+      "forest/maps/d9171c15830b25d649_color.png",
+      "forest/maps/da08e71849f00875c2_normal.png",
+      "forest/maps/e3a853792d3ebf75b7_normal.png",
+      "forest/maps/ed037bf0a409d59f37_leaf.png",
+      "forest/maps/f993a2e71a8bec6283_normal.png",
+      "forest/maps/fa1db0c4985a16c764_leaf.png",
+      "forest/portraits_leaf.png"
+    ]
+  },
+  "weed_plant_02_2k.zip": {
+    "author": "Rico Cilliers e Rob Tuytel",
+    "source": "https://polyhaven.com/a/weed_plant_02",
+    "title": "weed_plant_02",
+    "license": "CC0-1.0",
+    "sha256": "d6d05a9f3e3bb6ca83c0e782aaa8ce0802d846cded5cc2e7da7924ada8443ae5",
+    "modification": true,
+    "redistribution": true,
+    "changes": "Reutilização da conversão 01.7, com os mapas disponíveis no pacote local.",
+    "derivatives": [
+      "reborn/weed_plant_02/"
+    ]
+  }
+}

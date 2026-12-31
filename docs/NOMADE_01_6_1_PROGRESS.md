@@ -125,3 +125,7 @@ Conferência após o fechamento do ZIP em docs/01_6_1/package.log. Os 1.217 arqu
 ## Continuidade em 01.7
 
 A versão 01.6.1 permanece disponível pelo F9. A integração local dos dez novos IDs e seus testes estão nos [checkpoints da 01.7](NOMADE_01_7_PROGRESS.md). O pacote e os resultados históricos da 01.6.1 foram preservados.
+
+## Continuidade em 01.7A
+
+A [floresta ancestral](NOMADE_01_7A_PROGRESS.md) acrescenta os 14 checkpoints da expansão local. Os IDs e arquivos das etapas anteriores permanecem na biblioteca. O F11 compara a expansão com a 01.7 e o F9 volta à 01.6.1.

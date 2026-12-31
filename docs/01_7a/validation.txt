@@ -1,0 +1,154 @@
+cleanimport.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Inicialização do Projeto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando estrutura de arquivos...
+[  16% ] first_scan_filesystem | Carregando nomes de classe globais...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Criando scripts autoload...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneamento de arquivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registrando classes globais... (4 steps)
+[   0% ] update_scripts_classes | 
+[  20% ] update_scripts_classes | 
+[  40% ] update_scripts_classes | 
+[  60% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] loading_editor_layout | Started Carregando editor (5 steps)
+[   0% ] loading_editor_layout | Carregando layout do editor...
+[  16% ] loading_editor_layout | Carregando abas...
+[  33% ] loading_editor_layout | Reabrindo cenas...
+[  50% ] loading_editor_layout | Carregando layout do editor central...
+[  66% ] loading_editor_layout | Carregando layout da janela de plugins...
+[  83% ] loading_editor_layout | Layout do editor pronto.
+[ DONE ] loading_editor_layout
+
+
+
+offline2.log
+External project delta confirmed: Thais World editor enabled
+Protected files Counter({'assets': 330, 'generated': 199, 'project.godot': 1})
+Local originals 25 / 25, matching duplicate members 44
+Mesh files 69 maps 62 worst normalized center shift 0.2032
+Tree models 59 trees 2727 min gap 0.453 shore 1.6592471309350731 reservations 1.277075422337803
+Fruit anchors Counter({'grove_18': 2652, 'grove_9': 748, 'grove_12': 748, 'grove_3': 714}) understory 10432
+Roots 6341 contact samples 49465 forks 2403 rock support samples 15
+PASS offline 01.7A
+
+
+isolation.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+Ground raycasts 17004 objects and 1288 grass roots, errors=0
+Physics point queries trees 1271 small/medium/large [465, 352, 454] rocks 1573 errors=0
+CharacterBody3D trunk sweep true
+PROFILE 0 { "active": true, "objects": 2630, "object_triangles": 876542, "meadow": 24566, "blade_triangles": 974729, "cells": 180, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 2 { "active": true, "objects": 5056, "object_triangles": 1735379, "meadow": 57383, "blade_triangles": 2056933, "cells": 420, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 3 { "active": true, "objects": 6042, "object_triangles": 2181088, "meadow": 70086, "blade_triangles": 2544263, "cells": 517, "pending": 0, "trees": 1271, "rocks": 1573 }
+PROFILE 1 { "active": true, "objects": 3907, "object_triangles": 1381514, "meadow": 44897, "blade_triangles": 1817194, "cells": 324, "pending": 0, "trees": 1271, "rocks": 1573 }
+Controls 15 terrain LODs 24 reservations 4 toggles F9 F8 N
+REBORN failures=0
+
+
+physics3.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+RAYS tree/log/shrub=1825 flowers/understory=10432 errors=0
+FRUIT joints=4862 nearby instances=306
+Lateral contact ancient=true
+ROOT walk steps=24/24 horizontal_m=0.6293398141861 radius=0.78079998493195 at=(-88.875, 37.54426, -68.78235)
+QUALITY 0 [8, 50, 396, 644] fixed shapes=1869
+QUALITY 2 [34, 391, 365, 836] fixed shapes=1869
+QUALITY 3 [91, 462, 351, 1056] fixed shapes=1869
+QUALITY 1 [21, 238, 414, 749] fixed shapes=1869
+PHYSICS cells=345 trunk/log shapes=5692 root shapes=6274 distinct IDs=1518 peak=2530 reused=125811
+FOREST failures=0
+
+
+gallery2.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+GALLERY exhibits=65 LODs=4 surfaces=458 failures=0
+
+
+before.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Árvore Ancestral do Nômade 231.582677615714 1886537.0
+CAP 1 Raízes da Ancestral 136.624383018069 5050791.0
+CAP 2 Tronco ancestral - 5347471.0
+CAP 3 Cavidade natural - 4405998.0
+CAP 4 Sentinela do oeste - 1780033.0
+CAP 5 Carvalho centenário - 3749334.0
+CAP 6 Bosque de bétulas - 4644656.0
+CAP 7 Pomar - 6007476.0
+CAP 8 Cerejeiras - 5867206.0
+CAP 9 Floração na encosta - 3837290.0
+CAP 10 Lago e carvalhos 137.774511715333 3955760.0
+CAP 11 Sub-bosque - 6890937.0
+CAP 12 Floresta densa 139.10354560148 3905174.0
+CAP 13 Panorama 247.929984572357 755646.0
+CAP 14 Escala humana - 5080805.0
+FINISH before failed=false
+
+
+forest.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+CAP 0 Árvore Ancestral do Nômade 189.136185451029 2339969.0
+CAP 1 Raízes da Ancestral 109.85624212156 7772546.0
+CAP 2 Tronco ancestral - 7568026.0
+CAP 3 Cavidade natural - 5280435.0
+CAP 4 Sentinela do oeste - 2171693.0
+CAP 5 Carvalho centenário - 4482067.0
+CAP 6 Bosque de bétulas - 5841909.0
+CAP 7 Pomar - 7645663.0
+CAP 8 Cerejeiras - 7150418.0
+CAP 9 Floração na encosta - 4821520.0
+CAP 10 Lago e carvalhos 135.489955058501 4281403.0
+CAP 11 Sub-bosque - 8798586.0
+CAP 12 Floresta densa 125.142234344627 4782673.0
+CAP 13 Panorama 291.073964973167 756408.0
+CAP 14 Escala humana - 6876339.0
+FINISH forest failed=false
+
+
+flight.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.357 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 4050 Laptop GPU
+
+Nomade: ambientCG PBR ativo (1024 px)
+Nomade: biblioteca oficial 01.6.1 pronta; Powered by Poly Haven
+FOREST 01.7A ready 65 approved, 1825 objects, 4862 fruit anchors
+REBORN PASS 27 IDs, 29 variants, 116 GLBs. Collisions trees=1271 rocks=1573
+{"above_33ms":0,"end":{"camera_rotation":[0.0,-0.25],"carpet":true,"carpet_blades":8143,"chunks":718,"draw_calls":648.0,"forest":{},"light":"Manhã de Âmbar","nomade_baseline":false,"nomade_foliage":true,"nomade_mode":0,"nomade_quality":1,"official_assets":true,"pending_carpet":20,"pending_micrograss":2,"pending_terrain":0,"pending_vegetation":0,"position":[-2462.97802734375,16.0073127746582,-1194.05114746094],"quality":1,"reborn":{"active":true,"blade_triangles":1780028,"cells":300,"meadow":43398,"object_triangles":1222456,"objects":3317,"pending":0,"rocks":1573,"trees":1271},"refinement":true,"rendered_primitives":3800539.0,"revision":"01.7","static_ram_bytes":314201316.0,"terrain_triangles":193744,"tufts":true,"vegetation":true,"viewport":[1920.0,1080.0],"vram_bytes":805255472.0},"expansion":false,"forest_max_queue":0,"fps":137.135123468207,"frames":2016,"max_meadow_queue":16,"max_ms":20.902,"p95_ms":12.731,"p99_ms":17.556,"quality":1,"reborn":true,"resolution":"(1920, 1080)","seconds":14.700829}
+{"above_33ms":0,"end":{"camera_rotation":[0.0,-0.25],"carpet":true,"carpet_blades":8843,"chunks":718,"draw_calls":881.0,"forest":{"active":true,"collision_shapes":1508,"lods":[93,113,308,760],"max_job_us":10786,"pending":26,"pool_reuse":1355,"submitted_instances":1274,"triangles":711046},"light":"Manhã de Âmbar","nomade_baseline":false,"nomade_foliage":true,"nomade_mode":0,"nomade_quality":1,"official_assets":true,"pending_carpet":14,"pending_micrograss":10,"pending_terrain":0,"pending_vegetation":0,"position":[-2462.96264648438,16.0124320983887,-1194.08703613281],"quality":1,"reborn":{"active":true,"blade_triangles":1332659,"cells":302,"meadow":42005,"object_triangles":1222456,"objects":3317,"pending":0,"rocks":1573,"trees":1271},"refinement":true,"rendered_primitives":4608467.0,"revision":"01.7A","static_ram_bytes":329760696.0,"terrain_triangles":193744,"tufts":true,"vegetation":true,"viewport":[1920.0,1080.0],"vram_bytes":877832656.0},"expansion":true,"forest_max_queue":95,"fps":122.679430220994,"frames":1805,"max_meadow_queue":14,"max_ms":26.539,"p95_ms":16.179,"p99_ms":20.02,"quality":1,"reborn":true,"resolution":"(1920, 1080)","seconds":14.713143}
+ROUTE failed=false
+
+
+Paired cameras 15, verified Full HD PNGs 102
+Min measured mean FPS (01.7A) 109.86 at 1080p medium

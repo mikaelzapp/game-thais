@@ -28,6 +28,14 @@ screen('Sub-bosque',56,-8,1.9,59,-15,24)
 screen('Floresta densa',-116,8,2.45,-153,19,35)
 screen('Panorama',-62,23,165,-52,-37,24)
 shot('Escala humana','ancestral',[2,2.1,12],[0,2.65,1])
+for index,angle in [(0,3),(1,11),(3,7),(4,9),(5,7),(7,0)]:
+    # Fixed framing from a local twelve-angle inspection sweep.
+    name=list(cameras)[index]
+    a=cameras[name]
+    dist={0:56,1:14,3:10,4:54,5:14,7:4.2}[index]
+    x,z=a[3]+dist*sin(angle*3.141592653589793/6),a[5]+dist*cos(angle*3.141592653589793/6)
+    y=a[4]+10 if index in (0,4) else float(terrain(np.asarray(x),np.asarray(z))[0])+(3.7 if index in (1,5) else 2.2)
+    cameras[name]=[round(x,5),round(y,5),round(z,5),*a[3:]]
 # Lower trunk sections in local metres. Follow taper and lean, ignoring isolated twigs.
 profiles={}
 for name in sorted(allowed):
@@ -68,11 +76,14 @@ for row in data:
         continue
     pr=profiles[name]
     y0=-min(h*.1,.27)
-    stations=[(0.,0.,y0)]+[(pr[i][0],pr[i][1],q*h) for i,q in enumerate([.065,.135,.22,.33,.46]) if i<len(pr)]
-    if h<4:stations=[stations[0],stations[3],(pr[-1][0],pr[-1][1],.67*h)]
+    stations=[(0.,y0,0.)]+[(pr[i][0],q*h,pr[i][1]) for i,q in enumerate([.012,.065,.135,.22,.33,.46]) if i<len(pr)]
+    # Merge the lowest two samples. Colliders are Y-up, just like the visuals.
+    stations.pop(1)
+    if h<4:stations=[stations[0],stations[3],(pr[-1][0],.67*h,pr[-1][1])]
     for j,(start,end) in enumerate(zip(stations,stations[1:])):
         r=max(.025,pr[min(j,len(pr)-1)][2]*k)
-        if j==0:r=max(r,d*.475)
+        if j==0:r=np.clip(r,d*.475,d*.54)
+        elif h>34:r=min(r,d*.49)
         loc.append(world(*start)+world(*end)+[r,uid])
     if h>=39:
         # Buttress contacts at the collar only. The crown remains open.

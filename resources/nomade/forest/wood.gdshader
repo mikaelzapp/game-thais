@@ -6,6 +6,7 @@ uniform sampler2D grain:source_color,filter_linear_mipmap_anisotropic,repeat_ena
 uniform sampler2D moss : source_color, filter_linear_mipmap, repeat_enable;
 uniform bool has_relief=false;
 uniform bool root=false;
+uniform float graft=0.;
 uniform float gain=1.0;
 varying vec3 wp;
 varying vec3 wn;
@@ -25,6 +26,12 @@ void fragment(){
  vec2 at=vec2(wp.x*.63+wp.z*.41,wp.y*.46+wp.x*.06);
  vec3 micro=texture(grain,at).rgb;
  c*=mix(vec3(1.),clamp(micro*5.2+.43,vec3(.49),vec3(1.74)),.88*(1.-smoothstep(14.,45.,length(VERTEX))));
+ if(graft>0.){
+  float seam=1.-smoothstep(1.,5.4,abs(ht-graft));
+  vec3 tight=texture(grain,vec2(wp.x*.19-wp.z*.34,wp.y*.176)).rgb;
+  c=mix(c,tight*.62+micro*.28,seam*.85);
+  c*=.71+.29*smoothstep(2.5,8.,ht);
+ }
  float wet=clamp(.58+wn.y*.38+noise*1.65+.17*sin(wp.x+wp.z)-.38*texture(moss,patch*2.1).r,0.,1.);
  wet*=root?.88:mix(.07,.93,1.-smoothstep(0.,4.5,ht));
  c=mix(c,m*.83,smoothstep(.49,.93,wet)*.83);

@@ -59,3 +59,9 @@ Desktop.ini
 *.log
 .env
 .env.local
+
+# Forest framing studies remain local
+/docs/screenshots/01_7a/study*/
+/docs/01_7a/study*.jsonl
+/docs/screenshots/01_7a/preview*/
+/docs/01_7a/preview*.jsonl

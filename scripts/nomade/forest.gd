@@ -1,6 +1,7 @@
 extends Node3D
 ## Additive extension. The old bank, its collisions and the terrain are never replaced.
 const Bank=preload("res://scripts/nomade/forest_bank.gd")
+const Fruit=preload("res://scripts/nomade/forest_fruit.gd")
 const Solid=preload("res://scripts/nomade/forest_physics.gd")
 var bank:=Bank.new()
 var solid:=Solid.new()
@@ -60,18 +61,7 @@ func setup(rb) -> bool:
 	litter.roughness=1.
 	litter.cull_mode=BaseMaterial3D.CULL_DISABLED
 	root_mats={"wood":wood,"leaves":litter}
-	for id:String in ["grove_3","grove_9","grove_12","grove_18"]:
-		var mesh:=SphereMesh.new()
-		var apple:=id=="grove_3"
-		mesh.radius=.042 if apple else (.023 if id=="grove_12" else .013)
-		mesh.height=mesh.radius*(2.42 if id=="grove_12" else 1.89)
-		mesh.radial_segments=8
-		mesh.rings=4
-		var mat:=StandardMaterial3D.new()
-		mat.albedo_color=Color({"grove_3":"b83421","grove_9":"811b19","grove_12":"522548","grove_18":"ae1c34"}[id])
-		mat.roughness=.42
-		mesh.material=mat
-		fruit_meshes[id]=mesh
+	for id:String in Fruit.TYPES:fruit_meshes[id]=Fruit.make(id)
 	for row:Array in trees:
 		var pos:=Vector3(row[1],row[2],row[3])
 		var scale_tree:float=row[5]
@@ -95,8 +85,7 @@ func setup(rb) -> bool:
 		var uid:String=row[0].get_slice("-",0)
 		if not orchard.has(uid):orchard[uid]=[]
 		orchard[uid].append(i)
-		var fruit:SphereMesh=fruit_meshes[row[1]]
-		poses.append(Transform3D(Basis.IDENTITY,Vector3(row[2],row[3]-fruit.height*.41,row[4])))
+		poses.append(Fruit.pose(row))
 	ready_ok=true
 	print("FOREST 01.7A ready ",bank.approved.size()," approved, ",trees.size()," objects, ",fruits.size()," fruit anchors")
 	return true
@@ -111,7 +100,11 @@ func refresh(pos:Vector3) -> void:
 	key=next_key
 	live=on
 	visible=on
-	quality=rb.base.quality
+	if quality!=rb.base.quality:
+		quality=rb.base.quality
+		for k:Vector4i in batches:
+			var node:MultiMeshInstance3D=batches[k]
+			node.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_ON if k.y<2 and quality>0 and node.get_meta("tree") else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	target=focus
 	solid.refresh(pos,on)
 	for material:ShaderMaterial in bank.crowns:material.set_shader_parameter("enabled",rb.base.foliage)
@@ -217,6 +210,7 @@ func submit(k:Vector4i) -> void:
 		node.multimesh=mm
 		node.extra_cull_margin=55. if far else .36
 		node.set_meta("cost",owner_rb.base.official.mesh_triangles(mesh) if mesh is ArrayMesh else (2 if far else 80))
+		node.set_meta("tree",bank.trees.has(id))
 		batches[k]=node
 		add_child(node)
 	node.set_meta("ids",indices)

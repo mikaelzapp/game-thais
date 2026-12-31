@@ -3,7 +3,7 @@ from import_forest_017a import *
 from nomade_ground import terrain,shore,reserved,xx,zz,yy
 from scipy.spatial import cKDTree
 from scipy.spatial import ConvexHull
-import math,zlib
+import math,zlib,gzip
 rng=np.random.default_rng(12001705)
 rocks=load(OUT.parent/'reborn/objects.json')[1271:3114]
 stems=load(CACHE/'stems.json')
@@ -164,6 +164,7 @@ with (OUT/'roots.bin').open('wb') as f:
             result.append([cx,float(terrain(np.array(cx),np.array(cz))[0]),cz,parts,np.round(block['colliders'],5).tolist(),span])
 save(OUT/'regions.json',result)
 save(CACHE/'rootpaths.json',paths)
+(DOC/'rootpaths.json.gz').write_bytes(gzip.compress((CACHE/'rootpaths.json').read_bytes(),mtime=0))
 report=dict(stems=len(set(q[0] for q in paths)),paths=len(paths),on_rock=over,colliders=segments,leaves=leaf_count,regions=len(result),bytes=(OUT/'roots.bin').stat().st_size)
 print('PASS roots',report)
 save(DOC/'roots.json',report)
